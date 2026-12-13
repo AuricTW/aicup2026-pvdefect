@@ -1,0 +1,41 @@
+{
+  "balanced_accuracy": 0.8247691061669242,
+  "initial_source_balanced_accuracy": 0.8946520655100989,
+  "balanced_accuracy_drop": 0.06988295934317468,
+  "classes": {
+    "Cell": {
+      "count": 358,
+      "accuracy05": 0.6983240223463687
+    },
+    "Cell-Multi": {
+      "count": 267,
+      "accuracy05": 0.7453183520599251
+    },
+    "Diode": {
+      "count": 314,
+      "accuracy05": 0.7547770700636943
+    },
+    "Diode-Multi": {
+      "count": 38,
+      "accuracy05": 0.8157894736842105
+    },
+    "Hot-Spot": {
+      "count": 54,
+      "accuracy05": 0.6851851851851852
+    },
+    "Hot-Spot-Multi": {
+      "count": 58,
+      "accuracy05": 0.6724137931034483
+    },
+    "No-Anomaly": {
+      "count": 2094,
+      "accuracy05": 0.9646609360076409
+    },
+    "Offline-Module": {
+      "count": 174,
+      "accuracy05": 0.41379310344827586
+    }
+  },
+  "capture_independence_unknown": true,
+  "used_for_early_stopping": false
+}

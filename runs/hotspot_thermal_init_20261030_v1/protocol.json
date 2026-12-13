@@ -1,0 +1,83 @@
+{
+  "factor": "Thermal-domain initialization of the same trainable final DINO block and binary head, versus generic DINO plus zero head",
+  "new_fresh_controls": true,
+  "no_old_PV_checkpoint_resume": true,
+  "paired_target_fixed": {
+    "epochs": 8,
+    "draws_per_epoch": 4096,
+    "batch": 24,
+    "head_lr": 0.001,
+    "block_lr": 1e-05,
+    "weight_decay": 0.0001,
+    "optimizer": "AdamW",
+    "model_eval_mode": true,
+    "precision": "CUDA bfloat16",
+    "seed": 1,
+    "sampler_seed": 20261030,
+    "polarity_seed": 20261031,
+    "polarity_probability": 0.5,
+    "prior_logit": 0,
+    "workers": 0
+  },
+  "external_pretraining": {
+    "epochs": 4,
+    "draws_per_epoch": 16384,
+    "batch": 24,
+    "seed": 1,
+    "sampling_seed": 20261032,
+    "polarity_seed": 20261033,
+    "polarity_probability": 0.5,
+    "positive_source_classes": [
+      "Cell",
+      "Cell-Multi",
+      "Diode",
+      "Diode-Multi",
+      "Hot-Spot",
+      "Hot-Spot-Multi",
+      "Offline-Module"
+    ],
+    "negative": "No-Anomaly",
+    "positive_subtype_sampling": "uniform",
+    "binary_class_sampling": "uniform",
+    "capacity_gate": "final train BCE<.5 and internal held-out balanced accuracy>=.65; fixed final epoch only"
+  },
+  "deployment": "For both arms: preserve all baseline hotspots, promote a normal proposal at p>=.95; no geometry/count/order/confidence changes",
+  "no_threshold_search": true,
+  "target_positive_folds": [
+    "G01",
+    "G02",
+    "G03",
+    "G04"
+  ],
+  "negative_block": "G05-G12 held out jointly; fit only G01-G04; compare fresh generic/domain pair",
+  "all_captures_have_historical_research_exposure": true,
+  "full_pipeline_group_independent": false,
+  "underlying_fixed_detector_PV_exposure_not_excluded": true,
+  "gates": {
+    "two_positive_captures_gain_ge_01": true,
+    "positive_mean_gain_ge_01": true,
+    "every_positive_hotspot_drop_le_005": true,
+    "every_solar_drop_le_005": true,
+    "every_positive_pair_count_not_lower": true,
+    "every_negative_capture_false_hotspots_not_increased": true,
+    "positive_mean_gain_over_generic_ge_01": true
+  },
+  "no_test_inference": true,
+  "no_submission_until_gates": true,
+  "max_new_bytes": 400000000,
+  "source_bindings": {
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_thermal_init_20261030_v1\\run.py": "c360c811a27d069293a10a37fbc5b5999c45d37e88d2bd3f65ec9bc76b7a3f3d",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_thermal_init_20261030_v1\\launch.py": "383c747d56f67277ff7198898527381ad6a70c35b629ef27b9bb2db7c13094d0",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_thermal_init_20261030_v1\\score.py": "946fe549f99accb8f5db7264661bf3f29e268ff93d9154f43c4d10ad960f3f69",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_roi_adaptation_20261030_v1\\gpu_trial.py": "2fd2cda9fd8895f5d08385eaa1ba819328ba52401ff221d37e8d95f7dd6ae8f4",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_roi_adaptation_20261030_v1\\rows.json": "9c6ebdfceac1cedd10b6139cc743bf18233e037ed2a08e6bb9eb218337723e7a",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_roi_adaptation_20261030_v1\\crops_uint8.npy": "e997e073dbe21c4f329118f5b9fe8f8966e0d5a6243ccfdbad6fdc07cc59351d",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\_runtime\\legacy_20261030\\PVDino26_20261025_v1\\encoder\\model.safetensors": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\_runtime\\legacy_20261030\\PVDino26_20261025_v1\\encoder\\config.json": "f7ff4cfa73d2f70647dbf6950541ad25d73082d54c2e7e9bded160c7656b2a70",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\_runtime\\legacy_20261030\\PVDino26_20261025_v1\\encoder\\README.md": "a25f88d48fa60f0c82a6573285ce4f01d60411c986b2de03feb68cf65480eb18",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\configs\\runtime_paths.json": "36dc8318a464a0c0333afda307b36b81bc4d764e1139c43ca16e809249cca44a",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\configs\\project_quota.json": "f5b7d8a6989cada8512f20fc033d01eb5c16ece77e125f483aea62092412af8d",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\pvdefect\\experiment_budget.py": "b2dc0fdbea3518acf181da2a1f1e3b7faba057986162d3090f5a1b2cfc2b747a",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\pvdefect\\runtime_paths.py": "72bc377b7679ed473dfe6b28a78b2dd216aeafa79a8ee23d236c6657ba0f393c"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "all_passed": true,
+  "at_local": "2026-10-26T00:45:14.678420+08:00",
+  "candidate": "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\IR_mask_geometry_only_20261025_v1\\delivery\\submission_IR_hotspot_geometry_only.json",
+  "candidate_sha256": "f923f03a28f1c1bc1cbd75588a853a695c9c486f03a8ff685235969066a4e1fe",
+  "candidate_bytes": 6837691,
+  "control_sha256": "7abd049ad0d9a0295e025138e2c71a25431ebd889987f2b41fc80c92b4b8099a",
+  "frozen_reference_sha256": "7abd049ad0d9a0295e025138e2c71a25431ebd889987f2b41fc80c92b4b8099a",
+  "byte_identical_control": true,
+  "shared_official_serializer": true,
+  "image_count": 1392,
+  "object_counts": {
+    "solar_panel": 64523,
+    "crack": 52,
+    "hotspot": 611
+  },
+  "modified_IR_hotspot_instances": 592,
+  "modified_images": 230,
+  "all_other_content_types_and_order_unchanged": true,
+  "anomaly_reason_count": 663,
+  "reasons_sha256": "9c5602dc3d49e9a6e55d043389b76c56c84060b9dd7df213c9ab1d6137938f4e",
+  "nonhotspot_and_EO_content_sha256": "b6587ee1a75dbedc3672123e755d7e41c23684160a2144c2d915fb7894996161",
+  "fixed_identity_sha256": "807b12b63f7d3b7ca52d4dd03fc84d4902a78cb7b8858b2d50027dd88af8c0d8",
+  "all_changed_polygons_valid_finite_in_bounds": true,
+  "auxiliary_input_images": 241,
+  "auxiliary_color_conversions": 142,
+  "official_checker": {
+    "control_official_baseline.json": {
+      "passed": true,
+      "errors": [],
+      "checker_sha256": "8c0083d6dac88a421689d7668df37f81138d157c13102c865a8d324707aea5a2"
+    },
+    "submission_IR_hotspot_geometry_only.json": {
+      "passed": true,
+      "errors": [],
+      "checker_sha256": "8c0083d6dac88a421689d7668df37f81138d157c13102c865a8d324707aea5a2"
+    }
+  },
+  "local_reconstruction": {
+    "fit": {
+      "control_hotspot": 0.8197720758478345,
+      "primary_hotspot": 0.8451711660734451,
+      "diagnostic_shape_hotspot": 0.8172436037207297,
+      "gain": 0.0253990902256106,
+      "IoU50_pair_gain": 0,
+      "modified": 222,
+      "gate_passed": true,
+      "result_sha256": "74fcc84289608de893f45a0e47619764a6753baa61e07816d111908db9e44cc8"
+    },
+    "inner": {
+      "control_hotspot": 0.7904103051907537,
+      "primary_hotspot": 0.8319008157650917,
+      "diagnostic_shape_hotspot": 0.7898095664496756,
+      "gain": 0.04149051057433795,
+      "IoU50_pair_gain": 0,
+      "modified": 24,
+      "gate_passed": true,
+      "result_sha256": "1cf330d2549ddacd8c2d663be54127c8757b4b27842ed1e1431a49b904c439aa"
+    },
+    "outer": {
+      "control_hotspot": 0.8500608709644997,
+      "primary_hotspot": 0.9607259692553285,
+      "diagnostic_shape_hotspot": 0.9383111281947686,
+      "gain": 0.11066509829082882,
+      "IoU50_pair_gain": 0,
+      "modified": 228,
+      "gate_passed": true,
+      "result_sha256": "850f019c93afa7370102a7e5fbe8d9bd6d50f24ed8e2255b997edf0c1081ded0"
+    }
+  },
+  "full_pipeline_group_independent": false,
+  "auxiliary_PV_exposure_not_excluded": true,
+  "test_ground_truth_used": false,
+  "new_training": false,
+  "no_automatic_upload": true,
+  "main_sampling_trial_and_DINO_trial_not_combined": true,
+  "protocol_sha256": "22a24312e8cb96cfdcbee8d028f97c7735d17cc47fc612f5c48a8d74f6656277",
+  "assembler_sha256": "319a3462a99b1c84657a448dcf28a289b2d9c2773937978113ca2a74db5482d3",
+  "test_predictions_sha256": "321a349225056161411f3a4bd416130a0c48a43170f7677dc61f1672f30f914e",
+  "test_result_sha256": "7c19abffcefe22d975e000fb2f4692967e693cfd83e3c54243274727fe400b80"
+}

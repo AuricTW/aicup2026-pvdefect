@@ -1,0 +1,4 @@
+The tokenizer you are loading from 'D:\SideProject\AI Cup\PVDefectVLM\_runtime\legacy_20261030\PVBase26_20261025_v1\app\weights\qwen_reason' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+NEW REASONS START {"jobs": 438, "first_batch": 8, "model_load_seconds": 8.846166372299194, "first_generation_batch_seconds": 4.926840305328369, "remaining_seconds": 264.81766641139984}
+{"completed": true, "new_reasons": 438, "candidate_sha256": "ac9072d73ca9c135d34009bc1fcbd59eb6c34c1d830ff62c7a098ae43ccc4a67"}

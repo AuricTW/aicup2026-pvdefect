@@ -1,0 +1,9 @@
+# Hotspot mask model (YOLO11m-seg, classes solar_panel + hotspot).
+# Training: Ubuntu VM, RTX 4090, Python 3.12.3, torch 2.8.0+cu128, ultralytics 8.3.221.
+# Test inference (mask geometry): Windows CPU float32 with torch 2.8.0+cpu, torchvision 0.23.0+cpu, ultralytics 8.3.221 and
+# shapely 2.1.2 placed ahead of the official-baseline environment (numpy 2.2.6, opencv-python 5.0.0.93).
+# pip install torch==2.8.0 torchvision==0.23.0 --index-url https://download.pytorch.org/whl/cpu
+ultralytics==8.3.221
+shapely==2.1.2
+numpy==2.2.6
+opencv-python==5.0.0.93

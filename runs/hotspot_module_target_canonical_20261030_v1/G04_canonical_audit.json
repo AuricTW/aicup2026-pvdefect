@@ -1,0 +1,227 @@
+{
+  "fold": "G04",
+  "epochs": 8,
+  "initial_state_sha256": "b4956171c8cf2d5918f323c4d37474d737034ae348d7b7ef44d76a88a89683e6",
+  "outside_factor_prefix_sha256": "9b299a7607d96f55baa5d0d183831a9b151c7fedfd127d184d0bc76272e1ea83",
+  "outside_factor_final_unchanged": true,
+  "source_replay_draws": 32768,
+  "source_rotation_draws": 32768,
+  "source_rotation_angles_sha256": "13081a9477d197203d98e4f786a3495a4a850d40864e51de697da31897e99929",
+  "source_retention": {
+    "balanced_accuracy": 0.7962717820625381,
+    "initial_source_balanced_accuracy": 0.8946520655100989,
+    "balanced_accuracy_drop": 0.09838028344756078,
+    "classes": {
+      "Cell": {
+        "count": 358,
+        "accuracy05": 0.6229050279329609
+      },
+      "Cell-Multi": {
+        "count": 267,
+        "accuracy05": 0.6629213483146067
+      },
+      "Diode": {
+        "count": 314,
+        "accuracy05": 0.7101910828025477
+      },
+      "Diode-Multi": {
+        "count": 38,
+        "accuracy05": 0.6842105263157895
+      },
+      "Hot-Spot": {
+        "count": 54,
+        "accuracy05": 0.6481481481481481
+      },
+      "Hot-Spot-Multi": {
+        "count": 58,
+        "accuracy05": 0.6896551724137931
+      },
+      "No-Anomaly": {
+        "count": 2094,
+        "accuracy05": 0.9670487106017192
+      },
+      "Offline-Module": {
+        "count": 174,
+        "accuracy05": 0.3793103448275862
+      }
+    },
+    "capture_independence_unknown": true,
+    "used_for_early_stopping": false
+  },
+  "rotation_draws": 32768,
+  "rotation_angles_sha256": "1428cbe2a239089016ebd300b4b89645ac0889e29cf8e87a201e6a0ddb35ac97",
+  "sequence_sha256": "38d6100722032b47d3315d553d42f9135f889398f4fd6988ae83c9faa8e7a2b0",
+  "inverted": 16283,
+  "fit_groups": [
+    "G01",
+    "G02",
+    "G03",
+    "G05",
+    "G06",
+    "G07",
+    "G08",
+    "G09",
+    "G10",
+    "G11",
+    "G12"
+  ],
+  "evaluation_groups": [
+    "G04"
+  ],
+  "scratch_checkpoint_sha256": "ba8b0dac4c9cc7df7ad98f632788c92a6b37ba1a8b1da062ed2f7cacb8511735",
+  "scratch_weights_reloaded_bit_exact": true,
+  "scratch_checkpoint_removed": true,
+  "tensor_receipts": {
+    "encoder.encoder.layer.11.norm1.weight": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32",
+      "sha256": "3d7c222ea7565c368ee380f652e14d805a7445c92209e7043ff5db9dec22e8b3"
+    },
+    "encoder.encoder.layer.11.norm1.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32",
+      "sha256": "f05fe7c7cae593f23d52c8087e917628a838a24cce1b9cddfbbec4689a4708f7"
+    },
+    "encoder.encoder.layer.11.attention.attention.query.weight": {
+      "shape": [
+        768,
+        768
+      ],
+      "dtype": "torch.float32",
+      "sha256": "abf997a6906d9b26bb7f6de4c6e20095931c5cd131fe4bd83095af1513b30f55"
+    },
+    "encoder.encoder.layer.11.attention.attention.query.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32",
+      "sha256": "3929d47250c3551f3e2eda60e38a4269f70c9f5593f9cdfc879408616901d6b6"
+    },
+    "encoder.encoder.layer.11.attention.attention.key.weight": {
+      "shape": [
+        768,
+        768
+      ],
+      "dtype": "torch.float32",
+      "sha256": "f6094c78ca521f0730e496a063b8b81dea2efcc5314a4bd6b6c8fcd1d28c5937"
+    },
+    "encoder.encoder.layer.11.attention.attention.key.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32",
+      "sha256": "b1733fdf6757c0b87225bfd2e3ec114901ef56e76b73fe63de1fefc4740d0386"
+    },
+    "encoder.encoder.layer.11.attention.attention.value.weight": {
+      "shape": [
+        768,
+        768
+      ],
+      "dtype": "torch.float32",
+      "sha256": "1091468c1bb6d5a9085b58a29852e636192e84a395cce892efe9d59c11f204ac"
+    },
+    "encoder.encoder.layer.11.attention.attention.value.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32",
+      "sha256": "c4b728f5377d12cb421bbe95cafcca51738f5ff18a170a9ab07bbb7c7f4a53fb"
+    },
+    "encoder.encoder.layer.11.attention.output.dense.weight": {
+      "shape": [
+        768,
+        768
+      ],
+      "dtype": "torch.float32",
+      "sha256": "37be77dc1a197ec376cc0afa29f74823fe042878126a70af53e2a51ac2be6f45"
+    },
+    "encoder.encoder.layer.11.attention.output.dense.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32",
+      "sha256": "9df132f3d27ce8608609d99292a331589c800d94b842d30c2fefce7df7014fe4"
+    },
+    "encoder.encoder.layer.11.layer_scale1.lambda1": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32",
+      "sha256": "5d65760598b1f4d55f8f1c55076777cc2e02b26ea2749c1dc149ffb2b1b9d175"
+    },
+    "encoder.encoder.layer.11.norm2.weight": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32",
+      "sha256": "2d5277d5b09061702bedae39aab3d7fd1d35a69a277cd7e2c86ff55a393e9fff"
+    },
+    "encoder.encoder.layer.11.norm2.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32",
+      "sha256": "1a93147943d93b53120640673ef382f11611530802b7a51ac9448d93725ccf05"
+    },
+    "encoder.encoder.layer.11.mlp.fc1.weight": {
+      "shape": [
+        3072,
+        768
+      ],
+      "dtype": "torch.float32",
+      "sha256": "86087191054aeb91e3855808d5b757381d751b7d97fbc9da702bb808858867c5"
+    },
+    "encoder.encoder.layer.11.mlp.fc1.bias": {
+      "shape": [
+        3072
+      ],
+      "dtype": "torch.float32",
+      "sha256": "fec0c3bb1ac6d285f43e20837da090220eb8061a904429e91371651537905da1"
+    },
+    "encoder.encoder.layer.11.mlp.fc2.weight": {
+      "shape": [
+        768,
+        3072
+      ],
+      "dtype": "torch.float32",
+      "sha256": "37c261ea39cd1f47bffc4f43c2a890dab650ec0cc2898a7f0759cd03791d1dda"
+    },
+    "encoder.encoder.layer.11.mlp.fc2.bias": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32",
+      "sha256": "d8bf8a9d3c65c82db6372a588db81567da20890ea1ec03df35cf71832a968399"
+    },
+    "encoder.encoder.layer.11.layer_scale2.lambda1": {
+      "shape": [
+        768
+      ],
+      "dtype": "torch.float32",
+      "sha256": "24f2e1aae4759dc70d6de0df967ceb43aa62d867d99b774f85c1df85207d8fb0"
+    },
+    "head.weight": {
+      "shape": [
+        1,
+        1536
+      ],
+      "dtype": "torch.float32",
+      "sha256": "02751c428592cc9fa7c24f60c4af23cc3c2aef5bd70278f49729be7e127b1cb0"
+    },
+    "head.bias": {
+      "shape": [
+        1
+      ],
+      "dtype": "torch.float32",
+      "sha256": "0458237ab2a5556bf4da991c1145ee3cead0765aecf070860add755fd936c3ed"
+    }
+  },
+  "oof_sha256": "e9ab9be63b8e3f8ecd44d7d327d4dc3dcc61626c88e0a152cd540b17404158af",
+  "final_state_sha256": "d4418a7011f49033992597d2d598d9d02f82d3ddd3dee682e8be9493a9b98dca",
+  "finite_weights": true,
+  "elapsed_seconds": 300.61772990226746
+}

@@ -1,0 +1,76 @@
+{
+  "source": "D:\\SideProject\\AI Cup\\PVDefectVLM\\data\\official\\9_16_train_set",
+  "split_sha256": "46be613e42b68cae7939e22324f0d5e83533047e467cc7e38310014c2cfd8268",
+  "geometry_policy": "v1: repair crossing convex quads by hull, otherwise make_valid/largest; clip; largest exterior",
+  "repaired_shapes": 63,
+  "annotation_manifest_sha256": "6cdc5a5b1c952c2c361784cc94e0209cba20df84d3c2c7a0cc94a090d9d93727",
+  "class_mapping": {
+    "EO": [
+      "solar_panel",
+      "crack"
+    ],
+    "IR": [
+      "solar_panel",
+      "hotspot"
+    ]
+  },
+  "statistics": {
+    "train": {
+      "stems": 625,
+      "images": 1250,
+      "groups": 309,
+      "EO": {
+        "regions": {
+          "solar_panel": 19174,
+          "crack": 233
+        },
+        "defect_images": 139
+      },
+      "IR": {
+        "regions": {
+          "solar_panel": 16703,
+          "hotspot": 268
+        },
+        "defect_images": 262
+      }
+    },
+    "val": {
+      "stems": 211,
+      "images": 422,
+      "groups": 97,
+      "EO": {
+        "regions": {
+          "solar_panel": 5608,
+          "crack": 47
+        },
+        "defect_images": 47
+      },
+      "IR": {
+        "regions": {
+          "solar_panel": 5335,
+          "hotspot": 69
+        },
+        "defect_images": 66
+      }
+    },
+    "lockbox": {
+      "stems": 210,
+      "images": 420,
+      "groups": 95,
+      "EO": {
+        "regions": {
+          "crack": 72,
+          "solar_panel": 4771
+        },
+        "defect_images": 72
+      },
+      "IR": {
+        "regions": {
+          "solar_panel": 4219,
+          "hotspot": 107
+        },
+        "defect_images": 100
+      }
+    }
+  }
+}

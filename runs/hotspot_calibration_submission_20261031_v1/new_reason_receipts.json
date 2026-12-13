@@ -1,0 +1,2630 @@
+[
+  {
+    "key": "test/IR/image/test_001.jpg",
+    "index": 6,
+    "prompt_sha256": "f797fa8f114cc89a613c1764bdfa83c8bcadd761ababc69f0a849e015be31e77",
+    "reason": "推測模組內部存在隱裂或電性異常，導致該區域電阻偏高而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_002.jpg",
+    "index": 2,
+    "prompt_sha256": "86b91f08a4d194d0241d8da8282469666224ed43e950153273ff3f5cd10ccbf4",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_002.jpg",
+    "index": 6,
+    "prompt_sha256": "656cfe48d010d1f3b6cc97c23bc26ad5202c660b618625969749760666b2264c",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_002.jpg",
+    "index": 15,
+    "prompt_sha256": "4a7a7979893beef8a58d979ba632b18bff7ef928798e025f3ff55a155642f900",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_002.jpg",
+    "index": 93,
+    "prompt_sha256": "8e26e52b634f4c7ad565b05f8b101fd10ac64a171be2c45e151c1100fb745840",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_012.jpg",
+    "index": 0,
+    "prompt_sha256": "a7c097b53a444e9c27c788322de55e5f006f36459ca332f4f349a8254e0ba877",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_012.jpg",
+    "index": 1,
+    "prompt_sha256": "52c9642fd0cf96a81e6d1b290af33097845107c0c36ee67eb75ca419351dd07d",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_013.jpg",
+    "index": 14,
+    "prompt_sha256": "3078a74d1133f8e119f3c49f7328922ede28be3746dafa3ed25d8d6c0f6ab594",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_013.jpg",
+    "index": 64,
+    "prompt_sha256": "0c8d70364314f324deaca01ab3d9d2f02d0e6b30d5425057ec2e5e9927cb8aad",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_013.jpg",
+    "index": 83,
+    "prompt_sha256": "88b418ed03269b8a5e008bf4596e917449858348a922e53ffcec23d324346790",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_020.jpg",
+    "index": 39,
+    "prompt_sha256": "53b0326b4f5001893da0e3d9be5dc8c110b3a01e8f8fd67124229ac9ad6b451a",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_020.jpg",
+    "index": 59,
+    "prompt_sha256": "fccc34d5d8c7d3970e807e12f62f9e9062ec412b0371b241c3575ee17787d173",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_020.jpg",
+    "index": 97,
+    "prompt_sha256": "ce459673ac885a8bec76559c441bdc3fc293f56885bf098d31ed382e458b8a88",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_027.jpg",
+    "index": 4,
+    "prompt_sha256": "a909a34f45c103ed749549fdad692b70aed1b1440fadce6a0a22c2705bc01a0e",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_030.jpg",
+    "index": 22,
+    "prompt_sha256": "53fcc767fb472188460fdf3059676ec1dc9f13f30c2f24d606dc78390d1a5dae",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_041.jpg",
+    "index": 5,
+    "prompt_sha256": "b5a24bbf1f92fa0388b7c3f51782ab71b52c98e7896fdf6329cebe2d2c800eb8",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_041.jpg",
+    "index": 67,
+    "prompt_sha256": "288674a58d4d5574fe69ac64403577adae8e4250dc9b4953744748cc91a4a0e2",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_042.jpg",
+    "index": 2,
+    "prompt_sha256": "7833eec30f79e434c01fd30426a843e139d51e72881563618e15f3800e17c9cc",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_042.jpg",
+    "index": 25,
+    "prompt_sha256": "b520a2e06f691626188beb1a2d7dfd2ee603b1f9420c7753d60c509e18fb39f9",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_044.jpg",
+    "index": 52,
+    "prompt_sha256": "33f88cd823235db12d50d506e03ea1e841e1bedeb9463a469df50ca0eeda9ca6",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_049.jpg",
+    "index": 0,
+    "prompt_sha256": "74c1437214215872277dde2ccbd4bb4b23e1ac806f0e484b6d83eb6cf4f18863",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_053.jpg",
+    "index": 6,
+    "prompt_sha256": "a4bec9e0ad562bbc86d354ed66875470f9110c583f4c39531eb96eeeab9da3cc",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_053.jpg",
+    "index": 14,
+    "prompt_sha256": "7782c18373b119f72769ab00b84a18bee4dafcd3b720a92b0284a079bb385886",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_053.jpg",
+    "index": 15,
+    "prompt_sha256": "1be49b02c2f0ef7ab3fcdc9f9f75ada0f89dbbe89401bf3ca133b8fdb4b44a69",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_053.jpg",
+    "index": 44,
+    "prompt_sha256": "645e85bd46a4701da9fffb2acf51b4ffb989cdc86f5f28eb6f34316e2e1dbe30",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_054.jpg",
+    "index": 11,
+    "prompt_sha256": "a7ad343b68763c3d8e4b3fb4869effb50cbbae212ef162ab18431f26ff91b540",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_065.jpg",
+    "index": 15,
+    "prompt_sha256": "8cbba81fadff8de15b591f6dedd905ba81ff4ed53ac253b71c7e1eeb45e8205b",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_065.jpg",
+    "index": 28,
+    "prompt_sha256": "b1a5321d585e525ecd23cc91771e25512447f6539b30d11bd11cdbf5ca4ae28f",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_065.jpg",
+    "index": 34,
+    "prompt_sha256": "a52c4c8175633b201fa44811a853282e1c7ff56b36fa9da3700501ac377c4bd0",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_065.jpg",
+    "index": 48,
+    "prompt_sha256": "0bc9413e00c914a8e4b144a8b5674e3d59c287ec27177baa2cc21c15ff33ec28",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_068.jpg",
+    "index": 1,
+    "prompt_sha256": "4811d3d2b3d0348f11272dac75f2698178907323f99c193995e7d36d2044baa3",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_068.jpg",
+    "index": 54,
+    "prompt_sha256": "86453d63bd168bd5575d46e56787605506b249164786e214900fdbcbec192be6",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_068.jpg",
+    "index": 74,
+    "prompt_sha256": "8db9e297fc14f0bd225a692d487923df57529cf3176940c945f478af68d0f8a3",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_068.jpg",
+    "index": 98,
+    "prompt_sha256": "a6b04d16aee7b4a1b8fd442ea39fd5dcee69a1174dc65ddde5340b6e66984baa",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_069.jpg",
+    "index": 4,
+    "prompt_sha256": "a77397c4bd8f6c6539e927437bfd68440f1fa5cfbccf480a66062f1438287171",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_069.jpg",
+    "index": 12,
+    "prompt_sha256": "ce12ac090fce86a0a6e124ea6be3b251cd92d02fa1bc82584e03110e604caec2",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_069.jpg",
+    "index": 26,
+    "prompt_sha256": "6eec0dca2b329424d556c65d8871e05f57780d2d9029212c32aec403814f6faf",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_069.jpg",
+    "index": 33,
+    "prompt_sha256": "0ae09ddd785df93c9fcf0195a4b768a8bf4b1cffb718c26d044c5f00932afb34",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_069.jpg",
+    "index": 73,
+    "prompt_sha256": "4ca63c6f8e3dc0ac844a48db56c805dae9dcfc03c2dff8252eedec55fe8244b7",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_074.jpg",
+    "index": 13,
+    "prompt_sha256": "1eaaba9ba26906f811ea5618f54d3ea160b50bdd7fdf4a03d932d557794aeae8",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_074.jpg",
+    "index": 19,
+    "prompt_sha256": "68874120e27841a36f28c228e56a78ade7772c11fa9d61a1c543088d21b32247",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_077.jpg",
+    "index": 37,
+    "prompt_sha256": "358c8fd7f8b42f6c3ea2b9ba808b04b9f25fa86b15004743e01c5798b6fb51c7",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_080.jpg",
+    "index": 22,
+    "prompt_sha256": "b250f2f74fe5752880d545980c3c423bba0014b9d0447b13b5270d5c631f2a17",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_080.jpg",
+    "index": 70,
+    "prompt_sha256": "783a1194c985edd749f1e90f827afa9120995d89f7f0282a5df68176d588896b",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_082.jpg",
+    "index": 6,
+    "prompt_sha256": "f53bcec432969333cc7195f5afcb176aef7c96a1a50a63e279803896d7860c1c",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_082.jpg",
+    "index": 22,
+    "prompt_sha256": "14a8ac23a141b088fa6b42cfdc7048e112258cfcf866e39a53ce98f51e396f5f",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_082.jpg",
+    "index": 48,
+    "prompt_sha256": "89823d953a6f32876950b54ae5df33abc1bc13612f01e602737e94264315e244",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_082.jpg",
+    "index": 60,
+    "prompt_sha256": "481286dba788de4bc2448bb86e96348416047c5a0c1c76e34de654f51f641920",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_082.jpg",
+    "index": 64,
+    "prompt_sha256": "48b6ef4a3456960d9afcb521a1ea6da85704e4a22b372f8e45fe869df9daf060",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_082.jpg",
+    "index": 80,
+    "prompt_sha256": "8b6b2b326b2e4cdcb671cf1d6331362faf52c8d51f3c925849ec68f4a410f507",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_083.jpg",
+    "index": 6,
+    "prompt_sha256": "fddaf56be1c7157a2a1a1166bc5096c693af0fd654ffe763f0dff13fd4082c69",
+    "reason": "推測該電池串已被旁路二極體短接，或串內元件工作不正常。"
+  },
+  {
+    "key": "test/IR/image/test_083.jpg",
+    "index": 25,
+    "prompt_sha256": "580393bbc69d71da44d64809108145102651e307379efd045ac86a8d35dfc3fe",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_088.jpg",
+    "index": 41,
+    "prompt_sha256": "e593f7765d586f2d528365fe93a80a07c5d7e7a69d86364df0eb86191815c001",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_091.jpg",
+    "index": 5,
+    "prompt_sha256": "cf365c8a65cb7a79a219fe9c8ace452959ef015e591cdd897dd9a618e167e8a2",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_092.jpg",
+    "index": 10,
+    "prompt_sha256": "b565f10fe94a8e379dc3fff00d454f72da319500effeb1a13490a6ff541bf420",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_092.jpg",
+    "index": 96,
+    "prompt_sha256": "a21676bde866e6a54b5d28aee55e4499530b84d078aeb12b2fc9a184e623c410",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_093.jpg",
+    "index": 23,
+    "prompt_sha256": "d10d71b65b77cb1e0bd6e5ceeaa3fa08a03bb6ac939bb2152437cec2795d1536",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_093.jpg",
+    "index": 52,
+    "prompt_sha256": "021cccb02cf9125f9adce0ed4a5fea23f6cb207be023f53b40f0d1e7c8603312",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_093.jpg",
+    "index": 88,
+    "prompt_sha256": "45a9d743d972d1f3fee44e26bd6a0087bf3f057c2734f85bd66936e3b6525a11",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_093.jpg",
+    "index": 94,
+    "prompt_sha256": "cdaff24681a55f4f8ac7c484293e5bea6e0b04bbafcdb2d1605e212258cea1c0",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_109.jpg",
+    "index": 4,
+    "prompt_sha256": "6bbab30c5660ab693abc439c399e20b37c359a2250ed84fb3d404e4cf0b54f61",
+    "reason": "推測模組板破損導致導電截面減少，電阻增加並於該處發熱。"
+  },
+  {
+    "key": "test/IR/image/test_119.jpg",
+    "index": 36,
+    "prompt_sha256": "e464a203e5b391c48121ab4a76ba3a265514bc0e1d88cc36304255d8f85f52a5",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_120.jpg",
+    "index": 1,
+    "prompt_sha256": "b529f846f5cb17bbb85e4a597ff780ff0a508b803f6d9fd4023017620585efd9",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_126.jpg",
+    "index": 7,
+    "prompt_sha256": "21959f6f68ca92b1afd5d1451560cc74ab42f45996c18fcc09ecdcef2cdc6a4d",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_126.jpg",
+    "index": 75,
+    "prompt_sha256": "901017d1019b41504fc19e135c55d6e862f7870944ff5232a4cc6be4dc6a86d4",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_128.jpg",
+    "index": 3,
+    "prompt_sha256": "07e160ffe1db72435f85a0c1eb0712130110333372269651074397e059550edb",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_128.jpg",
+    "index": 4,
+    "prompt_sha256": "4d694e090138654fc35ec1204ebfe523db1c8f1773527f791e398c4165a67244",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_128.jpg",
+    "index": 16,
+    "prompt_sha256": "2ba32e8265927086450401432c14b68f4f937aee521b45d98779c91e9cb48406",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_138.jpg",
+    "index": 13,
+    "prompt_sha256": "247cc52e5c28a109f177addaf81191311638c7201f3a8d3fdfb89ef1110fb72e",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_138.jpg",
+    "index": 44,
+    "prompt_sha256": "b79c30b09b33f828a40fda6fb47dfe986a1b6ca9eabe3fad7ab2fcfbf010dfbc",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_138.jpg",
+    "index": 56,
+    "prompt_sha256": "28a45872383c7d03c5e2ea49a0e419a6d1a4ba22755441e00d544e1a1c654339",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_138.jpg",
+    "index": 68,
+    "prompt_sha256": "a8217f7b0531e29b2fcf9761550068b802f0869922a9976b4d3edb4fd8488eb0",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_140.jpg",
+    "index": 6,
+    "prompt_sha256": "31f923f58ed9b95bde1989e737accd2fcca0fd71d51cee12c031bf96d7be2e4f",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_146.jpg",
+    "index": 49,
+    "prompt_sha256": "9a0c6bed25b715de8686bffe370a22a3830b9b3501b0aa521cd99b8c2541eed9",
+    "reason": "推測模組板破損導致導電截面減少，電阻增加並於該處發熱。"
+  },
+  {
+    "key": "test/IR/image/test_146.jpg",
+    "index": 73,
+    "prompt_sha256": "e6a46f59fa7430d16049befd2fab79406a59a771b43683e9b69c82c231e7742f",
+    "reason": "推測模組板破損導致導電截面減少，電阻增加並於該處發熱。"
+  },
+  {
+    "key": "test/IR/image/test_149.jpg",
+    "index": 39,
+    "prompt_sha256": "583bd5cd61d6d8cf02926cc2385bf1ddcccc595cd5f0d92b67928ef06467e24a",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_151.jpg",
+    "index": 4,
+    "prompt_sha256": "5e8ca4a2a2f09fbaa1bee467b0862ae7bd4ccb7e432aadf300ac644c1289898f",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_151.jpg",
+    "index": 6,
+    "prompt_sha256": "2f36627700063d584015850963fd033f90c5869a0f55c7fb3cf2f87f4e9bba4a",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_151.jpg",
+    "index": 8,
+    "prompt_sha256": "4431c3e85589e620870b37f1ab0d6176f20dc6c80d09c70baefa0d2933c78b30",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_151.jpg",
+    "index": 13,
+    "prompt_sha256": "1ccbcdf14a1ff0514991910cfc61df8a679b6e8844f3fd71cc842044682c4a6a",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_151.jpg",
+    "index": 18,
+    "prompt_sha256": "ec8c286e6251e6867042027b1e8ad59d9f25e7770a3b933be22af18ebddf01e6",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_151.jpg",
+    "index": 28,
+    "prompt_sha256": "14f8c6a4874911fbf3579d294b136bac73c999646a91d8b17b5d76a19b94909b",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_151.jpg",
+    "index": 34,
+    "prompt_sha256": "ad74f2d4c3f65c1d354152871fbf5814b7e6371160c2183074a128a7818a51ac",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_156.jpg",
+    "index": 90,
+    "prompt_sha256": "c65ab80c0a3ae6e9826191f7cf2f434c601685f36f3115f207af88dbb84def88",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_161.jpg",
+    "index": 7,
+    "prompt_sha256": "f781555dc8238857371bc2228ce5b6b21f5f5d0d74c7f231f8cebeb4d099eab4",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_161.jpg",
+    "index": 39,
+    "prompt_sha256": "2a778e74e19b1a064116502f755158352f8e1dc6652b82b351118414aeab88c7",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_165.jpg",
+    "index": 3,
+    "prompt_sha256": "1ef3dbcaf1a2d789f8c4f539d3be1535e75eaee3eb798a9d1ee940ea637b0040",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_165.jpg",
+    "index": 8,
+    "prompt_sha256": "b9277294c02f01440792a94e7c4daae5944ecb9cc8891b28c0348cf5deddb3a6",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_165.jpg",
+    "index": 76,
+    "prompt_sha256": "bd71051ec55d224aa46f84f6c24e5d48b88d1d3ce79fd4ec4685f5fb51c79f0a",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_165.jpg",
+    "index": 79,
+    "prompt_sha256": "8256d51bed7802b9e04d219a30f1ce3f751a7840d3941b2b66efe7c306e02e6a",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_166.jpg",
+    "index": 26,
+    "prompt_sha256": "d48e660e2028a22feea32c2cc7987841c2331a30f109e7008274ed758fba86aa",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_168.jpg",
+    "index": 4,
+    "prompt_sha256": "885be9debf89d8ce4c0b48b57fa9af9b429f2ccc5e1fa810ea4bc264c69410e0",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_168.jpg",
+    "index": 7,
+    "prompt_sha256": "773d5e078f21fa5d09b5627071283846a3c8ca3cce5d07b4eb60b2274c2403f8",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_170.jpg",
+    "index": 5,
+    "prompt_sha256": "00c8eda590523b9952999bb61aab9df3051741999951e04d024713304cf4ca8f",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_170.jpg",
+    "index": 11,
+    "prompt_sha256": "8b05b2024d2c0781aaece578eeeb490876b27235801b39fce3b2d822d14b7034",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_175.jpg",
+    "index": 11,
+    "prompt_sha256": "e112bdbd20eecf91629d6ad028fc0d2f95d6626e3c32586b7083afb1f33ff992",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_175.jpg",
+    "index": 42,
+    "prompt_sha256": "cbef9bbc6bebacc99126267020d16ed7aa29c2cbf72047d6f805c277a006eb46",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_175.jpg",
+    "index": 63,
+    "prompt_sha256": "f2c59862193e05356c65b2a37098e23e6c52e544d1b7f5f3f8720d6a875a80e0",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_176.jpg",
+    "index": 28,
+    "prompt_sha256": "ff04ce1f26852f5c74834b599ffedf46e23ec1ff47a858e4582306da354df8ad",
+    "reason": "推測模組內部存在隱裂或電性異常，導致該區域電阻偏高而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_180.jpg",
+    "index": 2,
+    "prompt_sha256": "3b82c248063cc27d2b260f5f3c1ac525957fcc3d761ca1bc0ff6656d1eaad2f9",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_180.jpg",
+    "index": 35,
+    "prompt_sha256": "20fce3f54d87d7395b1a3337c68cf1f6956c3316024d26cc5ea776be57ef98a2",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_180.jpg",
+    "index": 72,
+    "prompt_sha256": "d859a1c6d8ca5fde9d90582ff0e24d08016ce731988a54a81ff2ea630e1b6e82",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_181.jpg",
+    "index": 0,
+    "prompt_sha256": "dcbcb264bba60a66bff6e8d57448ebcea3539de34de9e6e647cc929b162b5eaf",
+    "reason": "推測模組板破損導致導電截面減少，電阻增加並於該處發熱。"
+  },
+  {
+    "key": "test/IR/image/test_183.jpg",
+    "index": 4,
+    "prompt_sha256": "e0e3fe03cfb86d9c7d5239a5e5157d0edfb0d8390e4bc63e5a73f9a8488f243e",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_183.jpg",
+    "index": 22,
+    "prompt_sha256": "22d5a28aa15d1633648654189ff62721b32913ca1072561cffc5f92d2832a8db",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_183.jpg",
+    "index": 43,
+    "prompt_sha256": "2739add4c30be49f23717bb62a9adbea4114910d4112c7240ccad70b9578e0ef",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_184.jpg",
+    "index": 1,
+    "prompt_sha256": "c8cc466c51000805fb035789b2eadcf9ec45c0f3a3fd5a35dbd0a5d589e97622",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_197.jpg",
+    "index": 11,
+    "prompt_sha256": "d431e12800a710671191d4a2438fa556c7b7910b24fbefaad22c3dd073ae2dc9",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_197.jpg",
+    "index": 21,
+    "prompt_sha256": "72d6efd0638d639eb44ea07bc1e848bc9b8e7be9cbfc415a7d2786e261a560a7",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_197.jpg",
+    "index": 43,
+    "prompt_sha256": "6c68d537da0763f45c808b6ef0f6158f08ca61ef24b02172b6ab2ea8ce9ce742",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_197.jpg",
+    "index": 81,
+    "prompt_sha256": "6a3fe3641eea17011d8e731bd33392b944149122862e0d4bd4c013dcf262e988",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_199.jpg",
+    "index": 25,
+    "prompt_sha256": "200acc2da9a9408ea555e9eff8f0643c492421396620669b754c88492d249d14",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_201.jpg",
+    "index": 62,
+    "prompt_sha256": "6b5f254c82f3002c9bfa704656312dbbc60ccb2bd4cbae4aa7d81ff9c3d3a460",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_211.jpg",
+    "index": 12,
+    "prompt_sha256": "1b570efa88d5a8688ef42b23a786b83f24052f248f06a018393ccc70879f876d",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_211.jpg",
+    "index": 21,
+    "prompt_sha256": "97bad49f23d0a85e170c7173fff3bcd5eb6a71e49d941b89e1c200584aaa0f1d",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_211.jpg",
+    "index": 24,
+    "prompt_sha256": "d95e578e906ad35dfa7d9425ac420c44850c3f3b31095b516d7fda0572815950",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_211.jpg",
+    "index": 52,
+    "prompt_sha256": "fd38a167c863a1f020f7b5f1750954c33c837c872d9715108f8ef2a84dd6777c",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_211.jpg",
+    "index": 58,
+    "prompt_sha256": "0c38d962523cc2e796cfa4b2cc57a248fe4ca0b23075ea55a07c619cbd0ac974",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_216.jpg",
+    "index": 46,
+    "prompt_sha256": "493497f9ed41408b41727d8f3eedd84c222a75e0006bea7491c511e589410ff5",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_219.jpg",
+    "index": 8,
+    "prompt_sha256": "7cd78e35926c5c38de556b80de20743068c86d372de8e3c75452cf2e19eb7614",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_219.jpg",
+    "index": 18,
+    "prompt_sha256": "58fd1c338676a64822eea2b2fb7a7e0e8f13cc01494f7cd102befba5db96a4bf",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_219.jpg",
+    "index": 19,
+    "prompt_sha256": "3a85ac37d5d95a0ea16e6b2be4c4edcb6a8e8e8c205cee9fa9322d6fa6966436",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_222.jpg",
+    "index": 49,
+    "prompt_sha256": "cf05c8f260c52b175d1450efc6ba15a0c47a8b1b3762dd94618fd68dea4c0a10",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_222.jpg",
+    "index": 81,
+    "prompt_sha256": "5e40ce3a07a2baab89e9c85e78739d9aece86d921cf6757bab0085c85e77dbba",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_224.jpg",
+    "index": 54,
+    "prompt_sha256": "5032c529da48e7bb1d4a1bc8938b709a29a3c2fbbeea579be1868b9a6faa23be",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_224.jpg",
+    "index": 67,
+    "prompt_sha256": "add15f110da49080c57b1e897f8295393a8b61871afdf9ebae78d3a26cb6e51b",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_224.jpg",
+    "index": 68,
+    "prompt_sha256": "928e23a05685ca6b147f87fa1973f5aa2c60ba06d1f5baac20026163f6291652",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_227.jpg",
+    "index": 38,
+    "prompt_sha256": "f8732a3142137ed55bfd808d6123aa553b76226e5525cacde928e5f32e4fd65a",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_227.jpg",
+    "index": 40,
+    "prompt_sha256": "32624036918625acacfcdcf0ffe40bac2dfeb65dcb61919630f3e75a83c9e985",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_227.jpg",
+    "index": 56,
+    "prompt_sha256": "e7a7813a1eae64449c57994bbc604fc0ac27d23a8aeae33f6c166598797bc2d9",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_228.jpg",
+    "index": 2,
+    "prompt_sha256": "9c004fab5a2f123c9e67fbf9a0ade766d826e81d5489103490fbbedade092384",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_228.jpg",
+    "index": 5,
+    "prompt_sha256": "f6573bba9eaf5277907a7883896b16162209ca65dfdc9bacfa9e66c4048e1945",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_228.jpg",
+    "index": 13,
+    "prompt_sha256": "6c3c4f8e8efd62cf382f096e7da6f2ee612151b2641595721ebc12bed9fa168b",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_228.jpg",
+    "index": 21,
+    "prompt_sha256": "4088a5592a35f6ab15fa69238061ab68287d3742ff86b4a84bacd638ae8631c5",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_228.jpg",
+    "index": 24,
+    "prompt_sha256": "77343cf66a1385b626196f9d389fd55536489e62decfd2b749ef91cb40a16535",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_228.jpg",
+    "index": 44,
+    "prompt_sha256": "67aafc5bba08f205b5638a7397e5f22d821899b18d37aceabce4833379b27a44",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_230.jpg",
+    "index": 6,
+    "prompt_sha256": "674a90ea67715fefb7ebcac3ba2f119f186c14e53019748e5054b3a53edbaf0f",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_230.jpg",
+    "index": 16,
+    "prompt_sha256": "583ff20a2db9845abc6987f7d3262f72ea74ef43285cba81ad5c979173e56b82",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_230.jpg",
+    "index": 46,
+    "prompt_sha256": "06c1908af7c4c93d1a4c22abc8178ce22e6a50c0f41229e99c978550bfc520ee",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_230.jpg",
+    "index": 52,
+    "prompt_sha256": "77c713afcb4da71dcec93462da7cb4309a0a16b398b1b4cea12d311db8ab5c64",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_241.jpg",
+    "index": 9,
+    "prompt_sha256": "fa69f330a2cc521c51273ae93791e5ba8c4ff31865e76abfdc5610bc40196cac",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_241.jpg",
+    "index": 47,
+    "prompt_sha256": "823f5ea925623bbe9f2cf7c332c253e28fa3c9a60013a4c188ebaf28d267ce56",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_246.jpg",
+    "index": 6,
+    "prompt_sha256": "0fef15ddc3087c6eaf8458ff803180506401ca2b749005e02a1ec1ba1813670e",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_246.jpg",
+    "index": 20,
+    "prompt_sha256": "9626a40c58950ee35a9b47b127eea32f6a14af08b5103ee4e43939ea2f406642",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_246.jpg",
+    "index": 24,
+    "prompt_sha256": "ab1daa4431692a8837ca907653c965b1a98b161c4df0166054004b8f13e76490",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_246.jpg",
+    "index": 73,
+    "prompt_sha256": "ba6247fd4204c92ad01f6f7c0f8bd55ddf40ed93ed40f5dde3b80d4515d3398a",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_256.jpg",
+    "index": 8,
+    "prompt_sha256": "de1841687eefd76292414e8e93bbd42028ba8825c56e774c1dab5eb0a3639bb3",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_256.jpg",
+    "index": 35,
+    "prompt_sha256": "7e3d98f14f82c57347f7ff0e29778df6a4a5982ed606017826a06ff26bf11113",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_257.jpg",
+    "index": 3,
+    "prompt_sha256": "7fdf24247da9f8ce18a90b3ae493562fad6e526356cfd5d510b114b79061d20c",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_259.jpg",
+    "index": 15,
+    "prompt_sha256": "85cf433edc2958dc80abe574ee7feb3ceca73ff356cd1c39ebdb72fa6778b886",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_259.jpg",
+    "index": 43,
+    "prompt_sha256": "73d96d9a900d834a84a934205a1f0691333173cbc21312457477f790f9205af7",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_261.jpg",
+    "index": 2,
+    "prompt_sha256": "2c1ecd8a3604286ed756975d0ec0d62626adebe6e403b2cbfdde5dbed9addbd2",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_261.jpg",
+    "index": 27,
+    "prompt_sha256": "9e2b6d9317a54df87aa1965df7a0030f4484e47680e29602787447ccadb7f2ef",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_261.jpg",
+    "index": 46,
+    "prompt_sha256": "e4b6806406dbb9ef80f790757efb5d07724daabc2f33f02681924cc3df89875b",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_261.jpg",
+    "index": 93,
+    "prompt_sha256": "7719861b2c275ee02fa38f0f815f04aff72344bb4d1d333deac5224ce4b759b3",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_264.jpg",
+    "index": 0,
+    "prompt_sha256": "069e73e03f70519cf26077aae79197d21e6e609f8a7aff08a786cb550fc5f199",
+    "reason": "推測模組板破損導致導電截面減少，電阻增加並於該處發熱。"
+  },
+  {
+    "key": "test/IR/image/test_274.jpg",
+    "index": 0,
+    "prompt_sha256": "e6dd087813794b5b9f2512f6ae275602552d002a760fd168db8f27d2f64dbc25",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_275.jpg",
+    "index": 8,
+    "prompt_sha256": "aebd45f05129d93b18ec8caaee498fa6e9bde0b8e6d2530b6d22bf7134f7888e",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_275.jpg",
+    "index": 29,
+    "prompt_sha256": "8f5bd181b50ebbeb6cccd2bf79f88a0e8fc8ce002512d73daafa9e93e7cfb63b",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_279.jpg",
+    "index": 2,
+    "prompt_sha256": "99bf32f43ad1c1f6aa5e2cf6dac79a5902bd5ca897c702c9ede9a05b1dc49d05",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_280.jpg",
+    "index": 4,
+    "prompt_sha256": "3c657070990141b609435e225815f3c05ea68acc097369d264a64b26b3baaa2a",
+    "reason": "推測模組板破損導致導電截面減少，電阻增加並於該處發熱。"
+  },
+  {
+    "key": "test/IR/image/test_280.jpg",
+    "index": 39,
+    "prompt_sha256": "a8052ac44222edd26f0e2779d1599f33bb143125ed6da31913a066299a06a2ff",
+    "reason": "推測模組板破損導致導電截面減少，電阻增加並於該處發熱。"
+  },
+  {
+    "key": "test/IR/image/test_280.jpg",
+    "index": 47,
+    "prompt_sha256": "18c1d6be5c223bbfaf99bf4c3cbd2d39fdabda2b492db497574ce33dd63ae9b7",
+    "reason": "推測模組板破損導致導電截面減少，電阻增加並於該處發熱。"
+  },
+  {
+    "key": "test/IR/image/test_280.jpg",
+    "index": 48,
+    "prompt_sha256": "317c4b6c810063f2db07969c368ab5b06769c00a0fa2c9be5954ba4c1e47b75a",
+    "reason": "推測模組板破損導致導電截面減少，電阻增加並於該處發熱。"
+  },
+  {
+    "key": "test/IR/image/test_280.jpg",
+    "index": 80,
+    "prompt_sha256": "8064c4060b885015b468ec2e9e0cfacfa928545c52d104bea203fc46cb492596",
+    "reason": "推測模組板破損導致導電截面減少，電阻增加並於該處發熱。"
+  },
+  {
+    "key": "test/IR/image/test_281.jpg",
+    "index": 14,
+    "prompt_sha256": "b1421ea1c0061f0cf3e90403e8a00eb1403be303d1ecf5f1a9c61d3462057c53",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_284.jpg",
+    "index": 5,
+    "prompt_sha256": "dc306af915d45fe1f036ebe4d27b93542c3cf2c5b6b5809e874677f60b2f53b2",
+    "reason": "推測該電池串已被旁路二極體短接，或串內元件工作不正常。"
+  },
+  {
+    "key": "test/IR/image/test_287.jpg",
+    "index": 12,
+    "prompt_sha256": "1fe5b042feadf0f66b456681eb0bc1e58cd94be124258e5227abb6d74649d3c6",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_287.jpg",
+    "index": 45,
+    "prompt_sha256": "83e21c43f535122df712e57d4ef179ad817159ccf0c154527d7e74fa8a24b246",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_287.jpg",
+    "index": 82,
+    "prompt_sha256": "878babc7a206323ae3af013e4e5e8adfc39519db1eaf4d56afbc8fca449bf739",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_290.jpg",
+    "index": 17,
+    "prompt_sha256": "b541bd3a625cd15e118f39da0bcfca1212ca4ebda33ca3ff81d868e0886b3c7b",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_292.jpg",
+    "index": 20,
+    "prompt_sha256": "942252a662dd6eca8515a0559c13fa28adff7a670caa8715f323627be69c1221",
+    "reason": "推測模組板破損導致導電截面減少，電阻增加並於該處發熱。"
+  },
+  {
+    "key": "test/IR/image/test_293.jpg",
+    "index": 6,
+    "prompt_sha256": "83ba6e882b313264784f8fc5c61ec54599783613abf595c23081060253fee594",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_293.jpg",
+    "index": 13,
+    "prompt_sha256": "7ffb755d75af714fbb63194b7a00ecfdfd3c1fad9667c63a8bc19952d4b7dfa9",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_293.jpg",
+    "index": 15,
+    "prompt_sha256": "35646e55e65df65ce2cbee6beb9994f6ad91de9f00e56fabc14b8f23b17cd843",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_293.jpg",
+    "index": 24,
+    "prompt_sha256": "024526fac17a654eff0109723fd5e23f8abd1f5eeb3c27bd4582f4a750b2dce7",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_293.jpg",
+    "index": 60,
+    "prompt_sha256": "d349e9953fde36e7dabd9df5641ba6dff6e4042e12f437a0bb2ad55b39a51566",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_293.jpg",
+    "index": 83,
+    "prompt_sha256": "873441f35428c6c0936925e30bbd2ef30d7224a1439fbeacac0570bb5ecb6b1f",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_294.jpg",
+    "index": 18,
+    "prompt_sha256": "cade583472ad4da4beb130020c5d11d6ee26681c93e1de6a820a012a60987452",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_294.jpg",
+    "index": 30,
+    "prompt_sha256": "e19c8b912cb26f0102d48e217798bce0c1a420d13cf03f6050034e1596fdf9b2",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_294.jpg",
+    "index": 94,
+    "prompt_sha256": "b740a3536a0f67ef2e7747b30839c8e1e50ea5474c9755aa19a73dcba8da5d4e",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_295.jpg",
+    "index": 26,
+    "prompt_sha256": "6e643ae7d70f1eb1739119a61e7c97a9385491b7db5351fff879d069cc9ea15a",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_295.jpg",
+    "index": 27,
+    "prompt_sha256": "f2ae420ddd24e44820085f1d53f4dd57de76b7968af0eb558cf28dfb23aa8896",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_295.jpg",
+    "index": 35,
+    "prompt_sha256": "a88c6fd28642f6f5b3e2f79005347f02336249511aa0a463b2206f4d65f34606",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_295.jpg",
+    "index": 39,
+    "prompt_sha256": "04e5e40092d7923578df143f47ad4f9af3cf13336938415e18414f1e908fb9f7",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_299.jpg",
+    "index": 5,
+    "prompt_sha256": "106f050c03f93b2e3722f6bff5cb14d5d9efb9022be6a07e37bb3b206df5b759",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_299.jpg",
+    "index": 12,
+    "prompt_sha256": "c91a6b130b48f61f39c74e33686e0df80fc47380e5c522b93ee2ea872b0e714e",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_309.jpg",
+    "index": 3,
+    "prompt_sha256": "6aa1fda84789504d743d8033811d4a37064860c88d3efcf783db06a4008821af",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_309.jpg",
+    "index": 4,
+    "prompt_sha256": "336a72bd06a3fa4adb8d1e050667d735a76178d867eaa296d6915cbd56e8d9e7",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_311.jpg",
+    "index": 1,
+    "prompt_sha256": "1b819afff4774994fc4d31a53a4776eec3371d17cd725c5ba41762f41c0bcf6d",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_311.jpg",
+    "index": 59,
+    "prompt_sha256": "13090844ec3f89dbcd7364b679b3c7da134356bcc431bcb08dc4a013b784f71e",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_314.jpg",
+    "index": 35,
+    "prompt_sha256": "8d8c1545e234f120399a49046a53ed0f156c13464fd50126a1d3c46a5182f5f2",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_314.jpg",
+    "index": 79,
+    "prompt_sha256": "3715897a380551866731839240cb01005a8d71b69604e508579b78b809ea8856",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_316.jpg",
+    "index": 4,
+    "prompt_sha256": "2632f2ee9cf7aa04b8a6838c2357047228766c4cd9fc34322fbdc9bbf7fc7a23",
+    "reason": "推測模組內部存在隱裂或電性異常，導致該區域電阻偏高而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_317.jpg",
+    "index": 13,
+    "prompt_sha256": "7dcb0cc0503180076a9370900d2358b8885b54bba018896c2a256079d20c03bd",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_317.jpg",
+    "index": 68,
+    "prompt_sha256": "66c98cee4c50ddfb4df203e18948c336914162925f314d490c09fc9a91b51baf",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_317.jpg",
+    "index": 84,
+    "prompt_sha256": "fdab9f0975e0871d067532cc8142af3ecf57ef832efe02457d822e6e69b4b47a",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_318.jpg",
+    "index": 1,
+    "prompt_sha256": "e4f4acbe12fc9ec13e0d527339fd864de384e87887e2f0b8078b295d3ef1ec2e",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_318.jpg",
+    "index": 3,
+    "prompt_sha256": "351f78e880704529dc4d637bef9e4597e916b39d8b8df20a43bc9d91623eba8e",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_318.jpg",
+    "index": 14,
+    "prompt_sha256": "fac24f0dea72535c217603dd35d20148a739da8c65accb85d98ce3af2c92169c",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_318.jpg",
+    "index": 20,
+    "prompt_sha256": "d856fd7a3e6ed5ac5bcb595fceeb918df59cf2e04f0e9ed25a90cb0b22f291fb",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_318.jpg",
+    "index": 83,
+    "prompt_sha256": "af667b90f6825035640b20446319dc076862aec699264a5430a77543fe3afe5b",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_321.jpg",
+    "index": 18,
+    "prompt_sha256": "e4b36e867cf697064f4d0c14dce25a6e060eef18d13529ff47306a33990d78ef",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_321.jpg",
+    "index": 28,
+    "prompt_sha256": "72cdd80393e0e21e4dee761f5ed2c5dc9895e917d281bbdd162593068d0f7eed",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_326.jpg",
+    "index": 10,
+    "prompt_sha256": "2e3fb62ad71757bd2e6a05e0c4e28ebda137728103aee502a1f9eb86064f3a58",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_326.jpg",
+    "index": 11,
+    "prompt_sha256": "fe2594c2905521615d39cfdb4de49f433fe876f72747aabbef4b572530898e5c",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_327.jpg",
+    "index": 11,
+    "prompt_sha256": "ad5dd90a1d12d00b47af73462e04e7756b192826c4d8e6d616647dba523559ac",
+    "reason": "推測模組板破損導致導電截面減少，電阻增加並於該處發熱。"
+  },
+  {
+    "key": "test/IR/image/test_327.jpg",
+    "index": 37,
+    "prompt_sha256": "ed706cc80abc8e0e29186efb60d9b1e3cd04c323635c1d386d18630e5930b92a",
+    "reason": "推測模組板破損導致導電截面減少，電阻增加並於該處發熱。"
+  },
+  {
+    "key": "test/IR/image/test_328.jpg",
+    "index": 6,
+    "prompt_sha256": "ca749e32e471438ba2eaf965789a11066b7d611618382253d76e81cb6b838cd5",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_328.jpg",
+    "index": 23,
+    "prompt_sha256": "ad4636e1ed751c0d4a9461e309a3d5ed6dd374954c691d5094bbbe9168cc81a7",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_328.jpg",
+    "index": 30,
+    "prompt_sha256": "5c1acad0a8648d2ed44dae2924f676369d977530066c78a2351307cc9f42923b",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_328.jpg",
+    "index": 34,
+    "prompt_sha256": "d4993f53ae0896f27bdd7ed1cb048b2bda4a34b8127cd3bb92d67a63dd34b3ca",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_328.jpg",
+    "index": 78,
+    "prompt_sha256": "647b5f3d5ae7b3dfde8afc2326cb824c77cfa2937b03d6e316b000bb6c68e379",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_334.jpg",
+    "index": 50,
+    "prompt_sha256": "0bdaf185f02cc0e5c32ee7bc33aed1611d8a0e6ee73cf9ed790a95bba3da1165",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_334.jpg",
+    "index": 69,
+    "prompt_sha256": "a33e31a20630688dfe71a3bc28d14733096a858c8db8d01fa3dde65d47b8841d",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_341.jpg",
+    "index": 0,
+    "prompt_sha256": "9b2ef1010965bd17b84b9a8012879c23b3b6b84e795895fdc8c3b927679d1441",
+    "reason": "推測模組板破損導致導電截面減少，電阻增加並於該處發熱。"
+  },
+  {
+    "key": "test/IR/image/test_343.jpg",
+    "index": 12,
+    "prompt_sha256": "b58b0e89809e5d484c92acbee7a56953e553bd92e8068f462fb041ba8dcfbd00",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_351.jpg",
+    "index": 21,
+    "prompt_sha256": "c21df2a07a5079c9c6cc0705ddda8654e0492f3e9a2035b43f7308c06e2e4bef",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_351.jpg",
+    "index": 45,
+    "prompt_sha256": "4a4d0d63e184301d2def61a8ff1965ee12b3d0ad56babef70ba99065658d4d06",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_351.jpg",
+    "index": 59,
+    "prompt_sha256": "c511a82e081182c543d1ddb949eedd1c1123aa4e56721bcf5b9970bcf9d6b510",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_352.jpg",
+    "index": 60,
+    "prompt_sha256": "b03084796b56fa6b031e5a4de0e111a17b41521b1222cb96e59c5464d921c3d2",
+    "reason": "推測模組內部存在隱裂或電性異常，導致該區域電阻偏高而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_357.jpg",
+    "index": 8,
+    "prompt_sha256": "33413afb4c8f97e0c577f381621656294913365e8aeddb973f30db53cb5feaf7",
+    "reason": "推測模組板破損導致導電截面減少，電阻增加並於該處發熱。"
+  },
+  {
+    "key": "test/IR/image/test_363.jpg",
+    "index": 0,
+    "prompt_sha256": "16e315fbe5044c2f41a71d02837f4d29256ab4e12cf5180f3413aa8044d321ac",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_364.jpg",
+    "index": 55,
+    "prompt_sha256": "4d716df85391bba8d0bd4df415612c3948bf5ceb10b2fefe4f273053a1171eb0",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_372.jpg",
+    "index": 2,
+    "prompt_sha256": "df2c62643105c21ac0f85d57558ad2a8116b016a73607ec6e884945be9d81c80",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_373.jpg",
+    "index": 7,
+    "prompt_sha256": "039a730401c7aa05a629467a221a719dcb624d4ab4f9a12b6a0e12b118344821",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_376.jpg",
+    "index": 34,
+    "prompt_sha256": "4d9d232f784d5aee81d9d9a684a7188a6fc2e7dc674bd56f5fb1b493d061c994",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_377.jpg",
+    "index": 16,
+    "prompt_sha256": "846700d819b0aa66b525645352554519444fa779988ac93f92d9a16a27dc896c",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_377.jpg",
+    "index": 43,
+    "prompt_sha256": "bb9a27ec95ee1ba80547baa422648407b991283201867d7fe3f5b7c8fc1dfb5c",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_377.jpg",
+    "index": 69,
+    "prompt_sha256": "09755126f9ba55a1551faf5df6d6bab37c426c4834504c0ed29464ee48f6dc81",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_381.jpg",
+    "index": 8,
+    "prompt_sha256": "26b4e9d61ceb5222ebf8c36648369db2d5361b00e245f1f3f677394aae8c6a4e",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_381.jpg",
+    "index": 64,
+    "prompt_sha256": "3d94167bde9a99f90803d1c5d80de3606739e75d13c78a33ae21b8f213385bf1",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_381.jpg",
+    "index": 86,
+    "prompt_sha256": "ba5c7d633ddc5741db1e9607755c262ee0bde23622e7779e794185fcb42a1b48",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_383.jpg",
+    "index": 16,
+    "prompt_sha256": "240bdc5cd8a4684befac7ea7829aa9419fe72785459713bb352085ab5f2f29af",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_383.jpg",
+    "index": 31,
+    "prompt_sha256": "e7fdf70b2ca3d8bb3f9ec64521d217ec4b19cf692fc94d5e32476634443fc6db",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_384.jpg",
+    "index": 28,
+    "prompt_sha256": "c1ae0083aa8123effaada4841226d0225ce8fe65c0b0480239b45819cba8aa3f",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_384.jpg",
+    "index": 67,
+    "prompt_sha256": "9b10819a0a3dd7e7388f01a7e606ebf5f2db9e04c55d7fcf502e98e4dd9e1b94",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_393.jpg",
+    "index": 8,
+    "prompt_sha256": "53e4660ce7d4bee878751663b171ed53fe99db2b2b2d3eaa59160a4e4d65e21c",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_393.jpg",
+    "index": 19,
+    "prompt_sha256": "8c10ed8f3216192711f1663e257aabc9921e773f67d7b79f0918c8f7b9c7b27d",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_393.jpg",
+    "index": 25,
+    "prompt_sha256": "da27eed70ddc877c84cee240f192bdebc431cc1b685198a94cae738a1f5ecb21",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_393.jpg",
+    "index": 48,
+    "prompt_sha256": "d584b38fbada5551ce1ceadd82474f7b9c078e28cb54bccb76d7013f1b2e22d7",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_393.jpg",
+    "index": 86,
+    "prompt_sha256": "3b4cc6d77588e7307493c2a292c27001e4f0a5df4f9f3fc6d2dbe815da01c29d",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_394.jpg",
+    "index": 7,
+    "prompt_sha256": "d5a7c207885f36c9358705d086d6eb3e60c1300776ab7d1d1736c02aaf343bdb",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_396.jpg",
+    "index": 22,
+    "prompt_sha256": "8be3e2518d0b2a74117300f120aa3566805a8b048b0996296c3c2eb5e41cd8ba",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_396.jpg",
+    "index": 25,
+    "prompt_sha256": "9c2c002acbd84317dad1eaf351b70c075c887a245ecc7d625ae816833010be82",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_396.jpg",
+    "index": 61,
+    "prompt_sha256": "1241cfaac3ec2cbd8e8389eb5f58bdabac949a489f9d5b983f1134c1ad437ec7",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_396.jpg",
+    "index": 82,
+    "prompt_sha256": "cbaeb403c532159f350fd02bdef5fe2df184b326501784af1b437487c50a66d3",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_396.jpg",
+    "index": 84,
+    "prompt_sha256": "8c3fc7cfb32a2e0ef5736630f3fb5fa4d89242f3adfeddac8b2b4ed09fbb4ed1",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_396.jpg",
+    "index": 95,
+    "prompt_sha256": "14d851c4f8fef555078d7fc56a9ee7ab1de6ce5a0e2a603c47c28ff27671a129",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_398.jpg",
+    "index": 7,
+    "prompt_sha256": "7d66cc61e20aa6de3c9774d0648f8f365d0cfdaf82b2e62954104f2001eb5f46",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_401.jpg",
+    "index": 17,
+    "prompt_sha256": "2ff32f17e2af7bb639bd32f13397fb84d3a93165f4434b4e2f02893226ab59ae",
+    "reason": "模組板破損使電流路徑中斷，局部電阻增加後形成明顯溫升。"
+  },
+  {
+    "key": "test/IR/image/test_403.jpg",
+    "index": 47,
+    "prompt_sha256": "fb22839f9ed4daa3bc43f8f0ea4761db592078158aa68686fc1df8e4725fa5a4",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_403.jpg",
+    "index": 75,
+    "prompt_sha256": "049ebb260a514d08a5713135af9c4d9f35c60323b89e480fe6083f51f59e2398",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_403.jpg",
+    "index": 81,
+    "prompt_sha256": "907ebc1d4510424b2669c82d96bd05a2a248d9c582c7610f0618b4928d8800f0",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_404.jpg",
+    "index": 8,
+    "prompt_sha256": "c0dc34e3323f4c480458488dea929447c96bb7c4df06e59bd74eb48dacae346d",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_407.jpg",
+    "index": 10,
+    "prompt_sha256": "07d6c778df7dc59dde4315a0ef613833d4c07081078c446c80c79fa4ca248339",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_407.jpg",
+    "index": 23,
+    "prompt_sha256": "624e3cd3abd7a4464c5dd347ab74d5c049cbb80ff1bcddf4953df2d0f062b1c3",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_407.jpg",
+    "index": 40,
+    "prompt_sha256": "f6baacdb9efe2c9948e84a6a9a83c6deec316d3ab144e88ebfcb14b48d7faf52",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_423.jpg",
+    "index": 46,
+    "prompt_sha256": "4c55e4eac21e641fc6d6bb7bf161a236d26acd20a32219d9eb6a327a67dd30aa",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_423.jpg",
+    "index": 49,
+    "prompt_sha256": "3f3bfbbcc10b5b735730493af6a16d7e1e18d3a9149663976fb2062cb6eabaf6",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_429.jpg",
+    "index": 39,
+    "prompt_sha256": "12bfaffa4f76fd267cad2a5ec91bf6f107fbe7e211f974690bd462164d2073d6",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_443.jpg",
+    "index": 2,
+    "prompt_sha256": "70f9995fd01328cea1193b09578394fe85cba047e0370516be404a0fb9eab385",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_443.jpg",
+    "index": 9,
+    "prompt_sha256": "7508a5dffe677a5497558955c517177606a32e2dc0c36bf08233dc382b0a1a63",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_464.jpg",
+    "index": 5,
+    "prompt_sha256": "e7ec01ed67000490f6a6921adda5c3ced68f78de6c0ef101eba994f8b89a7471",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_464.jpg",
+    "index": 55,
+    "prompt_sha256": "9eb5565f846b67b5338409023d7e5b579fc7d1c0117c0af4e921719567bced46",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_469.jpg",
+    "index": 76,
+    "prompt_sha256": "a5925dcc64ccdaea16e306d340c2a6442a529b8bcbd93122e41f7b7eeb603a9e",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_471.jpg",
+    "index": 0,
+    "prompt_sha256": "a50258f34a986a60b5d6cc996c87a8f3b3c138e3c2b8c27a9548a3646a73ddc0",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_473.jpg",
+    "index": 9,
+    "prompt_sha256": "9ff5de1486b8b1b98c041fef097f47e87e89d768582e3dc25f1a4e647e707343",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_477.jpg",
+    "index": 38,
+    "prompt_sha256": "3059373148dd3cf6f8e26708c61ca92978051ec64dd71879bdcba69631f020f4",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_477.jpg",
+    "index": 52,
+    "prompt_sha256": "6df0b78fcaa671ee856e212e57499f0e9c4ec4f1ce46c6f69443c1147647c360",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_480.jpg",
+    "index": 13,
+    "prompt_sha256": "c2a12cd41ba0c10f88287361a792f4cc7eb97dac43a883eeb96c76ca79ef33b3",
+    "reason": "推測模組內部存在隱裂或電性異常，導致該區域電阻偏高而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_483.jpg",
+    "index": 23,
+    "prompt_sha256": "309bbbe55779384a81a8222abde9f1f41cc65cd43244d843cbd1e1c7686905af",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_483.jpg",
+    "index": 26,
+    "prompt_sha256": "c634d24033b1d1905e268c2a0d0000af3c3bfb2b25628b3aa4b5164c15db5388",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_483.jpg",
+    "index": 70,
+    "prompt_sha256": "068a6be52dd8e54f379a8b9dfd88da10f127102701f178f62ace20648f5b356e",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_486.jpg",
+    "index": 5,
+    "prompt_sha256": "4341217959a9cdc914b36f1c6971957b6a3bfa6be2d43062353b20bd9f84e0a6",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_486.jpg",
+    "index": 9,
+    "prompt_sha256": "e2048b46705baba3d84f52ef6dacc0e22eeab3820149ffc204e156a23bb14a40",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_486.jpg",
+    "index": 11,
+    "prompt_sha256": "3301068aa294797fe6ea646c28e0476682b8c75595d16b4ee7aff08539510521",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_486.jpg",
+    "index": 27,
+    "prompt_sha256": "cdf3982ea272d9771cfbd2f58214ebb0e7c16eaac20a94b94b692244f1720f5a",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_489.jpg",
+    "index": 24,
+    "prompt_sha256": "56c44b2663afb7b641758eb890a2e0f2b679dfeb8e4dadb6b73a35bb956864b3",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_489.jpg",
+    "index": 47,
+    "prompt_sha256": "ab2d8615869bfeee6ff6469c4bdc4f7e7a4829678d82952e96207990be024c8f",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_489.jpg",
+    "index": 78,
+    "prompt_sha256": "5bb7a5e756932f2a417c8bae7fcf17270c835c58e4746ba122fb48ad461d51ee",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_490.jpg",
+    "index": 1,
+    "prompt_sha256": "a9d8fb48993272a55e65bcd2c48b9f072a7480051bad69d8d559f0bba2bf1fc2",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_494.jpg",
+    "index": 12,
+    "prompt_sha256": "5d9df0f488be0e2283d95035817621dbdc7df0190f6a8d1d1c0eebfd9f34fdaa",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_494.jpg",
+    "index": 35,
+    "prompt_sha256": "1f5a6a2a0b45d26837daee6c6738410fbca9bdcb215f245645156310a2c236d3",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_496.jpg",
+    "index": 10,
+    "prompt_sha256": "1679d4dbfc8faff52af2760f30f3d8d8b51f8715ae5de80d728a40dc69e55bef",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_501.jpg",
+    "index": 7,
+    "prompt_sha256": "9628cb7a557b76cd6619a326b828133803c652ba1bef54b498d9bf529fa95c4d",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_501.jpg",
+    "index": 8,
+    "prompt_sha256": "e2ccc0aa45cba3267a7ef38af9ee389674ef085a8ea0d31ed2a2e855e5e059bd",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_514.jpg",
+    "index": 13,
+    "prompt_sha256": "3b04371509be7c5bfda770d974b8a77e03efc8b29e2f954801b0cb8d984669a9",
+    "reason": "推測該電池串已被旁路二極體短接，或串內元件工作不正常。"
+  },
+  {
+    "key": "test/IR/image/test_521.jpg",
+    "index": 24,
+    "prompt_sha256": "0168ce56f1f3823f1d7992ac84852a49c284844affae492230de23a6074c8bd0",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_522.jpg",
+    "index": 4,
+    "prompt_sha256": "60539566d50a6c12d67c10182da6bcc30bc94064b3c3b6c343c5fc25c2cf73ad",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_522.jpg",
+    "index": 37,
+    "prompt_sha256": "813cb4776709ad21f2754783c69da36a3423db92665c4877ffa3674fbf6ae49d",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_524.jpg",
+    "index": 18,
+    "prompt_sha256": "1c822a0c182dd9724c18e00f19df1a3721fe69d500a3e7d8190c56b7acf61bd1",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_524.jpg",
+    "index": 42,
+    "prompt_sha256": "651977e03e1510c43d79da460351c5201eb7b8fa1d24ddf9511c925f8c18b48f",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_524.jpg",
+    "index": 53,
+    "prompt_sha256": "5e30c0792febbbf2aae5eb915bce98841a25d7e69a09abb79da7d7f0bb6438dd",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_524.jpg",
+    "index": 84,
+    "prompt_sha256": "b332afb78bb4ad43447b1e5a3f0d4fe09af9333842c8cc398e3164d648fd4f77",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_529.jpg",
+    "index": 28,
+    "prompt_sha256": "65c3857527afc63d51f4f47db422f3343ab1e48a7d476bbdbabd996fd1463771",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_529.jpg",
+    "index": 35,
+    "prompt_sha256": "387afa95da0714534005553911ae8e500055dffe5a0926cf4119039eeb34e08d",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_531.jpg",
+    "index": 10,
+    "prompt_sha256": "77d3a5d06e4141b90d407e66bf9384aab41356fc303e94ca95cfbf703dd90bb4",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_531.jpg",
+    "index": 26,
+    "prompt_sha256": "79e52879a7dba486056f4bc107d6d8a59d82e66f94f13f831bf13393513f6b4b",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_531.jpg",
+    "index": 57,
+    "prompt_sha256": "ff1c1992c02ebc587e39a0b35ca2864b3b4c332c5025fb04516872908498b19a",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_531.jpg",
+    "index": 92,
+    "prompt_sha256": "ec6be631770f81535e9cffca290178243b956be6245fe5fa787e9c8fa13d4b72",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_534.jpg",
+    "index": 9,
+    "prompt_sha256": "71a51d0044a2dbb763f547699e72cb5491e14b4cf56ae332ab1e200107d51378",
+    "reason": "推測模組板破損導致導電截面減少，電阻增加並於該處發熱。"
+  },
+  {
+    "key": "test/IR/image/test_534.jpg",
+    "index": 34,
+    "prompt_sha256": "b64542b6f5523a6a2973cdb5c9d91149ff890dcf397a9606d8f2fe8f28dfbf6c",
+    "reason": "推測模組板破損導致導電截面減少，電阻增加並於該處發熱。"
+  },
+  {
+    "key": "test/IR/image/test_534.jpg",
+    "index": 90,
+    "prompt_sha256": "f7f9b4f117f3691fff8bce7f10fd88b6f02ae6408c1b3110d1f68d8524f9ee34",
+    "reason": "推測模組板破損導致導電截面減少，電阻增加並於該處發熱。"
+  },
+  {
+    "key": "test/IR/image/test_536.jpg",
+    "index": 4,
+    "prompt_sha256": "de34f3a1451315e184f468e46f0866ee7fb6aabd370ad25baf2beb50c6dcb2a7",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_538.jpg",
+    "index": 18,
+    "prompt_sha256": "b5a990b903237a2a573b641021fecc2ba57986defb95fec872a4460f05f794e2",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_542.jpg",
+    "index": 16,
+    "prompt_sha256": "f93e531d03cb1ecdf010de26fd8a69725ab13d1e7ab6dc2b80a2b710d24a4a68",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_543.jpg",
+    "index": 32,
+    "prompt_sha256": "e4dda6883f8b3051972cec9287a163a58081d89eac9922e2ad51d84a75c83a41",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_544.jpg",
+    "index": 13,
+    "prompt_sha256": "cb871217c1f5421b2f32af55518fcaab62d4ec3e5c5e15e07281685b509db0cf",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_551.jpg",
+    "index": 43,
+    "prompt_sha256": "2f930a24f90a6f393d664751266097581edacb5ffc80c8da66cc40bf57dc2617",
+    "reason": "推測模組板破損導致導電截面減少，電阻增加並於該處發熱。"
+  },
+  {
+    "key": "test/IR/image/test_554.jpg",
+    "index": 2,
+    "prompt_sha256": "7afec1c0e94e1b134c1f0ba60e4bed6a7b331d444c04b9bc61b5e05f47824efa",
+    "reason": "推測模組板破損導致導電截面減少，電阻增加並於該處發熱。"
+  },
+  {
+    "key": "test/IR/image/test_557.jpg",
+    "index": 30,
+    "prompt_sha256": "423732bec7b7b301c69d7c5630ac2b96663726f86d6c00c99bad3dd1a773f782",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_557.jpg",
+    "index": 44,
+    "prompt_sha256": "18a319875cfae71d417567b11bfe69c24fd65f95d3d3a75cab9218d8a8bfe03e",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_562.jpg",
+    "index": 6,
+    "prompt_sha256": "cb55343ac29b86dbeeac35e320aedeeecd772ff356b71f325d9ee8b2aa5bae89",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_562.jpg",
+    "index": 26,
+    "prompt_sha256": "20231f21696fb05c4d3ebcabb379280bbb76544028ca825e3ae457f5152a9337",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_562.jpg",
+    "index": 35,
+    "prompt_sha256": "c57b0418dec0073339029edefa3375cc697d4937e4f3b34e86493b6c698ca3a1",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_562.jpg",
+    "index": 53,
+    "prompt_sha256": "e01641ab69f1d36522ed596e167baaf4a8a151c56a9aedefd8fcbf6f2ac30124",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_562.jpg",
+    "index": 77,
+    "prompt_sha256": "212be8982634ce3b6c7c13178291adde3797cdddc5d57619f3f9b8c9e0a1958e",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_562.jpg",
+    "index": 101,
+    "prompt_sha256": "4e022d807906a8244d42e520a743cdbbe861f05841b3c615a9e4dd76a90c2544",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_564.jpg",
+    "index": 3,
+    "prompt_sha256": "8e6127c5b14deebf25d9aedfe991032121716c6724b45c7cc138dda8a7adafe1",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_564.jpg",
+    "index": 6,
+    "prompt_sha256": "7103879784bee8605b31820d46fbcdc63691217d136c45bff8f96260a7f2d774",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_564.jpg",
+    "index": 9,
+    "prompt_sha256": "5330327e7fe922ceed5ab273fc591a5800834be14f59fd79951b790abac0f37d",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_564.jpg",
+    "index": 15,
+    "prompt_sha256": "1f185516e38a74895f48e73b8975eb59ac29ab5420654cc0b69267d1dd8f373e",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_564.jpg",
+    "index": 36,
+    "prompt_sha256": "6a5f4313c8ec53be659d616a643e412e293726358e8ad2ceae556aae3c2f6a90",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_574.jpg",
+    "index": 47,
+    "prompt_sha256": "b7fc9f84bbb70a66dfb3a14527ed8d643733bfe8b5257362b98b75b0ac0fbff2",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_575.jpg",
+    "index": 40,
+    "prompt_sha256": "6af21e5fb21ef8fc7585558b5c43749b7e8579324c45f4c8496cae61a55fe5ba",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_575.jpg",
+    "index": 43,
+    "prompt_sha256": "fdedf489587882caf90177dd3df4fec37658047e664a2e6486fef91a54fdf03c",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_576.jpg",
+    "index": 3,
+    "prompt_sha256": "8b3d08440d05cffc6a150047b19f0311185ad2fb7acdbbd18fe82d942b5231c9",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_576.jpg",
+    "index": 29,
+    "prompt_sha256": "8ee0456e434cdadab7227a3b6519bb6da043ac7e2e2496637bf65912a9a77fd1",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_580.jpg",
+    "index": 25,
+    "prompt_sha256": "c5d908334efa44b9cd88d9b5c3bdb015ddfa77c7f9a135a914601afc388cad2a",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_585.jpg",
+    "index": 7,
+    "prompt_sha256": "2d29b14e9fb2d946136155dbcf57847abe467e2bac6d22019bb80c154eba82ab",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_585.jpg",
+    "index": 47,
+    "prompt_sha256": "e2b86051040024f5a0902816dd26635705e4937630bc7ec3d95b380b585abd93",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_585.jpg",
+    "index": 58,
+    "prompt_sha256": "dca5a639dc148ac0ab0451ec6bad402b9f775238170a38f5033dff06efbce2c8",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_586.jpg",
+    "index": 93,
+    "prompt_sha256": "94df97afc3988d50b77b17862e7244cbe66d81a303588709553ab292a2c69a39",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_593.jpg",
+    "index": 18,
+    "prompt_sha256": "cf6bba1eca133374c02180d8c3a5031dcde8af250378bf62ca92cdfcb605d61d",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_593.jpg",
+    "index": 41,
+    "prompt_sha256": "2b3cbf2dca114ea22d12c1baba910b121d60e2f1ffca510d3d255883ad81febd",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_598.jpg",
+    "index": 10,
+    "prompt_sha256": "1bb9063824a139a3e8df9f7aec25e218573ee1ab56cf88967b08b870e54c7e2c",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_598.jpg",
+    "index": 11,
+    "prompt_sha256": "0073c9bffd2b6edc2c095db3176b14d35ac437a94a50bb80cf60a357aa98b0b1",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_598.jpg",
+    "index": 26,
+    "prompt_sha256": "e82829077f8039f0ced2752bdae0e10fd98ace43efb5b5cf762667181debaad0",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_603.jpg",
+    "index": 21,
+    "prompt_sha256": "50c2fee74a9e207c4e16172095d76548f762de77d4a093abe8736e5586a6cadc",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_603.jpg",
+    "index": 36,
+    "prompt_sha256": "6e85d0b9353db8ed724edf6aa4b055de352ce89d717a2b2d28bdb11658d3f901",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_603.jpg",
+    "index": 61,
+    "prompt_sha256": "54107f5f26ebe2e6a1ba7295e3bd1b8b0d82f32c0c25eed92e03466423f079d2",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_603.jpg",
+    "index": 68,
+    "prompt_sha256": "525104724c0b9818c695e107bf87c7bec566aec239dfa43fbeb5381eadd90413",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_603.jpg",
+    "index": 91,
+    "prompt_sha256": "1d55f2fb4e9da31319402617059733d2b9e744a97977620159e2519643fbb3bb",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_605.jpg",
+    "index": 0,
+    "prompt_sha256": "3a9b8caa9b7ff529ff510879c7781a40984733f678001f4db2509c47d5ce8e81",
+    "reason": "推測模組板破損導致導電截面減少，電阻增加並於該處發熱。"
+  },
+  {
+    "key": "test/IR/image/test_613.jpg",
+    "index": 2,
+    "prompt_sha256": "3babfe577bfcc8f669a8de8a774938ce07d43ed6c9fe77a7b631b3e3fafad221",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_613.jpg",
+    "index": 7,
+    "prompt_sha256": "462431842870f07ab5ace44b2e2610aa6ecd1d065380ca5128af179ab4d6c057",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_613.jpg",
+    "index": 10,
+    "prompt_sha256": "aa7fbe32e2691415abcae75efc7f238bcec2fd493303abc0faf965a10222b607",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_613.jpg",
+    "index": 11,
+    "prompt_sha256": "2804a621d40d7c17a8f907f9bb7688f7d55a4f319b3a413f46618da6734bc6bc",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_613.jpg",
+    "index": 25,
+    "prompt_sha256": "6e760be86fab447c11dbf670236aa5d9bb23424ecc32d7f700d6a37d5dd3d24b",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_613.jpg",
+    "index": 42,
+    "prompt_sha256": "a3dd6f2c87f6155ea9139229890c0b29c5ffbaf12b11453ca5e810616a0147eb",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_613.jpg",
+    "index": 66,
+    "prompt_sha256": "6887b8c7692ecf3f52bc2f1e146bf1b3659a99e916a5c27e44846852ef36c94c",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_613.jpg",
+    "index": 73,
+    "prompt_sha256": "6fd53bfeae48b6b4a33ea2d74f52c1b9f23acbbc357857cdf902f1ff35fdca8b",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_614.jpg",
+    "index": 66,
+    "prompt_sha256": "4a10642b108342fc2c03bffce3d16e7263f22a9248586ad118e6d76b0be1b736",
+    "reason": "推測模組內部存在隱裂或電性異常，導致該區域電阻偏高而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_616.jpg",
+    "index": 1,
+    "prompt_sha256": "459b5a8986f655ba5b8590d45cbfdb392de958767159a97f66253b7872525776",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_616.jpg",
+    "index": 18,
+    "prompt_sha256": "4d1d51ac5029c879517bb82193844357bd588d4b32f52a1106b1dbc54dea846b",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_616.jpg",
+    "index": 29,
+    "prompt_sha256": "f39f3e4591af8c886f78c11165154117da20e7121beda817621e90d5f9e4128c",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_616.jpg",
+    "index": 44,
+    "prompt_sha256": "6a5797838973e9c38be32b2a38a65c0673df193d326ff1bfa948cecd1946d6b4",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_616.jpg",
+    "index": 73,
+    "prompt_sha256": "2759842561911944ff31f774f899e2d921988db28108ad482af757ab803e7d3d",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_616.jpg",
+    "index": 77,
+    "prompt_sha256": "70deff4cea8423d7b10a47a69f49aba0e76ebbd5f1a6504cac5a73ccffc2760d",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_617.jpg",
+    "index": 38,
+    "prompt_sha256": "12d478cd8fe24f63674a66806024f2a1b61ecf775c423fea270d3f604f451aaf",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_617.jpg",
+    "index": 66,
+    "prompt_sha256": "ed4f37e4dc63bd5efc730ecb09301eb5aaf4417af48728b727fee653bfb5485c",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_621.jpg",
+    "index": 38,
+    "prompt_sha256": "6e02ed31eb147dff46e020f971330111bf8ac788371c87f26b4da4421d9bd46b",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_625.jpg",
+    "index": 52,
+    "prompt_sha256": "946e8d3d79d5b9d3ef535ee96d57a091180f2e29a947479cd4ab066594d4c89f",
+    "reason": "推測模組內部存在隱裂或電性異常，導致該區域電阻偏高而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_626.jpg",
+    "index": 4,
+    "prompt_sha256": "6cc4946d9dff07aff9279ce5d6126850a32a4ba5dbf2097fdd43b0406d2252d5",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_626.jpg",
+    "index": 69,
+    "prompt_sha256": "61453c74a336243ed7df8f41f5b499cb747da05343687b7666ea92d8a08dfc71",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_626.jpg",
+    "index": 76,
+    "prompt_sha256": "2cbc0dc12cbde5d0e38b4f26718a3f09ddd100e80eff14a223d651acb0c3082b",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_626.jpg",
+    "index": 81,
+    "prompt_sha256": "5152159d24042f4adca6981c911140ee60660c1adc6f545eec8e26eac6a5eed2",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_627.jpg",
+    "index": 5,
+    "prompt_sha256": "5fbb8406d216a3085360fcdcd2c2fc0a4ece2b75a52742ac168a5fa6447a40f5",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_627.jpg",
+    "index": 14,
+    "prompt_sha256": "1f5543a3162ee3bb333cf93a2faad3deaab74cd907c3b131a5db0500c7695682",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_627.jpg",
+    "index": 22,
+    "prompt_sha256": "5513468bdc8aafdb4a93ea679bc3a85ce7add953907eacbc15901ae3e06d5966",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_627.jpg",
+    "index": 26,
+    "prompt_sha256": "9b224546adc08a10d7712ff616d8aab695bb7beddca1b6868569a24e0e6863a5",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_627.jpg",
+    "index": 32,
+    "prompt_sha256": "b1726c59c15ef3f3656f25cec3079efd4e5728584a9703de80e997adf966aa9f",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_627.jpg",
+    "index": 111,
+    "prompt_sha256": "20e4a80c27c864793c0363dca9ffa748ca135fc625fb8f919aba1107db41a6d2",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_630.jpg",
+    "index": 91,
+    "prompt_sha256": "610412385c44546309e99d1b9309bda485d25a3d7d1701ed070cd258b8268953",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_633.jpg",
+    "index": 0,
+    "prompt_sha256": "cfcbd578bd70820f14b23dc0ca7d3caaadf9a65d911bd091396578560917e3e2",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_636.jpg",
+    "index": 2,
+    "prompt_sha256": "55705fc7b5ac093c163304f493556b7778092a3db498b642435467b6b4a28961",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_636.jpg",
+    "index": 3,
+    "prompt_sha256": "a345a507a4f6201db2e803e0df1ea46c9b98a6ef4add45692c5a9f1862d49653",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_636.jpg",
+    "index": 25,
+    "prompt_sha256": "2fa6d47ef9000cda758c975ece65a026a39bd189dc1e6ff47fdeb23da4ebfc38",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_636.jpg",
+    "index": 39,
+    "prompt_sha256": "4b786255181e1403b1ba16d8dd3475be96876fd9f9017c4594ad3c56bae9ca20",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_636.jpg",
+    "index": 59,
+    "prompt_sha256": "ba6736ddd9ad3b2966c3fe57214ea63b4d968b53099e9b12137f75a55be67c47",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_636.jpg",
+    "index": 70,
+    "prompt_sha256": "1aa03ce7f5c8c3e931ac98df89c946d030adff5c233f82bd13c1b8dfdf1d48fa",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_637.jpg",
+    "index": 8,
+    "prompt_sha256": "bb3c81ce6150e81b88771b04616381232e3724acc1b4e7a7cdafd8182afbfd2f",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_637.jpg",
+    "index": 12,
+    "prompt_sha256": "60c7a5919225d2c849723ddcc76637567d2ce052de450b67777f79c57010f2f6",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_638.jpg",
+    "index": 5,
+    "prompt_sha256": "0759febde699694a121d3814979e76f76bb86af3b138065fbbf403b9107f01cb",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_638.jpg",
+    "index": 6,
+    "prompt_sha256": "c4f9aaca8fa520374ae0833130c78130ae3ca541602e1d5f11043be39c62c497",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_638.jpg",
+    "index": 10,
+    "prompt_sha256": "57437182b868124023f4da0c3746242363a62b81d671c923d858166670eb06b0",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_638.jpg",
+    "index": 11,
+    "prompt_sha256": "7726357ab0bed56e9aadd5d059c7f8a33f17e4c3af0d050ff2938eff2098cc42",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_638.jpg",
+    "index": 19,
+    "prompt_sha256": "a02ebcb374914de92926fc2642d4d9b0567feaae9dec617bb3d04a0fdbadeda5",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_638.jpg",
+    "index": 25,
+    "prompt_sha256": "1ed315390e0f35adb9a6d54639ca589e3a7c253594c7153f2385bf88aadf849f",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_640.jpg",
+    "index": 11,
+    "prompt_sha256": "cc734330b37bb9389950dc676bc1812d50569c2f9769ff867811495a4e773656",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_640.jpg",
+    "index": 12,
+    "prompt_sha256": "57ac657272973d39f5c62495bf1586df8e3282ef4f2cb57bd3eb5a62a69107b1",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_640.jpg",
+    "index": 15,
+    "prompt_sha256": "28e75923f686958f64015f033875b06a4dfdcc82a369028ce818d62c55fd771d",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_644.jpg",
+    "index": 31,
+    "prompt_sha256": "4ef9e7ba2dc407ded6d30ccbb0b45f6272d0d28d463ae4e1f2c2185bd4d59365",
+    "reason": "模組板破損使電流路徑中斷，局部電阻增加後形成明顯溫升。"
+  },
+  {
+    "key": "test/IR/image/test_644.jpg",
+    "index": 48,
+    "prompt_sha256": "53b597e2111f0198b9e3dfbbc5703fd2410190c1b1eb9e69101ef290db1563d8",
+    "reason": "模組板破損使電流路徑中斷，局部電阻增加後形成明顯溫升。"
+  },
+  {
+    "key": "test/IR/image/test_644.jpg",
+    "index": 63,
+    "prompt_sha256": "6491509f6b8f7d868f645debece02804784e61da6bae097049fe11bd1d9d2841",
+    "reason": "模組板破損使電流路徑中斷，局部電阻增加後形成明顯溫升。"
+  },
+  {
+    "key": "test/IR/image/test_644.jpg",
+    "index": 71,
+    "prompt_sha256": "34d8d7582906bc5abd293d5bc6ee2226971968a4b3ba462d3af9b7e0e574d514",
+    "reason": "模組板破損使電流路徑中斷，局部電阻增加後形成明顯溫升。"
+  },
+  {
+    "key": "test/IR/image/test_644.jpg",
+    "index": 80,
+    "prompt_sha256": "fd2cd596945b3302b37b48e34f956799d0712fa2b23aba097ebee92b812b2dac",
+    "reason": "模組板破損使電流路徑中斷，局部電阻增加後形成明顯溫升。"
+  },
+  {
+    "key": "test/IR/image/test_648.jpg",
+    "index": 20,
+    "prompt_sha256": "d6980f49d69848bf1c8da6695e38431d4ef7c75ccab1a047e76f61bfd6e5dfa0",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_648.jpg",
+    "index": 33,
+    "prompt_sha256": "0960db8d70b2d04d67baecb851d38d0065b8a8be5f8baf3d9340452cd4a7d771",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_648.jpg",
+    "index": 68,
+    "prompt_sha256": "837bac9db6f2e3f22c2085f079676babd043f1e62c86359354db654cab68fb10",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_655.jpg",
+    "index": 7,
+    "prompt_sha256": "9dc49cd52adb5a608cc9496b2f5c1355578e0392b2f99e6de260042ba3f40957",
+    "reason": "推測模組內部存在隱裂或電性異常，導致該區域電阻偏高而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_656.jpg",
+    "index": 7,
+    "prompt_sha256": "7b536b4e38c81f954d115c345f740b085b77dc6c0c6c04f498d82035cc2359c1",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_656.jpg",
+    "index": 13,
+    "prompt_sha256": "a6cf18dd3bdb64840a925ce36325d7e85cb78d97aaf434ec72a766854346a79a",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_656.jpg",
+    "index": 33,
+    "prompt_sha256": "b8250a5ef3221d091c2e4245794a80d4a3b35e3bacc04b48b68c61017dc3bec1",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_656.jpg",
+    "index": 43,
+    "prompt_sha256": "296423d142ee52a9415b2aca144ae81b6036c0ca9b8a77733bb26522ea91fbaa",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_657.jpg",
+    "index": 1,
+    "prompt_sha256": "eedb4cb503ffb0c80506fbb6a0aaccd698b7272792b91fe660216da7a1d4603b",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_660.jpg",
+    "index": 13,
+    "prompt_sha256": "47d3080d2a04665e6876ae2b96be1f01ff372247f67fb54252ccbf3dcb98f0d6",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_660.jpg",
+    "index": 28,
+    "prompt_sha256": "9b3f7e8325a46c55459215f9caa466f0a015f9c8a5edb6313e57a46fe350f4fd",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_660.jpg",
+    "index": 30,
+    "prompt_sha256": "ee941def80a77e0b472e0143ae3a4a7a7c7a8055bc2d52d3f184e4b925146aa0",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_660.jpg",
+    "index": 63,
+    "prompt_sha256": "fc81ff3df85479d05ef9cc2fbe38b5390577326703209e27b4378b5c986f8e4d",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_660.jpg",
+    "index": 88,
+    "prompt_sha256": "b7e9d2e10bef5bbfde3b0f32c274b6d66ae06bba39bad755eb976f7f9fd73970",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_665.jpg",
+    "index": 10,
+    "prompt_sha256": "116f71445b83d7a70eb0b17ef97086ff81bd521a5a84bb83c86392fb0a4e0dfe",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_668.jpg",
+    "index": 0,
+    "prompt_sha256": "9406fce76d2038ea70c80d2adcdfda9bedaae7c893a9f2f61e22f8265d00b451",
+    "reason": "推測模組板破損導致導電截面減少，電阻增加並於該處發熱。"
+  },
+  {
+    "key": "test/IR/image/test_670.jpg",
+    "index": 24,
+    "prompt_sha256": "c486d89482fefd088e72000c60f2c893f510bdc20c3256ba18bc6cb825c8552a",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_671.jpg",
+    "index": 0,
+    "prompt_sha256": "547eadb2e7f4c7b8a699104c48e7546f108482314603c9a27913e9631af49c90",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_671.jpg",
+    "index": 3,
+    "prompt_sha256": "899849f9382b1a2016ae90c2942275b2e13632061713ab8dabed478055a117ec",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_671.jpg",
+    "index": 62,
+    "prompt_sha256": "d104cb0482baa24b6dcc7822b7aaa9d0627311cf8bd2a9affc104250211d1b56",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_671.jpg",
+    "index": 65,
+    "prompt_sha256": "9bcd75cf7dd540810c28fa1f9f5443620e6bf2cca8718d9b553c01fe317e0300",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_675.jpg",
+    "index": 9,
+    "prompt_sha256": "142042a7c1f7664aeb09ed6c3d9d79f58915b0d3c333ff08292ef161b8cba2e7",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_675.jpg",
+    "index": 15,
+    "prompt_sha256": "38b0a495f10f8e2616133c96bd91f3f5911f3be54a734d08ed34666dcf209ffd",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_675.jpg",
+    "index": 19,
+    "prompt_sha256": "1f5669cab314720fa4ed591acd311678c2f19b5827696f19962d6c153a517aeb",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_675.jpg",
+    "index": 23,
+    "prompt_sha256": "284ee5832a0d47ab069d67e39c5541842aeb5404d3048baa8b73a7bdf8d1773b",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_675.jpg",
+    "index": 47,
+    "prompt_sha256": "c1c6e7d93e3afd93ff458ae1244f080fbb738240b99a60a5cc0d9393f1d241bb",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_675.jpg",
+    "index": 54,
+    "prompt_sha256": "34f22ac80602746fdfcb3e1302be679b2fa49cbc249b4571bb21d68804cbdd3a",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_675.jpg",
+    "index": 68,
+    "prompt_sha256": "198e2ff4f230be6cae88fbedfc5a1bbba3ab20827d3a4bd60f7e6d30f95a722c",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_676.jpg",
+    "index": 13,
+    "prompt_sha256": "ed56b4314be9cf38c19d08223005434723b26610f6212ea5937617d13fbe6a6e",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_676.jpg",
+    "index": 24,
+    "prompt_sha256": "cb10702775eb3e31d697e1e8b6034af5fbb302b7f52278af53489bd982accc01",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  },
+  {
+    "key": "test/IR/image/test_685.jpg",
+    "index": 40,
+    "prompt_sha256": "a531a47c10d283aa890fe2eecce34ed9d45a64bf7fbeb06002a3cd9d8b287326",
+    "reason": "推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。"
+  },
+  {
+    "key": "test/IR/image/test_688.jpg",
+    "index": 24,
+    "prompt_sha256": "125f4d7660e4a5d920b37f55fcc5756d61bb902c7277fb00b956e8548e23c4d0",
+    "reason": "推測部分電池串運作異常，或其旁路二極體已進入導通狀態。"
+  },
+  {
+    "key": "test/IR/image/test_689.jpg",
+    "index": 21,
+    "prompt_sha256": "7f3bbfcc1b0706df5c85afdfad3094d88e6fd50a6e216b37ebfbe6207fc2560a",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_691.jpg",
+    "index": 10,
+    "prompt_sha256": "fa4dae2a89875f7c5e83cef3c7e737fc648644a5fa78eb7609a8d575dc68b213",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_691.jpg",
+    "index": 15,
+    "prompt_sha256": "ba03165cff727bebdbaa80fdf6c8b8551ca4eb0d6911c50f17fb8cbdf0b163a2",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_691.jpg",
+    "index": 16,
+    "prompt_sha256": "c6549f4003ce6585c4a3896baa0b757f998811f93292dbb383c59df035cc5604",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_691.jpg",
+    "index": 29,
+    "prompt_sha256": "7a87ed3b48ac554a923c5b9edc7fe37cef0187659ff2488f140a1875fdc18062",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_691.jpg",
+    "index": 54,
+    "prompt_sha256": "ca9f3dde2c33ccb2b6815838ea5cf2883da1cb4692c9550986814d821ba1b66e",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_694.jpg",
+    "index": 4,
+    "prompt_sha256": "f1558342ce91c069f94f2efab04a6cfeb53bad163edcb013d344ecaa7e382bed",
+    "reason": "推測可能旁路二極體導通/異常或部分電池串工作異常。"
+  },
+  {
+    "key": "test/IR/image/test_694.jpg",
+    "index": 63,
+    "prompt_sha256": "62ebb49bee3b9abf6d12aae36bfd01d14459d06b7c825e7068996a9601bfb22b",
+    "reason": "推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。"
+  }
+]

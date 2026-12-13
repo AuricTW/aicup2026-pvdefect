@@ -1,0 +1,6 @@
+# Rule steps (L2), feature scripts and report tools. CPU only. Python 3.12.10, Windows 11.
+numpy==2.4.3
+scipy==1.17.1
+opencv-python==4.13.0.92
+shapely==2.1.2
+pillow==12.1.1

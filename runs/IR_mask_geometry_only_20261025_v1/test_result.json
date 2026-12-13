@@ -1,0 +1,13 @@
+{
+  "split": "test",
+  "reference_sha256": "7abd049ad0d9a0295e025138e2c71a25431ebd889987f2b41fc80c92b4b8099a",
+  "modified": 592,
+  "diagnostic_shape_modified": 592,
+  "objects_classes_confidences_and_text_unchanged": true,
+  "model_weights_unchanged": true,
+  "full_pipeline_group_independent": false,
+  "auxiliary_PV_exposure_not_excluded": true,
+  "elapsed_seconds": 362.05882453918457,
+  "protocol_sha256": "22a24312e8cb96cfdcbee8d028f97c7735d17cc47fc612f5c48a8d74f6656277",
+  "test_candidate_generated": false
+}

@@ -1,0 +1,19 @@
+{
+  "workspace": "D:\\SideProject\\AI Cup\\PVDefectVLM",
+  "legacy_roots": {
+    "D:\\PVBase26_20261025_v1": "D:\\SideProject\\AI Cup\\PVDefectVLM\\_runtime\\legacy_20261030\\PVBase26_20261025_v1",
+    "D:\\PVComp26_20261029_v1": "D:\\SideProject\\AI Cup\\PVDefectVLM\\_runtime\\legacy_20261030\\PVComp26_20261029_v1",
+    "D:\\PVDino26_20261025_v1": "D:\\SideProject\\AI Cup\\PVDefectVLM\\_runtime\\legacy_20261030\\PVDino26_20261025_v1",
+    "D:\\PVGap26_20261025_v1": "D:\\SideProject\\AI Cup\\PVDefectVLM\\_runtime\\legacy_20261030\\PVGap26_20261025_v1",
+    "D:\\PVGroup26_20261025_v1": "D:\\SideProject\\AI Cup\\PVDefectVLM\\_runtime\\legacy_20261030\\PVGroup26_20261025_v1",
+    "D:\\PVGroup26_20261025_v2": "D:\\SideProject\\AI Cup\\PVDefectVLM\\_runtime\\legacy_20261030\\PVGroup26_20261025_v2",
+    "D:\\PVInit26_20261027_v1": "D:\\SideProject\\AI Cup\\PVDefectVLM\\_runtime\\legacy_20261030\\PVInit26_20261027_v1",
+    "D:\\PVLoss26_20261029_v1": "D:\\SideProject\\AI Cup\\PVDefectVLM\\_runtime\\legacy_20261030\\PVLoss26_20261029_v1",
+    "D:\\PVMaskGeom26_20261025_v1": "D:\\SideProject\\AI Cup\\PVDefectVLM\\_runtime\\legacy_20261030\\PVMaskGeom26_20261025_v1",
+    "D:\\PVPol26_20261029_v1": "D:\\SideProject\\AI Cup\\PVDefectVLM\\_runtime\\legacy_20261030\\PVPol26_20261029_v1",
+    "D:\\PVPolAug26_20261029_v1": "D:\\SideProject\\AI Cup\\PVDefectVLM\\_runtime\\legacy_20261030\\PVPolAug26_20261029_v1"
+  },
+  "physical_storage": "D project _runtime; no C migration",
+  "temporary_links_only": true,
+  "organization_audit": "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\storage_review_20261030_v1\\organization_post_audit.json"
+}

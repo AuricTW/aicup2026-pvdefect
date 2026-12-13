@@ -1,0 +1,20 @@
+{
+  "frames": 1046,
+  "dimension": 1536,
+  "features_RAM_only_bytes": 6426624,
+  "row_index_RAM_only_bytes": 213448,
+  "generic_encoder_model": "facebook/dinov2-base, frozen original pretrained weights; no thermal initializer and no target fitting",
+  "encoder_weights_sha256": "d73036b56966966d07975d696bde331762f37297e2f095de8cea0040c3aa0841",
+  "generic_full_state_sha256": "751e3f66c68647281d5da71bf5c898a7d51f8aa89e24452c483066f52d8059fb",
+  "all_generic_weights_unchanged": true,
+  "input": "Full same-stem companion EO RGB image; centered square gray124 padding, PIL bicubic224, ImageNet mean/std; no spatial ROI registration",
+  "context_role": "Global scene condition shared by IR proposals in that image, not a claim of physical module correspondence",
+  "source_images_all_SHA_verified": 1046,
+  "all_raw_CPU_to_CUDA_batches_bit_exact": true,
+  "no_GT_labels_used": true,
+  "raw_EO_pixels_sha256": "4d5b5f65868137f235474f77e8017cb79e8cfef8e354b06e4dddd468614cea45",
+  "feature_values_sha256": "14d20ffa13d4726da2757a8490947875de1a627ff979a30c45df4e56d142ba6a",
+  "row_index_sha256": "4f02d9acc90b678b5c6fb1607924835274328d0d1866cebff090b62a218c5209",
+  "no_disk_pixel_or_feature_cache": true,
+  "elapsed_seconds": 135.1792860031128
+}

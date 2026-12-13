@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "raw_crop_training_pixels_bit_exact": 89,
+  "all25_unmatched_training_fallbacks_included": true,
+  "canonical_known_training_pixels_bit_exact": 3,
+  "purpose": "Crop-port regression, not independent generalization evidence",
+  "no_Torch_or_GPU": true,
+  "no_test_images_or_labels_read": true,
+  "no_fitted_parameters": true,
+  "required_inference_runtime": {
+    "cv2": "5.0.0",
+    "numpy": "2.2.6",
+    "Pillow": "12.3.0"
+  },
+  "source_bindings": {
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_canonical_candidate_fullfit_20261031_v1\\input_preflight.py": "99e518317302511060660a9177d5c79453cd24ec5d0a9f9cb9f6bb7c0a11bdf0",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_canonical_candidate_fullfit_20261031_v1\\input_contract.py": "bead7a7149171d37da36bf7dbc5ebe67d637fd33168d60576032fc0ae2ba69bd",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_roi_adaptation_20261030_v1\\gpu_trial.py": "2fd2cda9fd8895f5d08385eaa1ba819328ba52401ff221d37e8d95f7dd6ae8f4",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_roi_adaptation_20261030_v1\\rows.json": "9c6ebdfceac1cedd10b6139cc743bf18233e037ed2a08e6bb9eb218337723e7a",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_roi_adaptation_20261030_v1\\crops_uint8.npy": "e997e073dbe21c4f329118f5b9fe8f8966e0d5a6243ccfdbad6fdc07cc59351d",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_module_rectify_transfer_20261030_v1\\module_transforms.jsonl.gz": "e0c8c242b11057433ca22b7a9c5197b57e3b7695661429c5422a6fa3063f47fd",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_module_rectify_pilot_20261030_v1\\extract.py": "51d57040915a53bb0775fe75b0a11926636dbe18c81b55300d8ca8e4eb5483af",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_module_rectify_pilot_20261030_v1\\known_training_misses_raw_vs_upright.png": "0747c22267426368fee237d378ab14474b3a17010f1508b03c80e798a55ae74d",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\IR_mask_geometry_only_20261025_v1\\mask_geometry.py": "3c4026726c1cecee5d490a62867e4a065e0ed6f3e3878fd928fc2cc8193b5820"
+  }
+}

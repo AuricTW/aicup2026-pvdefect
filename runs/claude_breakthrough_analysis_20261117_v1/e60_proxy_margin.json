@@ -1,0 +1,178 @@
+{
+ "coef": [
+  0.995,
+  -0.915,
+  -1.441,
+  -1.637
+ ],
+ "err_Yf0": {
+  "mean": 0.0033,
+  "sd": 0.0117,
+  "n": 234
+ },
+ "err_Yall": {
+  "mean": 0.0018,
+  "sd": 0.0087,
+  "n": 234
+ },
+ "logo": {
+  "G02": {
+   "coef": [
+    0.975,
+    -0.615,
+    -0.748,
+    -1.464
+   ],
+   "err_mean": 0.0015
+  },
+  "G06": {
+   "coef": [
+    0.995,
+    -0.91,
+    -1.477,
+    -1.641
+   ],
+   "err_mean": 0.0153
+  },
+  "G08": {
+   "coef": [
+    0.995,
+    -0.938,
+    -1.43,
+    -1.641
+   ],
+   "err_mean": -0.0
+  },
+  "G09": {
+   "coef": [
+    0.994,
+    -0.771,
+    -1.572,
+    -1.603
+   ],
+   "err_mean": 0.0039
+  },
+  "G12": {
+   "coef": [
+    0.995,
+    -0.909,
+    -1.455,
+    -1.637
+   ],
+   "err_mean": -0.0056
+  }
+ },
+ "margin": 0.0192,
+ "test_switch": [
+  "test/IR/image/test_015.jpg",
+  "test/IR/image/test_094.jpg",
+  "test/IR/image/test_097.jpg",
+  "test/IR/image/test_111.jpg",
+  "test/IR/image/test_122.jpg",
+  "test/IR/image/test_148.jpg",
+  "test/IR/image/test_188.jpg",
+  "test/IR/image/test_189.jpg",
+  "test/IR/image/test_221.jpg",
+  "test/IR/image/test_234.jpg",
+  "test/IR/image/test_253.jpg",
+  "test/IR/image/test_258.jpg",
+  "test/IR/image/test_262.jpg",
+  "test/IR/image/test_266.jpg",
+  "test/IR/image/test_272.jpg",
+  "test/IR/image/test_283.jpg",
+  "test/IR/image/test_325.jpg",
+  "test/IR/image/test_358.jpg",
+  "test/IR/image/test_359.jpg",
+  "test/IR/image/test_388.jpg",
+  "test/IR/image/test_402.jpg",
+  "test/IR/image/test_418.jpg",
+  "test/IR/image/test_468.jpg",
+  "test/IR/image/test_476.jpg",
+  "test/IR/image/test_480.jpg",
+  "test/IR/image/test_482.jpg",
+  "test/IR/image/test_500.jpg",
+  "test/IR/image/test_515.jpg",
+  "test/IR/image/test_550.jpg",
+  "test/IR/image/test_594.jpg",
+  "test/IR/image/test_596.jpg",
+  "test/IR/image/test_604.jpg",
+  "test/IR/image/test_607.jpg",
+  "test/IR/image/test_614.jpg",
+  "test/IR/image/test_619.jpg",
+  "test/IR/image/test_645.jpg",
+  "test/IR/image/test_685.jpg"
+ ],
+ "test_gain": {
+  "test/IR/image/test_009.jpg": -0.0011,
+  "test/IR/image/test_015.jpg": 0.1361,
+  "test/IR/image/test_021.jpg": 0.005,
+  "test/IR/image/test_022.jpg": 0.0135,
+  "test/IR/image/test_063.jpg": 0.0044,
+  "test/IR/image/test_094.jpg": 0.1767,
+  "test/IR/image/test_097.jpg": 0.1785,
+  "test/IR/image/test_111.jpg": 0.0555,
+  "test/IR/image/test_122.jpg": 0.0277,
+  "test/IR/image/test_129.jpg": 0.0183,
+  "test/IR/image/test_148.jpg": 0.0654,
+  "test/IR/image/test_174.jpg": -0.054,
+  "test/IR/image/test_176.jpg": 0.0158,
+  "test/IR/image/test_182.jpg": -0.0069,
+  "test/IR/image/test_188.jpg": 0.1806,
+  "test/IR/image/test_189.jpg": 0.0328,
+  "test/IR/image/test_220.jpg": -0.0337,
+  "test/IR/image/test_221.jpg": 0.1496,
+  "test/IR/image/test_223.jpg": 0.0143,
+  "test/IR/image/test_229.jpg": -0.0331,
+  "test/IR/image/test_234.jpg": 0.0625,
+  "test/IR/image/test_252.jpg": 0.0054,
+  "test/IR/image/test_253.jpg": 0.3031,
+  "test/IR/image/test_255.jpg": 0.0142,
+  "test/IR/image/test_258.jpg": 0.1744,
+  "test/IR/image/test_262.jpg": 0.065,
+  "test/IR/image/test_266.jpg": 0.0636,
+  "test/IR/image/test_272.jpg": 0.1701,
+  "test/IR/image/test_283.jpg": 0.0213,
+  "test/IR/image/test_301.jpg": 0.0125,
+  "test/IR/image/test_325.jpg": 0.0502,
+  "test/IR/image/test_347.jpg": -0.0015,
+  "test/IR/image/test_358.jpg": 0.3203,
+  "test/IR/image/test_359.jpg": 0.1882,
+  "test/IR/image/test_364.jpg": 0.0027,
+  "test/IR/image/test_388.jpg": 0.0646,
+  "test/IR/image/test_402.jpg": 0.062,
+  "test/IR/image/test_418.jpg": 0.0671,
+  "test/IR/image/test_426.jpg": 0.0061,
+  "test/IR/image/test_427.jpg": 0.0174,
+  "test/IR/image/test_431.jpg": 0.012,
+  "test/IR/image/test_432.jpg": 0.0043,
+  "test/IR/image/test_444.jpg": -0.0095,
+  "test/IR/image/test_459.jpg": 0.0096,
+  "test/IR/image/test_463.jpg": 0.0048,
+  "test/IR/image/test_468.jpg": 0.0209,
+  "test/IR/image/test_469.jpg": -0.0038,
+  "test/IR/image/test_475.jpg": 0.0161,
+  "test/IR/image/test_476.jpg": 0.1597,
+  "test/IR/image/test_480.jpg": 0.022,
+  "test/IR/image/test_482.jpg": 0.0725,
+  "test/IR/image/test_500.jpg": 0.5092,
+  "test/IR/image/test_513.jpg": 0.007,
+  "test/IR/image/test_515.jpg": 0.0369,
+  "test/IR/image/test_516.jpg": 0.0061,
+  "test/IR/image/test_550.jpg": 0.2624,
+  "test/IR/image/test_570.jpg": -0.1103,
+  "test/IR/image/test_572.jpg": 0.002,
+  "test/IR/image/test_593.jpg": 0.0132,
+  "test/IR/image/test_594.jpg": 0.1691,
+  "test/IR/image/test_595.jpg": 0.0119,
+  "test/IR/image/test_596.jpg": 0.5383,
+  "test/IR/image/test_604.jpg": 0.2046,
+  "test/IR/image/test_607.jpg": 0.0241,
+  "test/IR/image/test_614.jpg": 0.0247,
+  "test/IR/image/test_619.jpg": 0.1507,
+  "test/IR/image/test_645.jpg": 0.0207,
+  "test/IR/image/test_667.jpg": 0.0038,
+  "test/IR/image/test_670.jpg": 0.0089,
+  "test/IR/image/test_680.jpg": -0.0069,
+  "test/IR/image/test_685.jpg": 0.0214
+ }
+}

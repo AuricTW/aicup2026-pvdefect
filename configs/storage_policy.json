@@ -1,0 +1,10 @@
+{
+  "workspace": "D:/SideProject/AI Cup/PVDefectVLM",
+  "minimum_free_after_planned_writes_gib": 15,
+  "runtime_minimum_free_gib": 8,
+  "new_outputs": ["runs", "artifacts", "_runtime"],
+  "legacy_roots_are_read_only_inputs": true,
+  "new_drive_root_workspaces_allowed": false,
+  "cleanup_or_relocation_requires_explicit_review": true,
+  "notes": "Apply before each new experiment and before large cache/checkpoint writes. Completed scientific protocols remain immutable. A same-volume move does not free disk space."
+}

@@ -1,0 +1,21 @@
+{
+  "settings_version": "0.0.6",
+  "datasets_dir": "/home/auric/projects/PVDefectVLM/runs/vm_post_memory_G2_AMP_first_attempt_20261006_v1/derived",
+  "weights_dir": "/home/auric/projects/PVDefectVLM/runs/vm_post_memory_G2_AMP_first_attempt_20261006_v1/resources",
+  "runs_dir": "/home/auric/projects/PVDefectVLM/runs/vm_post_memory_G2_AMP_first_attempt_20261006_v1/workers",
+  "uuid": "749e00a1ac817e386f5110b3016a4eefe842f39bf73b4d84f472822715987486",
+  "sync": false,
+  "api_key": "",
+  "openai_api_key": "",
+  "clearml": false,
+  "comet": false,
+  "dvc": false,
+  "hub": false,
+  "mlflow": false,
+  "neptune": false,
+  "raytune": false,
+  "tensorboard": false,
+  "wandb": false,
+  "vscode_msg": false,
+  "openvino_msg": false
+}

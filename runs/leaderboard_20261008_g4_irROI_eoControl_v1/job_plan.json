@@ -1,0 +1,43 @@
+{
+  "stages": [
+    {
+      "name": "IR_roi_fold0_train",
+      "argv": [
+        ".venv-round7/bin/python",
+        "-B",
+        "-X",
+        "pycache_prefix=/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/runtime_bytecode/IR",
+        "-u",
+        "-m",
+        "scripts.train_g4_final_candidate_v1",
+        "train",
+        "--modality",
+        "IR"
+      ]
+    },
+    {
+      "name": "EO_control_fold0_train",
+      "argv": [
+        ".venv-round7/bin/python",
+        "-B",
+        "-X",
+        "pycache_prefix=/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/runtime_bytecode/EO",
+        "-u",
+        "-m",
+        "scripts.train_g4_final_candidate_v1",
+        "train",
+        "--modality",
+        "EO"
+      ]
+    }
+  ],
+  "protocol_sha256": "d9c94ed5ee1bd99ba7f8af10a7a3d78197a5c9dea4534f8f5d21159855533311",
+  "known_memory_faults_resolved": false,
+  "memory_health_clearance": false,
+  "human_authorized_training": true,
+  "full_train_fits": 2,
+  "total_fixed_epochs": 240,
+  "selection": "fixed last.pt",
+  "no_dev_test_lockbox_fit": true,
+  "no_automatic_submission": true
+}

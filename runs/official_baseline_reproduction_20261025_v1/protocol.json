@@ -1,0 +1,666 @@
+{
+  "version": "official_supplied_weights_unchanged_defaults_v1",
+  "frozen_at_utc": "2026-10-25T04:42:35.352391+00:00",
+  "command": [
+    "D:\\PVBase26_20261025_v1\\.venv\\Scripts\\python.exe",
+    "-u",
+    "pipeline.py",
+    "all",
+    "--reason-model",
+    "weights/qwen_reason"
+  ],
+  "cwd": "D:\\PVBase26_20261025_v1\\app",
+  "GPU_UUID": "GPU-5dacceef-1c74-d245-f3f5-1ef8d777f584",
+  "GPU_name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "official_archive_sha256": "22db24b7c5d74d97c9a8dce6b518bda32eabce7e6cb1035f08d12c66e26b8202",
+  "official_archive_members": [
+    {
+      "path": ".gitignore",
+      "sha256": "de7fbe1766f7c29e8484fd62a6a5de92e0b85cc0b4e3bee2b15b138172cf09f3",
+      "bytes": 64
+    },
+    {
+      "path": "README.md",
+      "sha256": "48ceceff981e37ef4d8aa4bd37ed91f1f28d4a0c893514cd4769de53b9eeed03",
+      "bytes": 44578
+    },
+    {
+      "path": "data/README.md",
+      "sha256": "7a1659b9d6834059a253b431e7243a2c342f62edc66b9578d93162c61288f869",
+      "bytes": 1057
+    },
+    {
+      "path": "pipeline.py",
+      "sha256": "7a95912b1dac9e11738d278432fe31f81d4e9bce8276f3b67d079a79a693e18c",
+      "bytes": 17466
+    },
+    {
+      "path": "prb/LICENSE.md",
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "bytes": 35149
+    },
+    {
+      "path": "prb/README.md",
+      "sha256": "43924049467f389aeeafff91a72c8f39a06160c92b4db73c94947828a1356569",
+      "bytes": 8679
+    },
+    {
+      "path": "prb/cfg/baseline/r50-csp.yaml",
+      "sha256": "e8618458fddf5de20855bb2ff988a9bcc03db343f6208d9b55aae3304040a48a",
+      "bytes": 1420
+    },
+    {
+      "path": "prb/cfg/baseline/x50-csp.yaml",
+      "sha256": "76e92d35574a1bc92de2986be0112c23f1585421b4ea05c41c6dffd3c515e92c",
+      "bytes": 1430
+    },
+    {
+      "path": "prb/cfg/baseline/yolor-csp-x.yaml",
+      "sha256": "c8f74ca5cbd10ff5108740d862d68be4274819a9debbe68b19e73019fd2a8495",
+      "bytes": 1596
+    },
+    {
+      "path": "prb/cfg/baseline/yolor-csp.yaml",
+      "sha256": "3c718e178d926d75b6beb52d4fff9facf1843a1a62270d6f14b1b82674486630",
+      "bytes": 1594
+    },
+    {
+      "path": "prb/cfg/baseline/yolor-d6.yaml",
+      "sha256": "1f3571273f0b851a90e505963d3ed062c58ff611e65cf8226ce92a9c50551f6d",
+      "bytes": 2002
+    },
+    {
+      "path": "prb/cfg/baseline/yolor-e6.yaml",
+      "sha256": "da3961c8670a2a726c1d525fafc42ce736c7e98c590294933026ed3c69ab5fa9",
+      "bytes": 2000
+    },
+    {
+      "path": "prb/cfg/baseline/yolor-p6.yaml",
+      "sha256": "e242cf6e5b8abe32618a0e77ebdd293b8e43c5cf05a2c069de9f159a321a34fa",
+      "bytes": 2036
+    },
+    {
+      "path": "prb/cfg/baseline/yolor-w6.yaml",
+      "sha256": "28e708f32a5a1e39e46dcddd6eaf906609300b34ba6e85925d76dec0ca741620",
+      "bytes": 2039
+    },
+    {
+      "path": "prb/cfg/baseline/yolov3-spp.yaml",
+      "sha256": "9375a42cf1020699530e2a2288adf8829f9b16c0c8dc2d3cfd41638ce75f2f54",
+      "bytes": 1531
+    },
+    {
+      "path": "prb/cfg/baseline/yolov3.yaml",
+      "sha256": "930aaaef8c522fd34b38150ed4549dcd5c311b7fb9f139c4d41744fb93828962",
+      "bytes": 1524
+    },
+    {
+      "path": "prb/cfg/baseline/yolov4-csp.yaml",
+      "sha256": "4e7367f7c75addfc4cddb14008f32294120624ef8cb5d0c142eff3175285aebb",
+      "bytes": 1593
+    },
+    {
+      "path": "prb/cfg/deploy/PRB-FPN-CSP.yaml",
+      "sha256": "9d489a185d8b9b2543d0eb4781a08e58eea79c7a125784628511905607c2e00d",
+      "bytes": 5648
+    },
+    {
+      "path": "prb/cfg/deploy/PRB-FPN.yaml",
+      "sha256": "a737c292596e209cb11edea5b0a60690478fd1f4e56d036e9aec276e11b36d42",
+      "bytes": 6173
+    },
+    {
+      "path": "prb/cfg/deploy/PRB-FPN6-3PY.yaml",
+      "sha256": "01b1489f5b18cad8dad976637feea6c936675ef5a043ac51a5be8a5ac85b8e9f",
+      "bytes": 9876
+    },
+    {
+      "path": "prb/cfg/deploy/PRB-FPN6-MSP.yaml",
+      "sha256": "3b5040c3bd1164f9114d0a401bf36baeab576d612164676b300a15a0ef72af86",
+      "bytes": 2680
+    },
+    {
+      "path": "prb/cfg/deploy/yolov7-PRB-e6e.yaml",
+      "sha256": "f202962acb0226603e39760af1b4bd64df758edfa9c1d18ba68c66a5166b1ffd",
+      "bytes": 8268
+    },
+    {
+      "path": "prb/cfg/deploy/yolov7-d6.yaml",
+      "sha256": "5411a8ab37da4918330674e5bf891fcf492b5d063d256caafa66f11c20c6e4ee",
+      "bytes": 6104
+    },
+    {
+      "path": "prb/cfg/deploy/yolov7-e6.yaml",
+      "sha256": "cf3916810d20be051b3c4e47ea4b860dcb68b12f1b6b2fbc0b206c64c662ae1e",
+      "bytes": 5342
+    },
+    {
+      "path": "prb/cfg/deploy/yolov7-e6e.yaml",
+      "sha256": "e1bf4ab5c4a42dbe2e70dc8db4bdf3846a16f7a915bfe4986567c6791e78c2f9",
+      "bytes": 9492
+    },
+    {
+      "path": "prb/cfg/deploy/yolov7-tiny-silu.yaml",
+      "sha256": "95349126b264b2c61d03c7cf5e26fa9fdf13f511310433bad9b1f6cce7f3162f",
+      "bytes": 3041
+    },
+    {
+      "path": "prb/cfg/deploy/yolov7-tiny.yaml",
+      "sha256": "7396769acb0c25b5ae24ee0aa07879fd7118083d5de3e1a16155e37f3fda75d3",
+      "bytes": 4617
+    },
+    {
+      "path": "prb/cfg/deploy/yolov7-w6.yaml",
+      "sha256": "7ceae16b1eab37bc2be37cf17262cd611c6bcec82e60acdbacc2787992bf3cde",
+      "bytes": 4644
+    },
+    {
+      "path": "prb/cfg/deploy/yolov7.yaml",
+      "sha256": "4a952fbf928594aa0610900a15cb454200642cc5cdbed237c25d77950f5ee448",
+      "bytes": 3998
+    },
+    {
+      "path": "prb/cfg/deploy/yolov7x.yaml",
+      "sha256": "05eda55be29c65efc0831048aee03ec6d131faf5f027dfc454e47bfd4a6b07ba",
+      "bytes": 4491
+    },
+    {
+      "path": "prb/cfg/training/PRB_Series/PRB-FPN-CSP.yaml",
+      "sha256": "9d489a185d8b9b2543d0eb4781a08e58eea79c7a125784628511905607c2e00d",
+      "bytes": 5648
+    },
+    {
+      "path": "prb/cfg/training/PRB_Series/PRB-FPN-ELAN.yaml",
+      "sha256": "79d466b3fea205e77bf99e51ccba2fedf1185673dc03425da6818f1c59e851fe",
+      "bytes": 6174
+    },
+    {
+      "path": "prb/cfg/training/PRB_Series/PRB-FPN-MSP.yaml",
+      "sha256": "6433c9589e9d88639a80e1da9dc062d82301487a1b783ff33348aeff0055bc28",
+      "bytes": 5648
+    },
+    {
+      "path": "prb/cfg/training/PRB_Series/PRB-FPN6-2PY.yaml",
+      "sha256": "b7c85713a1830e3b60816d5cdd714892866266d8cf95833a1f8b8b369ee532e7",
+      "bytes": 8925
+    },
+    {
+      "path": "prb/cfg/training/PRB_Series/PRB-FPN6-3PY.yaml",
+      "sha256": "824a8e9aa622b98a0b87f697439543feea38669584ec615c1f7798db3ecaa297",
+      "bytes": 10042
+    },
+    {
+      "path": "prb/cfg/training/PRB_Series/PRB-FPN6-MSP.yaml",
+      "sha256": "22987d19dfd68025af3ee00e27ace3d762979a7c4f941440794fd7b989426960",
+      "bytes": 2838
+    },
+    {
+      "path": "prb/cfg/training/yolov7-d6.yaml",
+      "sha256": "91398a427e22a861d68c9663c651e387c2cdb0a20dac038a6f813f10e50eab0d",
+      "bytes": 6249
+    },
+    {
+      "path": "prb/cfg/training/yolov7-e6.yaml",
+      "sha256": "292d75d213f27d72b829772c6bfc1e6ba39e9d4578f0cc90622e66f6f32c9825",
+      "bytes": 5485
+    },
+    {
+      "path": "prb/cfg/training/yolov7-e6e.yaml",
+      "sha256": "1319cef95731fbba47fdd9dc99cf5a79c8aec0070b8a2be1f9b1ac27f2a3bfa3",
+      "bytes": 9637
+    },
+    {
+      "path": "prb/cfg/training/yolov7-tiny.yaml",
+      "sha256": "0f6e14494a7ec93160ddf93ad3c04200e841fc8c88b255d30e5f31216f741b08",
+      "bytes": 4618
+    },
+    {
+      "path": "prb/cfg/training/yolov7-w6.yaml",
+      "sha256": "91fcdc7133d7a6b6a6844ea7e8aae2cfaeece86ec49f7613bb5e2b8e668d39a5",
+      "bytes": 4787
+    },
+    {
+      "path": "prb/cfg/training/yolov7.yaml",
+      "sha256": "da26e51313758a1c65f585ba84e75ab600225c7cbddfdee39bb44027f2277655",
+      "bytes": 3999
+    },
+    {
+      "path": "prb/cfg/training/yolov7x.yaml",
+      "sha256": "064b9ab1d36d32cb57d4f59a08559fd5ef8e15a4b87d2f61d102ed5413c35b09",
+      "bytes": 4490
+    },
+    {
+      "path": "prb/data/coco.yaml",
+      "sha256": "5a17e7a1024a6f6fcc4dbb3466df0244de76bcae71d5ed0ac6a47b867a04b7a4",
+      "bytes": 1425
+    },
+    {
+      "path": "prb/data/hyp.scratch.custom.yaml",
+      "sha256": "ced28ac97f29e802bffe4a7ebb338ad2a19bb59fb5ffb4967a6e13e6a461de3d",
+      "bytes": 1505
+    },
+    {
+      "path": "prb/data/hyp.scratch.p5.yaml",
+      "sha256": "b4d8ada0fa6d04e36797f0f885868bc31b9ec3e8f4fb48c5780b624732694424",
+      "bytes": 1507
+    },
+    {
+      "path": "prb/data/hyp.scratch.p6.yaml",
+      "sha256": "891a77bbb6fc11f6a91a8a0461902a8d192889c03cffbb8378a19b8578f5523b",
+      "bytes": 1507
+    },
+    {
+      "path": "prb/data/hyp.scratch.tiny.yaml",
+      "sha256": "c83e3ebd8d201918f81e429aebc9aca0f86ab2882bda1a0fde2fde1d5ce21b1d",
+      "bytes": 1509
+    },
+    {
+      "path": "prb/detect.py",
+      "sha256": "a237904982d1154aad767cdb8970c6a61cc95c4ced243671052a3555548b48bc",
+      "bytes": 9327
+    },
+    {
+      "path": "prb/export.py",
+      "sha256": "6ef0fce68f3cea0c5c48ab3fd40ce5eb6e45a35d35bec88dedd74015b861c5bb",
+      "bytes": 9162
+    },
+    {
+      "path": "prb/hubconf.py",
+      "sha256": "6cc7a426d7a89d625352bc6f8184d237945ff840fa7efa150db79f8873fc85de",
+      "bytes": 3583
+    },
+    {
+      "path": "prb/models/__init__.py",
+      "sha256": "0486028fa4d1cc658211b606e5935a4c74386a6e9cf5055b812f3484b1b46e57",
+      "bytes": 6
+    },
+    {
+      "path": "prb/models/common.py",
+      "sha256": "b64697a27faa7a70e2e3a49a3a4a1c050654896877773c8b4d2543314b9502e9",
+      "bytes": 94367
+    },
+    {
+      "path": "prb/models/experimental.py",
+      "sha256": "14fdd590a4d38c01511c46f2aae58fcdadb59f0f827318e53d51bc52e1586e5f",
+      "bytes": 10918
+    },
+    {
+      "path": "prb/models/mobilevit.py",
+      "sha256": "246d93356ec70223cc9b479577e6af8c051a1cafd831ea8ce88f0fbefb8866ee",
+      "bytes": 7887
+    },
+    {
+      "path": "prb/models/yolo.py",
+      "sha256": "2937f3d33625e10e0b10a0a6f2e6ef02ab80d13edb4b56be1a325660321cd6c1",
+      "bytes": 40687
+    },
+    {
+      "path": "prb/requirements.txt",
+      "sha256": "596e558006cc04b748697e0e68e45ab21b6f37d12ece38e39bd3afaadeac6557",
+      "bytes": 950
+    },
+    {
+      "path": "prb/runs/train/pv/F1_curve.png",
+      "sha256": "2ad516699588e74571cc4a537e2c350edd48dfbcbe906b89dda59772f26b1b62",
+      "bytes": 144088
+    },
+    {
+      "path": "prb/runs/train/pv/PR_curve.png",
+      "sha256": "729e67cc9744e601982c900001fee6eb5bfed3da8f4fd1fae66e851339eca866",
+      "bytes": 90255
+    },
+    {
+      "path": "prb/runs/train/pv/P_curve.png",
+      "sha256": "56030661432ff6b454aaeecf384aa320ff42645536eaaacd6abfe5cc596cd04e",
+      "bytes": 116580
+    },
+    {
+      "path": "prb/runs/train/pv/R_curve.png",
+      "sha256": "c6badf0b9650584e001e878eaec57903d6703aaee995e39884b2e7186ade36fb",
+      "bytes": 111373
+    },
+    {
+      "path": "prb/runs/train/pv/confusion_matrix.png",
+      "sha256": "28acc865b12e98267fede4b85c892e6a48079067ac072d387437b039781d548e",
+      "bytes": 101706
+    },
+    {
+      "path": "prb/runs/train/pv/hyp.yaml",
+      "sha256": "4f28757fbfe8ea759fa9e64fe33a293f8fc2023b48969ef52ba4209cdd11b559",
+      "bytes": 400
+    },
+    {
+      "path": "prb/runs/train/pv/opt.yaml",
+      "sha256": "fe7df63c251f9040187c02f8f08d9883f4f7e96bec8bca6501055681bb6c0944",
+      "bytes": 769
+    },
+    {
+      "path": "prb/runs/train/pv/results.png",
+      "sha256": "525850e2b0ba8d54f58960f5fd6b2e1609c054374e713287cb6369c2a315f8ff",
+      "bytes": 260197
+    },
+    {
+      "path": "prb/runs/train/pv/results.txt",
+      "sha256": "9fbac24d8df6b27134aa67aa728cede7575f7effc6e83f6616feef3404b79ea0",
+      "bytes": 30200
+    },
+    {
+      "path": "prb/runs/train/pv/test_batch0_labels.jpg",
+      "sha256": "3f2526569ac4e618cabe04025327e292ba042e7a9e7560ed99f9a6aa6811d053",
+      "bytes": 191858
+    },
+    {
+      "path": "prb/runs/train/pv/test_batch0_pred.jpg",
+      "sha256": "2519f9b7fefb5c466978cd2ab9e2036dadeaf8cb57db69fefa26ab1c8f0ff989",
+      "bytes": 197528
+    },
+    {
+      "path": "prb/runs/train/pv/test_batch1_labels.jpg",
+      "sha256": "91d2bc5870d74ba174f8b83a2ab0f21434ef56eb60e2e5cfa685d7c40f305608",
+      "bytes": 181155
+    },
+    {
+      "path": "prb/runs/train/pv/test_batch1_pred.jpg",
+      "sha256": "20aa6bc92995c17275386adf99aa2167f0f7bb563dab47f470dc7808ce3b5fce",
+      "bytes": 188805
+    },
+    {
+      "path": "prb/runs/train/pv/test_batch2_labels.jpg",
+      "sha256": "d4ea674e5fda8ffb75668451a7c235ff2ec3ee801980cc6e65e436e20d7d99b9",
+      "bytes": 201384
+    },
+    {
+      "path": "prb/runs/train/pv/test_batch2_pred.jpg",
+      "sha256": "3f4b333e1bf3bc285139481cc512f9345346224d51e13e6147ca7e9f1ef7b45b",
+      "bytes": 209063
+    },
+    {
+      "path": "prb/runs/train/pv/train_batch0.jpg",
+      "sha256": "6e2a966759af1f231da1ec829eebe332ae8de6677f48cc943a7ccebaa8af27d3",
+      "bytes": 162752
+    },
+    {
+      "path": "prb/runs/train/pv/train_batch1.jpg",
+      "sha256": "041344019668800352d3fe07327963fe703a84e6635305dbddf22d0eb02af397",
+      "bytes": 215712
+    },
+    {
+      "path": "prb/runs/train/pv/train_batch2.jpg",
+      "sha256": "23bd5aaa98b0c4d3621754934c8403366ee96d05dc875ded7f08c01135fabc5a",
+      "bytes": 159587
+    },
+    {
+      "path": "prb/runs/train/pv/train_batch3.jpg",
+      "sha256": "779510a27f3ee971f218a5147645baf583ed7a57ed0ea8375cc5191b1a0fbc7f",
+      "bytes": 174359
+    },
+    {
+      "path": "prb/runs/train/pv/train_batch4.jpg",
+      "sha256": "01a9ad025b3d9523ffdea52347ad67cb0fe7e6a21d02345336a34351732e9a99",
+      "bytes": 178085
+    },
+    {
+      "path": "prb/runs/train/pv/train_batch5.jpg",
+      "sha256": "197018b70141084ba47309e5628fcf699905bb545581be82aa7d1af6a734cca4",
+      "bytes": 193757
+    },
+    {
+      "path": "prb/runs/train/pv/train_batch6.jpg",
+      "sha256": "54de579c206c0d6b5d609e5dae3d31e94eaf359a290a0d60811cfeaf201e85d0",
+      "bytes": 175878
+    },
+    {
+      "path": "prb/runs/train/pv/train_batch7.jpg",
+      "sha256": "2bdc851746f59f5c221ddbd95b63a8a0517c080ebda5a4d1a3abe4e571e19450",
+      "bytes": 203910
+    },
+    {
+      "path": "prb/runs/train/pv/train_batch8.jpg",
+      "sha256": "10b5575511a8b2033c1a74e512a31d2c34698149b29b8fdc9d6526e7b5378c78",
+      "bytes": 196470
+    },
+    {
+      "path": "prb/runs/train/pv/train_batch9.jpg",
+      "sha256": "05bef27b5f9b203456e58efa22d9c4c02d259509e78013304fe4c1fa1de5db7e",
+      "bytes": 178511
+    },
+    {
+      "path": "prb/runs/train/pv/weights/best.pt",
+      "sha256": "5d714cefbd37fb8622945eb0833696a77713ee9d20e66cd533c51d22bcddd7b7",
+      "bytes": 123341524
+    },
+    {
+      "path": "prb/test.py",
+      "sha256": "5313cb9cdcdd34b306b698e82e972e2faed9501abc95451179c7d3b7dde35fa5",
+      "bytes": 17281
+    },
+    {
+      "path": "prb/train.py",
+      "sha256": "eaacc7b6a7baacc8fef8b9352d877ed93cbd147db62f7ba5fb3b5f2d26d8083a",
+      "bytes": 38132
+    },
+    {
+      "path": "prb/train_aux.py",
+      "sha256": "ed8906109395eb91bcea21d5d54536d58600013b344c82c7af1faef4f715635c",
+      "bytes": 37219
+    },
+    {
+      "path": "prb/utils/__init__.py",
+      "sha256": "0486028fa4d1cc658211b606e5935a4c74386a6e9cf5055b812f3484b1b46e57",
+      "bytes": 6
+    },
+    {
+      "path": "prb/utils/activations.py",
+      "sha256": "0b9b091d4a84054d2e1cde2938c0458b5c65c65d354d5da5d6216ed1c47f6387",
+      "bytes": 2248
+    },
+    {
+      "path": "prb/utils/add_nms.py",
+      "sha256": "ac9b48e316ffde353b34ca2178632411b30be4a19e3fd394a4c3233f40616654",
+      "bytes": 5616
+    },
+    {
+      "path": "prb/utils/autoanchor.py",
+      "sha256": "98711c63a1a1f5f314b0d55feb3a15c88078cfba38198eb95de611653e1a52a2",
+      "bytes": 7147
+    },
+    {
+      "path": "prb/utils/datasets.py",
+      "sha256": "6a8646ca8c7df29f1c53574f88097c5b18089feea7a23ec6e1f499072a069f3b",
+      "bytes": 56580
+    },
+    {
+      "path": "prb/utils/general.py",
+      "sha256": "4a0c97c144c0506c1352f66cb8462bc43b66eb220118d128d179ed2dedb29760",
+      "bytes": 36886
+    },
+    {
+      "path": "prb/utils/google_utils.py",
+      "sha256": "57f0c4722e5f3ee356af5899d27884e417ae9b63dd14fbb7918d23ca7e58b06f",
+      "bytes": 4963
+    },
+    {
+      "path": "prb/utils/loss.py",
+      "sha256": "36a4e1073e33aad8cc8bcb098d73697ceccfc8689aea6b2778ccfb92f8e32a6a",
+      "bytes": 74585
+    },
+    {
+      "path": "prb/utils/metrics.py",
+      "sha256": "e77521c50c221c70e3e55312a64ac4831dee90dd9193eefdbc1fb3414a15fa0d",
+      "bytes": 9310
+    },
+    {
+      "path": "prb/utils/plots.py",
+      "sha256": "ad7d53a16ef7069aeae8d805574503fe00ffe2b738e8746134faa23541b3e41f",
+      "bytes": 20921
+    },
+    {
+      "path": "prb/utils/torch_utils.py",
+      "sha256": "eebe2e8504989840a1594acd10db242f4fee8c7f836c4a054048282f7d9ea96c",
+      "bytes": 15467
+    },
+    {
+      "path": "prb/utils/wandb_logging/__init__.py",
+      "sha256": "0486028fa4d1cc658211b606e5935a4c74386a6e9cf5055b812f3484b1b46e57",
+      "bytes": 6
+    },
+    {
+      "path": "prb/utils/wandb_logging/log_dataset.py",
+      "sha256": "e4bc9d2ccef016e2caaf35bb513814a2f2be3ae5870b0448a16a0a30a1db49a8",
+      "bytes": 815
+    },
+    {
+      "path": "prb/utils/wandb_logging/wandb_utils.py",
+      "sha256": "6892c2a79e361d35a4eb25f2822cc890249e4e86d8a0ad9a8d0e9c71ee4e16a2",
+      "bytes": 16265
+    },
+    {
+      "path": "prb/yolo7.pt",
+      "sha256": "d1ac3c74eb96a3eec77949c0f37a06bc272756606ff011d9353f7abff4e0c71d",
+      "bytes": 75587165
+    },
+    {
+      "path": "prb/yolov7_README.md",
+      "sha256": "bc3016ee1301a270f9ed9beb5eaa2f54f7e19cbfb3eb8103e6e0cc1d605504f4",
+      "bytes": 12877
+    },
+    {
+      "path": "reason/build_sft_data.py",
+      "sha256": "a7be1d90630812e23462549ae8335b0e486c7c9e840b101d049553631ca162d6",
+      "bytes": 5127
+    },
+    {
+      "path": "reason/common.py",
+      "sha256": "544f17d0c523cff53dfefd6109337c37a9dde9910d970aea5da37a5e254020a9",
+      "bytes": 5588
+    },
+    {
+      "path": "reason/eval_val.py",
+      "sha256": "8ac341611607de591492905f1c0641653f2ceef9893498951cd6c3e047dfe20e",
+      "bytes": 3390
+    },
+    {
+      "path": "reason/infer_submission.py",
+      "sha256": "63858f1c734b6fe331e7ff3fa60ec5019c24562bf3e8a6b2dee465e3acd57c74",
+      "bytes": 4143
+    },
+    {
+      "path": "reason/reasoner.py",
+      "sha256": "c58130bf7ac64264eaa545124b59858cc2ddbe0cdef41deba9f268f617ad6234",
+      "bytes": 4404
+    },
+    {
+      "path": "reason/train_sft.py",
+      "sha256": "d61d047e60fca0de663cc36fea2b80c1544aca2feef0b93facf95b62b96304dd",
+      "bytes": 8502
+    },
+    {
+      "path": "reason/yolo2dets.py",
+      "sha256": "264359f5f1040b55c2cc9a321840046e6094eb3b6192f025db40eb0186e99b49",
+      "bytes": 7373
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "1a0014a563958f5d5b91304b7870290436671ca63a99eb3ec7deb5854db70094",
+      "bytes": 709
+    },
+    {
+      "path": "tools/ir_gray.py",
+      "sha256": "8514c39c18b1377a4f86c6518fc7e9ba8804fdca333ce80a67942575e1f484fd",
+      "bytes": 3547
+    },
+    {
+      "path": "tools/labelme2yolo.py",
+      "sha256": "06808e79f5757b27e5874f36f9bae29b96d3835304de68ff12b06ad9b21df86d",
+      "bytes": 4934
+    },
+    {
+      "path": "weights/qwen_reason/LICENSE",
+      "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+      "bytes": 11343
+    },
+    {
+      "path": "weights/qwen_reason/added_tokens.json",
+      "sha256": "f0acedf99e19ec0a5b797ffbd0b94328172ccd90f7f385bbc521cda2701b03ab",
+      "bytes": 629
+    },
+    {
+      "path": "weights/qwen_reason/chat_template.jinja",
+      "sha256": "8aa40ce145adb73cb3a75194dc0224702a95850ec5275cabb728496bbd749fc6",
+      "bytes": 2561
+    },
+    {
+      "path": "weights/qwen_reason/config.json",
+      "sha256": "c0219940a97c84e6196047712f0d2aa49db782424a3d187fbf06ef257ae9b8f2",
+      "bytes": 1281
+    },
+    {
+      "path": "weights/qwen_reason/generation_config.json",
+      "sha256": "b017173db4a82cfc6dc6e4368aee7f8f4eceeb380cdae840528833be24ac45c8",
+      "bytes": 256
+    },
+    {
+      "path": "weights/qwen_reason/merges.txt",
+      "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+      "bytes": 1671853
+    },
+    {
+      "path": "weights/qwen_reason/model.safetensors",
+      "sha256": "1cf45c0014fa1af4528b741e179bdf185cdedd37f2d4992f1521f48c4267862c",
+      "bytes": 988097824
+    },
+    {
+      "path": "weights/qwen_reason/special_tokens_map.json",
+      "sha256": "57255613bbe23c9497211ca68561ff429a51e871dbaf5a59998fa4c8f7fe168a",
+      "bytes": 644
+    },
+    {
+      "path": "weights/qwen_reason/tokenizer.json",
+      "sha256": "9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa",
+      "bytes": 11421896
+    },
+    {
+      "path": "weights/qwen_reason/tokenizer_config.json",
+      "sha256": "5fd4cea2574beb6b70ba31582179880d331b723f5b5119ee67c29d45b983f7be",
+      "bytes": 4893
+    },
+    {
+      "path": "weights/qwen_reason/vocab.json",
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "bytes": 2776833
+    }
+  ],
+  "official_parameters": {
+    "det_img": 1280,
+    "detect_conf": 0.05,
+    "detect_iou": 0.45,
+    "export_conf": {
+      "solar_panel": 0.25,
+      "hotspot": 0.25,
+      "crack": 0.25
+    },
+    "reason_mode": "snap",
+    "reason_batch": 32,
+    "max_new_tokens": 80,
+    "provided_Qwen_model": true,
+    "train_sft_skipped": true
+  },
+  "expected_submission_sha256": "7a45f309436cfbe2e3b53760ad799d85a866217afd14efe3809a6f664ab5096e",
+  "existing_exporter_sha256": "0758899e7e770ff769b5de04dca1f0d642e451a6de43900620ed3a72428424c0",
+  "dataset_manifest_sha256": "6e9101d17c21fa40514c4b5c32cb464015363cce9eb7eaae1d0e3f3fdad4b4b7",
+  "official_source_modified": false,
+  "no_hyperparameter_search": true,
+  "no_training": true,
+  "no_external_upload": true,
+  "own_scripts": {
+    "compare_exporters.py": "1e272160266185d83df99fd2fab9b07a7bc0c978382ed4432bb92e8bb3cb7f2e",
+    "gpu_preflight.py": "5acf014464616162f0178782718a20cb1492eb72514423d75022f7ed367936fc",
+    "prepare_verified_data.py": "99fb46138f077b648a1bc410393b2ef1c2e0b6d872c754914e268e9e8452c43e",
+    "run_official.py": "1603001c98bb69489351b3a60fb0a87926a760f416f3025ab96bdcb0952a2b13"
+  },
+  "known_limitations": [
+    "Different GPU and driver from official reference; exact output hash not guaranteed.",
+    "No official leaderboard score measured until user uploads.",
+    "Training validation fixture is an exporter control, not an unbiased model-quality evaluation."
+  ]
+}

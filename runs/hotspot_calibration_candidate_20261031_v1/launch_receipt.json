@@ -1,0 +1,13 @@
+{
+  "launcher_pid": 26216,
+  "scheduler_used": false,
+  "reserved_bytes": 40000000,
+  "reservation_id": "6c2fd5332eb64adc8fa5cd4ae1a9c5d5",
+  "worker_pid": 33244,
+  "training_exit_code": 1,
+  "failure": {
+    "error": "AssertionError('See driver.log/failure.json')",
+    "traceback": "Traceback (most recent call last):\n  File \"D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_calibration_candidate_20261031_v1\\launch.py\", line 44, in main\n    assert receipt['training_exit_code']==0,'See driver.log/failure.json'\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: See driver.log/failure.json\n"
+  },
+  "elapsed_seconds": 594.0210900306702
+}

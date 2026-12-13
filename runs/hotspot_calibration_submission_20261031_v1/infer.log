@@ -1,0 +1,9 @@
+INFERENCE PORT PREFLIGHT PASS {"fixture_pixels": 48, "fresh_mask_rows": 55}
+TEST STREAM {"frames": 1, "total": 696, "elapsed_seconds": 3.5456349849700928, "remaining_seconds": 2464.2163145542145}
+TEST STREAM {"frames": 100, "total": 696, "elapsed_seconds": 76.73170781135559, "remaining_seconds": 457.3209785556793}
+TEST STREAM {"frames": 200, "total": 696, "elapsed_seconds": 149.4863440990448, "remaining_seconds": 370.7261333656311}
+TEST STREAM {"frames": 300, "total": 696, "elapsed_seconds": 228.9437747001648, "remaining_seconds": 302.2057826042175}
+TEST STREAM {"frames": 400, "total": 696, "elapsed_seconds": 306.7095515727997, "remaining_seconds": 226.96506816387176}
+TEST STREAM {"frames": 500, "total": 696, "elapsed_seconds": 382.1743314266205, "remaining_seconds": 149.81233791923523}
+TEST STREAM {"frames": 600, "total": 696, "elapsed_seconds": 456.60234570503235, "remaining_seconds": 73.05637531280517}
+TEST INFERENCE COMPLETE {"new_hotspots": 438, "IR_objects": 27885}

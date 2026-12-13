@@ -1,0 +1,9 @@
+{
+  "path": "/home/auric/projects/PVDefectVLM",
+  "train": "/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/roi/IR/fold_0/fit.txt",
+  "val": "/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/roi/IR/fold_0/fit.txt",
+  "names": {
+    "0": "solar_panel",
+    "1": "hotspot"
+  }
+}

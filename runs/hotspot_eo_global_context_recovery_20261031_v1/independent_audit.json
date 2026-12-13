@@ -1,0 +1,3667 @@
+{
+  "audit_passed": true,
+  "primary_acceptance_passed": false,
+  "gates": {
+    "two_positive_captures_gain_ge_01": true,
+    "positive_mean_gain_ge_01": true,
+    "every_positive_hotspot_drop_le_005": true,
+    "every_solar_drop_le_005": true,
+    "every_positive_pair_count_not_lower": true,
+    "every_negative_capture_false_hotspots_not_increased": false,
+    "all12_pooled_hotspot_F1_greater_than_fixed_reference": true,
+    "all12_pooled_hotspot_F1_greater_than_control": true,
+    "all12_IR_macro_TIoU_not_lower_than_fixed_reference": true
+  },
+  "ready_for_new_fresh_fullfit": false,
+  "all12_completed": true,
+  "rows_replayed": 26681,
+  "IR_frames_replayed": 1046,
+  "old_hotspots_unchanged": 475,
+  "folds": {
+    "G01": {
+      "fit_groups": [
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "evaluation_groups": [
+        "G01"
+      ],
+      "oof_sha256": "93c4ae8ec5179b1ce4416b533b14eb2305ca48ebed9d4dac796c2d1807ac5fac",
+      "probes_sha256": "48623d391f50a7a73a8411a1213bc4eb78e83eb75ea029a39ad52e78c21dd0b7",
+      "control_oof_sha256": "a02197cd9e93ec7df131841bc37db75eaa5b2732a365d0bb28d96bf8bd76a81a",
+      "draws_and_augmentations_equal_to_control": true
+    },
+    "G02": {
+      "fit_groups": [
+        "G01",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "evaluation_groups": [
+        "G02"
+      ],
+      "oof_sha256": "b10af42a68e7a8a76f9a63e1e2fec1baa543dd47078d1b1afc10d0318b9d53a8",
+      "probes_sha256": "15c90e09d1cf1b42d35e2f74d1e3764a361a590a5f3fe804e02df5f3c17cada3",
+      "control_oof_sha256": "45f3a3c6d05fe2fb1c7da349e3dce7a14d795aef5640d672a06cad644476bb99",
+      "draws_and_augmentations_equal_to_control": true
+    },
+    "G03": {
+      "fit_groups": [
+        "G01",
+        "G02",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "evaluation_groups": [
+        "G03"
+      ],
+      "oof_sha256": "0826fe7b61c4dc68facd7fd4f2e61c39018b4fdb4285ac708c8e118c71cdd2ef",
+      "probes_sha256": "be040f0700c33ad9e0b08c77d3237b56503de5817bb0d523e5856a793f556a21",
+      "control_oof_sha256": "82198504b1da78648fa2fc2526fa533a416b01775e1f80f3931e7d24c70be508",
+      "draws_and_augmentations_equal_to_control": true
+    },
+    "G04": {
+      "fit_groups": [
+        "G01",
+        "G02",
+        "G03",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "evaluation_groups": [
+        "G04"
+      ],
+      "oof_sha256": "41ff828e31e4624de920944c3cfd038afe681e20852c489a714c96ea4d7cec27",
+      "probes_sha256": "adccfd6de56f48b921abdff384e689420ac0d09a25456044d43ecc037e510898",
+      "control_oof_sha256": "e9ab9be63b8e3f8ecd44d7d327d4dc3dcc61626c88e0a152cd540b17404158af",
+      "draws_and_augmentations_equal_to_control": true
+    },
+    "G05": {
+      "fit_groups": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "evaluation_groups": [
+        "G05"
+      ],
+      "oof_sha256": "e34454c6172ccea8ae74c9db75f8e4999e580b36f0b97e065325d1a1de3d2a1a",
+      "probes_sha256": "b679a6412884a9c436fbd170c2e6f04e1a3d19d98447342a7d519f2daa4354ed",
+      "control_oof_sha256": "16546e2306548caa8f374b3718313105e5c45a501173e9ad3cff777cc5779a3b",
+      "draws_and_augmentations_equal_to_control": true
+    },
+    "G06": {
+      "fit_groups": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "evaluation_groups": [
+        "G06"
+      ],
+      "oof_sha256": "dc8e6da72a7290341275d82b0c51c00ea9ee96231b2302d7bdac08332404e264",
+      "probes_sha256": "7baf27117713af5af69230448f6b6fb229256f960ca09d802b314619a9465b94",
+      "control_oof_sha256": "a78f07437843edac059e23097ce2dba3b989b292eda15156c51e17cd78827aad",
+      "draws_and_augmentations_equal_to_control": true
+    },
+    "G07": {
+      "fit_groups": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "evaluation_groups": [
+        "G07"
+      ],
+      "oof_sha256": "8ef8e7317c33ad1d7fe1dcf799f19f2bab8b878debd59e768b203fe081b920cf",
+      "probes_sha256": "fec75ae2c0196bc8f91d4008b277368f938911514a26306e452a849b4db4b273",
+      "control_oof_sha256": "5025132047595c54773818fd649626b4d103d6e995bc31b059fe92129ed34d27",
+      "draws_and_augmentations_equal_to_control": true
+    },
+    "G08": {
+      "fit_groups": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "evaluation_groups": [
+        "G08"
+      ],
+      "oof_sha256": "dba42253e441c71fad6fde5698a5391ff9b2763670834c799197599344ec430a",
+      "probes_sha256": "b665732bfed2a8eef2bf51feefa2717dc9c984e03d0a182914fd3710fe29e36f",
+      "control_oof_sha256": "9b3c6e04af05cd28a1451957bd40f84c0f806581e224f7c08391285f4a760689",
+      "draws_and_augmentations_equal_to_control": true
+    },
+    "G09": {
+      "fit_groups": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "evaluation_groups": [
+        "G09"
+      ],
+      "oof_sha256": "886bd3bb2c2743c4864d19bfd4999221c907d60cfb0496eef2dadb1b1136d645",
+      "probes_sha256": "7e3453363a7741635d050d3a6536d30041e8de6ea582019ddb463c8a32c317d5",
+      "control_oof_sha256": "f71ab1502af9afae2c19b62b3120950201c9d0bf33509227de39db2dbb9583b3",
+      "draws_and_augmentations_equal_to_control": true
+    },
+    "G10": {
+      "fit_groups": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G11",
+        "G12"
+      ],
+      "evaluation_groups": [
+        "G10"
+      ],
+      "oof_sha256": "5157e6c172bd9eac2c45bb40ac4695072ae073fca9892221e15a5c3631c117a9",
+      "probes_sha256": "c5503b5574cf9f7d9a1aed6f630a9d9d7261e1936385f11735744441d6238aa1",
+      "control_oof_sha256": "52dbcbca333ec462c461fa3b8530fdaa5053c16820c0581c9c2b1f0eb7e924c1",
+      "draws_and_augmentations_equal_to_control": true
+    },
+    "G11": {
+      "fit_groups": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G12"
+      ],
+      "evaluation_groups": [
+        "G11"
+      ],
+      "oof_sha256": "956935dffb3f78ce3545ccbad7ef98bba828f145ff6bd7e47953c166287db7ba",
+      "probes_sha256": "97e2c39b2a763845c716987a86fbe18f24c41eb177e33d96318724b7b25178f5",
+      "control_oof_sha256": "2cd94caf3dd0c702c0dfd8c55d3db2c2d1b5630a90e54ff42104400e9edf0975",
+      "draws_and_augmentations_equal_to_control": true
+    },
+    "G12": {
+      "fit_groups": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11"
+      ],
+      "evaluation_groups": [
+        "G12"
+      ],
+      "oof_sha256": "8b2bf0ae5009c7ca73c8fc825042138412c21455a3d91f6d786b83021bcc82cf",
+      "probes_sha256": "77772775372792ea6f0d57e01a3e24c67e6842fe30a875d4925dda19ddae8782",
+      "control_oof_sha256": "f49a74252e84beac43ab1fc1e78f82ceac50e10721f93940c7e814a8b26b9d11",
+      "draws_and_augmentations_equal_to_control": true
+    }
+  },
+  "pooled": {
+    "reference": {
+      "F1_TIoU_reconstruction": 0.9194072204354538,
+      "classes": {
+        "solar_panel": {
+          "gt_count": 26257,
+          "pred_count": 26206,
+          "recall_sum": 24558.1921955855,
+          "precision_sum": 24686.703366639136,
+          "duplicate_count": 22,
+          "hard_pairs_50": 26100,
+          "hard_recall_75_count": 25865,
+          "recall": 0.9353007653420231,
+          "precision": 0.9420248556299754,
+          "F1": 0.9386507685179742,
+          "hard_recall_50": 0.9940206421144837,
+          "hard_precision_50": 0.9959551247805846
+        },
+        "hotspot": {
+          "gt_count": 444,
+          "pred_count": 475,
+          "recall_sum": 409.2730499671913,
+          "precision_sum": 417.7778661732254,
+          "duplicate_count": 0,
+          "hard_pairs_50": 430,
+          "hard_recall_75_count": 429,
+          "recall": 0.9217861485747552,
+          "precision": 0.8795323498383693,
+          "F1": 0.9001636723529332,
+          "hard_recall_50": 0.9684684684684685,
+          "hard_precision_50": 0.9052631578947369
+        },
+        "crack": {
+          "gt_count": 0,
+          "pred_count": 0,
+          "recall_sum": 0.0,
+          "precision_sum": 0.0,
+          "duplicate_count": 0,
+          "hard_pairs_50": 0,
+          "hard_recall_75_count": 0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "F1": 0.0,
+          "hard_recall_50": null,
+          "hard_precision_50": null
+        }
+      },
+      "official_score": false
+    },
+    "control": {
+      "F1_TIoU_reconstruction": 0.9169111977567507,
+      "classes": {
+        "solar_panel": {
+          "gt_count": 26257,
+          "pred_count": 26179,
+          "recall_sum": 24543.38205148056,
+          "precision_sum": 24671.745803925198,
+          "duplicate_count": 15,
+          "hard_pairs_50": 26084,
+          "hard_recall_75_count": 25849,
+          "recall": 0.9347367197882682,
+          "precision": 0.9424250660424461,
+          "F1": 0.9385651482234052,
+          "hard_recall_50": 0.9934112808013101,
+          "hard_precision_50": 0.9963711371710149
+        },
+        "hotspot": {
+          "gt_count": 444,
+          "pred_count": 502,
+          "recall_sum": 418.9116884608629,
+          "precision_sum": 427.5595337788779,
+          "duplicate_count": 0,
+          "hard_pairs_50": 440,
+          "hard_recall_75_count": 439,
+          "recall": 0.9434947938307723,
+          "precision": 0.8517122186830237,
+          "F1": 0.8952572472900961,
+          "hard_recall_50": 0.990990990990991,
+          "hard_precision_50": 0.8764940239043825
+        },
+        "crack": {
+          "gt_count": 0,
+          "pred_count": 0,
+          "recall_sum": 0.0,
+          "precision_sum": 0.0,
+          "duplicate_count": 0,
+          "hard_pairs_50": 0,
+          "hard_recall_75_count": 0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "F1": 0.0,
+          "hard_recall_50": null,
+          "hard_precision_50": null
+        }
+      },
+      "official_score": false
+    },
+    "eo_context": {
+      "F1_TIoU_reconstruction": 0.9217094905248844,
+      "classes": {
+        "solar_panel": {
+          "gt_count": 26257,
+          "pred_count": 26189,
+          "recall_sum": 24551.757045484694,
+          "precision_sum": 24680.142676516134,
+          "duplicate_count": 15,
+          "hard_pairs_50": 26093,
+          "hard_recall_75_count": 25858,
+          "recall": 0.9350556821222795,
+          "precision": 0.9423858366686828,
+          "F1": 0.9387064497178863,
+          "hard_recall_50": 0.9937540465399703,
+          "hard_precision_50": 0.996334338844553
+        },
+        "hotspot": {
+          "gt_count": 444,
+          "pred_count": 492,
+          "recall_sum": 418.90084631905324,
+          "precision_sum": 427.55458661975837,
+          "duplicate_count": 0,
+          "hard_pairs_50": 440,
+          "hard_recall_75_count": 439,
+          "recall": 0.9434703745924623,
+          "precision": 0.8690133874385333,
+          "F1": 0.9047125313318825,
+          "hard_recall_50": 0.990990990990991,
+          "hard_precision_50": 0.8943089430894309
+        },
+        "crack": {
+          "gt_count": 0,
+          "pred_count": 0,
+          "recall_sum": 0.0,
+          "precision_sum": 0.0,
+          "duplicate_count": 0,
+          "hard_pairs_50": 0,
+          "hard_recall_75_count": 0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "F1": 0.0,
+          "hard_recall_50": null,
+          "hard_precision_50": null
+        }
+      },
+      "official_score": false
+    },
+    "zero_EO": {
+      "F1_TIoU_reconstruction": 0.9051688433230983,
+      "classes": {
+        "solar_panel": {
+          "gt_count": 26257,
+          "pred_count": 26147,
+          "recall_sum": 24516.23125450234,
+          "precision_sum": 24644.30470949505,
+          "duplicate_count": 12,
+          "hard_pairs_50": 26055,
+          "hard_recall_75_count": 25820,
+          "recall": 0.9337026794569959,
+          "precision": 0.9425289597083815,
+          "F1": 0.9380950590269423,
+          "hard_recall_50": 0.9923068134211829,
+          "hard_precision_50": 0.9964814319042338
+        },
+        "hotspot": {
+          "gt_count": 444,
+          "pred_count": 534,
+          "recall_sum": 421.83304498361866,
+          "precision_sum": 430.50945757384255,
+          "duplicate_count": 0,
+          "hard_pairs_50": 443,
+          "hard_recall_75_count": 442,
+          "recall": 0.9500744256387808,
+          "precision": 0.8061974860933381,
+          "F1": 0.8722426276192543,
+          "hard_recall_50": 0.9977477477477478,
+          "hard_precision_50": 0.8295880149812734
+        },
+        "crack": {
+          "gt_count": 0,
+          "pred_count": 0,
+          "recall_sum": 0.0,
+          "precision_sum": 0.0,
+          "duplicate_count": 0,
+          "hard_pairs_50": 0,
+          "hard_recall_75_count": 0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "F1": 0.0,
+          "hard_recall_50": null,
+          "hard_precision_50": null
+        }
+      },
+      "official_score": false
+    },
+    "constant_EO": {
+      "F1_TIoU_reconstruction": 0.9212222318468106,
+      "classes": {
+        "solar_panel": {
+          "gt_count": 26257,
+          "pred_count": 26188,
+          "recall_sum": 24550.815278212445,
+          "precision_sum": 24679.18649078579,
+          "duplicate_count": 15,
+          "hard_pairs_50": 26092,
+          "hard_recall_75_count": 25857,
+          "recall": 0.935019814838422,
+          "precision": 0.9423853097138304,
+          "F1": 0.9386881140054651,
+          "hard_recall_50": 0.993715961457897,
+          "hard_precision_50": 0.9963341988697113
+        },
+        "hotspot": {
+          "gt_count": 444,
+          "pred_count": 493,
+          "recall_sum": 418.90084631905324,
+          "precision_sum": 427.55458661975837,
+          "duplicate_count": 0,
+          "hard_pairs_50": 440,
+          "hard_recall_75_count": 439,
+          "recall": 0.9434703745924623,
+          "precision": 0.8672506827986985,
+          "F1": 0.9037563496881561,
+          "hard_recall_50": 0.990990990990991,
+          "hard_precision_50": 0.8924949290060852
+        },
+        "crack": {
+          "gt_count": 0,
+          "pred_count": 0,
+          "recall_sum": 0.0,
+          "precision_sum": 0.0,
+          "duplicate_count": 0,
+          "hard_pairs_50": 0,
+          "hard_recall_75_count": 0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "F1": 0.0,
+          "hard_recall_50": null,
+          "hard_precision_50": null
+        }
+      },
+      "official_score": false
+    }
+  },
+  "results": {
+    "G01": {
+      "reference": {
+        "F1_TIoU_reconstruction": 0.44824582710994476,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 2067,
+            "pred_count": 2068,
+            "recall_sum": 1868.4712383328942,
+            "precision_sum": 1838.7669411107452,
+            "duplicate_count": 3,
+            "hard_pairs_50": 2044,
+            "hard_recall_75_count": 1967,
+            "recall": 0.9039531873889184,
+            "precision": 0.8891522926067433,
+            "F1": 0.8964916542198895,
+            "hard_recall_50": 0.9888727624576681,
+            "hard_precision_50": 0.988394584139265
+          },
+          "hotspot": {
+            "gt_count": 7,
+            "pred_count": 5,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": 0.0,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "control": {
+        "F1_TIoU_reconstruction": 0.7077646958607675,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 2067,
+            "pred_count": 2061,
+            "recall_sum": 1866.5404727625778,
+            "precision_sum": 1836.8369230644266,
+            "duplicate_count": 2,
+            "hard_pairs_50": 2042,
+            "hard_recall_75_count": 1965,
+            "recall": 0.9030190966437242,
+            "precision": 0.8912357705310173,
+            "F1": 0.8970887415439999,
+            "hard_recall_50": 0.9879051765844219,
+            "hard_precision_50": 0.9907811741872877
+          },
+          "hotspot": {
+            "gt_count": 7,
+            "pred_count": 12,
+            "recall_sum": 4.90952773092953,
+            "precision_sum": 4.934366482121612,
+            "duplicate_count": 0,
+            "hard_pairs_50": 5,
+            "hard_recall_75_count": 5,
+            "recall": 0.7013611044185043,
+            "precision": 0.41119720684346767,
+            "F1": 0.5184406501775352,
+            "hard_recall_50": 0.7142857142857143,
+            "hard_precision_50": 0.4166666666666667
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "eo_context": {
+        "F1_TIoU_reconstruction": 0.6800218205922763,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 2067,
+            "pred_count": 2063,
+            "recall_sum": 1867.5109563823175,
+            "precision_sum": 1837.8097589999172,
+            "duplicate_count": 2,
+            "hard_pairs_50": 2043,
+            "hard_recall_75_count": 1966,
+            "recall": 0.9034886097640626,
+            "precision": 0.8908433150750932,
+            "F1": 0.8971214044769928,
+            "hard_recall_50": 0.988388969521045,
+            "hard_precision_50": 0.9903053805138148
+          },
+          "hotspot": {
+            "gt_count": 7,
+            "pred_count": 10,
+            "recall_sum": 3.9231923287124992,
+            "precision_sum": 3.943032920514816,
+            "duplicate_count": 0,
+            "hard_pairs_50": 4,
+            "hard_recall_75_count": 4,
+            "recall": 0.5604560469589285,
+            "precision": 0.3943032920514816,
+            "F1": 0.46292223670755994,
+            "hard_recall_50": 0.5714285714285714,
+            "hard_precision_50": 0.4
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "zero_EO": {
+        "F1_TIoU_reconstruction": 0.7052727037774348,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 2067,
+            "pred_count": 2057,
+            "recall_sum": 1863.7653536981743,
+            "precision_sum": 1834.0485270761378,
+            "duplicate_count": 1,
+            "hard_pairs_50": 2039,
+            "hard_recall_75_count": 1962,
+            "recall": 0.9016765136420776,
+            "precision": 0.8916132849179085,
+            "F1": 0.8966166638624837,
+            "hard_recall_50": 0.9864537977745524,
+            "hard_precision_50": 0.9912493923189111
+          },
+          "hotspot": {
+            "gt_count": 7,
+            "pred_count": 16,
+            "recall_sum": 5.889130215566664,
+            "precision_sum": 5.919437469856113,
+            "duplicate_count": 0,
+            "hard_pairs_50": 6,
+            "hard_recall_75_count": 6,
+            "recall": 0.8413043165095234,
+            "precision": 0.3699648418660071,
+            "F1": 0.5139287436923858,
+            "hard_recall_50": 0.8571428571428571,
+            "hard_precision_50": 0.375
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "constant_EO": {
+        "F1_TIoU_reconstruction": 0.6800218205922763,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 2067,
+            "pred_count": 2063,
+            "recall_sum": 1867.5109563823175,
+            "precision_sum": 1837.8097589999172,
+            "duplicate_count": 2,
+            "hard_pairs_50": 2043,
+            "hard_recall_75_count": 1966,
+            "recall": 0.9034886097640626,
+            "precision": 0.8908433150750932,
+            "F1": 0.8971214044769928,
+            "hard_recall_50": 0.988388969521045,
+            "hard_precision_50": 0.9903053805138148
+          },
+          "hotspot": {
+            "gt_count": 7,
+            "pred_count": 10,
+            "recall_sum": 3.9231923287124992,
+            "precision_sum": 3.943032920514816,
+            "duplicate_count": 0,
+            "hard_pairs_50": 4,
+            "hard_recall_75_count": 4,
+            "recall": 0.5604560469589285,
+            "precision": 0.3943032920514816,
+            "F1": 0.46292223670755994,
+            "hard_recall_50": 0.5714285714285714,
+            "hard_precision_50": 0.4
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      }
+    },
+    "G02": {
+      "reference": {
+        "F1_TIoU_reconstruction": 0.9422737886074395,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 15673,
+            "pred_count": 15649,
+            "recall_sum": 14909.31498221483,
+            "precision_sum": 15045.990546466946,
+            "duplicate_count": 1,
+            "hard_pairs_50": 15648,
+            "hard_recall_75_count": 15646,
+            "recall": 0.9512738456080412,
+            "precision": 0.9614665823034665,
+            "F1": 0.9563430560937077,
+            "hard_recall_50": 0.9984049001467492,
+            "hard_precision_50": 0.9999360981532366
+          },
+          "hotspot": {
+            "gt_count": 190,
+            "pred_count": 192,
+            "recall_sum": 173.83180615114892,
+            "precision_sum": 180.84426342475194,
+            "duplicate_count": 0,
+            "hard_pairs_50": 190,
+            "hard_recall_75_count": 189,
+            "recall": 0.9149042429007838,
+            "precision": 0.9418972053372497,
+            "F1": 0.9282045211211711,
+            "hard_recall_50": 1.0,
+            "hard_precision_50": 0.9895833333333334
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "control": {
+        "F1_TIoU_reconstruction": 0.9422737886074395,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 15673,
+            "pred_count": 15649,
+            "recall_sum": 14909.31498221483,
+            "precision_sum": 15045.990546466946,
+            "duplicate_count": 1,
+            "hard_pairs_50": 15648,
+            "hard_recall_75_count": 15646,
+            "recall": 0.9512738456080412,
+            "precision": 0.9614665823034665,
+            "F1": 0.9563430560937077,
+            "hard_recall_50": 0.9984049001467492,
+            "hard_precision_50": 0.9999360981532366
+          },
+          "hotspot": {
+            "gt_count": 190,
+            "pred_count": 192,
+            "recall_sum": 173.83180615114892,
+            "precision_sum": 180.84426342475194,
+            "duplicate_count": 0,
+            "hard_pairs_50": 190,
+            "hard_recall_75_count": 189,
+            "recall": 0.9149042429007838,
+            "precision": 0.9418972053372497,
+            "F1": 0.9282045211211711,
+            "hard_recall_50": 1.0,
+            "hard_precision_50": 0.9895833333333334
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "eo_context": {
+        "F1_TIoU_reconstruction": 0.9422737886074395,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 15673,
+            "pred_count": 15649,
+            "recall_sum": 14909.31498221483,
+            "precision_sum": 15045.990546466946,
+            "duplicate_count": 1,
+            "hard_pairs_50": 15648,
+            "hard_recall_75_count": 15646,
+            "recall": 0.9512738456080412,
+            "precision": 0.9614665823034665,
+            "F1": 0.9563430560937077,
+            "hard_recall_50": 0.9984049001467492,
+            "hard_precision_50": 0.9999360981532366
+          },
+          "hotspot": {
+            "gt_count": 190,
+            "pred_count": 192,
+            "recall_sum": 173.83180615114892,
+            "precision_sum": 180.84426342475194,
+            "duplicate_count": 0,
+            "hard_pairs_50": 190,
+            "hard_recall_75_count": 189,
+            "recall": 0.9149042429007838,
+            "precision": 0.9418972053372497,
+            "F1": 0.9282045211211711,
+            "hard_recall_50": 1.0,
+            "hard_precision_50": 0.9895833333333334
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "zero_EO": {
+        "F1_TIoU_reconstruction": 0.9351472995021247,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 15673,
+            "pred_count": 15643,
+            "recall_sum": 14903.698062858659,
+            "precision_sum": 15040.341477121243,
+            "duplicate_count": 1,
+            "hard_pairs_50": 15642,
+            "hard_recall_75_count": 15640,
+            "recall": 0.9509154637184112,
+            "precision": 0.9614742362156391,
+            "F1": 0.9561657011809142,
+            "hard_recall_50": 0.998022076181969,
+            "hard_precision_50": 0.9999360736431631
+          },
+          "hotspot": {
+            "gt_count": 190,
+            "pred_count": 198,
+            "recall_sum": 173.83180615114892,
+            "precision_sum": 180.84426342475194,
+            "duplicate_count": 0,
+            "hard_pairs_50": 190,
+            "hard_recall_75_count": 189,
+            "recall": 0.9149042429007838,
+            "precision": 0.9133548657815754,
+            "F1": 0.9141288978233353,
+            "hard_recall_50": 1.0,
+            "hard_precision_50": 0.9595959595959596
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "constant_EO": {
+        "F1_TIoU_reconstruction": 0.9422737886074395,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 15673,
+            "pred_count": 15649,
+            "recall_sum": 14909.31498221483,
+            "precision_sum": 15045.990546466946,
+            "duplicate_count": 1,
+            "hard_pairs_50": 15648,
+            "hard_recall_75_count": 15646,
+            "recall": 0.9512738456080412,
+            "precision": 0.9614665823034665,
+            "F1": 0.9563430560937077,
+            "hard_recall_50": 0.9984049001467492,
+            "hard_precision_50": 0.9999360981532366
+          },
+          "hotspot": {
+            "gt_count": 190,
+            "pred_count": 192,
+            "recall_sum": 173.83180615114892,
+            "precision_sum": 180.84426342475194,
+            "duplicate_count": 0,
+            "hard_pairs_50": 190,
+            "hard_recall_75_count": 189,
+            "recall": 0.9149042429007838,
+            "precision": 0.9418972053372497,
+            "F1": 0.9282045211211711,
+            "hard_recall_50": 1.0,
+            "hard_precision_50": 0.9895833333333334
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      }
+    },
+    "G03": {
+      "reference": {
+        "F1_TIoU_reconstruction": 0.8394254032369932,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 456,
+            "pred_count": 466,
+            "recall_sum": 398.1273862907139,
+            "precision_sum": 383.2071516321719,
+            "duplicate_count": 10,
+            "hard_pairs_50": 424,
+            "hard_recall_75_count": 391,
+            "recall": 0.873086373444548,
+            "precision": 0.8223329434166778,
+            "F1": 0.8469499907088947,
+            "hard_recall_50": 0.9298245614035088,
+            "hard_precision_50": 0.9098712446351931
+          },
+          "hotspot": {
+            "gt_count": 31,
+            "pred_count": 24,
+            "recall_sum": 22.628628749738514,
+            "precision_sum": 23.20664083118453,
+            "duplicate_count": 0,
+            "hard_pairs_50": 24,
+            "hard_recall_75_count": 24,
+            "recall": 0.7299557661205972,
+            "precision": 0.9669433679660221,
+            "F1": 0.8319008157650917,
+            "hard_recall_50": 0.7741935483870968,
+            "hard_precision_50": 1.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "control": {
+        "F1_TIoU_reconstruction": 0.8873257077578152,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 456,
+            "pred_count": 461,
+            "recall_sum": 398.1273862907139,
+            "precision_sum": 383.2071516321719,
+            "duplicate_count": 5,
+            "hard_pairs_50": 424,
+            "hard_recall_75_count": 391,
+            "recall": 0.873086373444548,
+            "precision": 0.8312519558181602,
+            "F1": 0.8516557341498323,
+            "hard_recall_50": 0.9298245614035088,
+            "hard_precision_50": 0.9197396963123644
+          },
+          "hotspot": {
+            "gt_count": 31,
+            "pred_count": 29,
+            "recall_sum": 27.35773951248063,
+            "precision_sum": 28.053941954715505,
+            "duplicate_count": 0,
+            "hard_pairs_50": 29,
+            "hard_recall_75_count": 29,
+            "recall": 0.8825077262090526,
+            "precision": 0.9673773087832933,
+            "F1": 0.922995681365798,
+            "hard_recall_50": 0.9354838709677419,
+            "hard_precision_50": 1.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "eo_context": {
+        "F1_TIoU_reconstruction": 0.8964102623946659,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 456,
+            "pred_count": 460,
+            "recall_sum": 398.1273862907139,
+            "precision_sum": 383.2071516321719,
+            "duplicate_count": 4,
+            "hard_pairs_50": 424,
+            "hard_recall_75_count": 391,
+            "recall": 0.873086373444548,
+            "precision": 0.8330590252873301,
+            "F1": 0.8526031647642311,
+            "hard_recall_50": 0.9298245614035088,
+            "hard_precision_50": 0.9217391304347826
+          },
+          "hotspot": {
+            "gt_count": 31,
+            "pred_count": 30,
+            "recall_sum": 28.333232772888053,
+            "precision_sum": 29.040328357202668,
+            "duplicate_count": 0,
+            "hard_pairs_50": 30,
+            "hard_recall_75_count": 30,
+            "recall": 0.9139752507383243,
+            "precision": 0.9680109452400889,
+            "F1": 0.9402173600251006,
+            "hard_recall_50": 0.967741935483871,
+            "hard_precision_50": 1.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "zero_EO": {
+        "F1_TIoU_reconstruction": 0.9050793042369778,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 456,
+            "pred_count": 459,
+            "recall_sum": 398.1273862907139,
+            "precision_sum": 383.2071516321719,
+            "duplicate_count": 3,
+            "hard_pairs_50": 424,
+            "hard_recall_75_count": 391,
+            "recall": 0.873086373444548,
+            "precision": 0.8348739686975422,
+            "F1": 0.8535527056784009,
+            "hard_recall_50": 0.9298245614035088,
+            "hard_precision_50": 0.9237472766884531
+          },
+          "hotspot": {
+            "gt_count": 31,
+            "pred_count": 31,
+            "recall_sum": 29.29949355059935,
+            "precision_sum": 30.01879476194558,
+            "duplicate_count": 0,
+            "hard_pairs_50": 31,
+            "hard_recall_75_count": 31,
+            "recall": 0.9451449532451404,
+            "precision": 0.9683482181272767,
+            "F1": 0.9566059027955546,
+            "hard_recall_50": 1.0,
+            "hard_precision_50": 1.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "constant_EO": {
+        "F1_TIoU_reconstruction": 0.8964102623946659,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 456,
+            "pred_count": 460,
+            "recall_sum": 398.1273862907139,
+            "precision_sum": 383.2071516321719,
+            "duplicate_count": 4,
+            "hard_pairs_50": 424,
+            "hard_recall_75_count": 391,
+            "recall": 0.873086373444548,
+            "precision": 0.8330590252873301,
+            "F1": 0.8526031647642311,
+            "hard_recall_50": 0.9298245614035088,
+            "hard_precision_50": 0.9217391304347826
+          },
+          "hotspot": {
+            "gt_count": 31,
+            "pred_count": 30,
+            "recall_sum": 28.333232772888053,
+            "precision_sum": 29.040328357202668,
+            "duplicate_count": 0,
+            "hard_pairs_50": 30,
+            "hard_recall_75_count": 30,
+            "recall": 0.9139752507383243,
+            "precision": 0.9680109452400889,
+            "F1": 0.9402173600251006,
+            "hard_recall_50": 0.967741935483871,
+            "hard_precision_50": 1.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      }
+    },
+    "G04": {
+      "reference": {
+        "F1_TIoU_reconstruction": 0.9374802019871388,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 2365,
+            "pred_count": 2353,
+            "recall_sum": 2168.9932981219827,
+            "precision_sum": 2144.4420620109036,
+            "duplicate_count": 1,
+            "hard_pairs_50": 2344,
+            "hard_recall_75_count": 2287,
+            "recall": 0.9171219019543267,
+            "precision": 0.9113650922273283,
+            "F1": 0.914234434718949,
+            "hard_recall_50": 0.9911205073995771,
+            "hard_precision_50": 0.9961750956226094
+          },
+          "hotspot": {
+            "gt_count": 216,
+            "pred_count": 228,
+            "recall_sum": 212.81261506630372,
+            "precision_sum": 213.72696191728892,
+            "duplicate_count": 0,
+            "hard_pairs_50": 216,
+            "hard_recall_75_count": 216,
+            "recall": 0.9852435882699246,
+            "precision": 0.9373989557775829,
+            "F1": 0.9607259692553285,
+            "hard_recall_50": 1.0,
+            "hard_precision_50": 0.9473684210526315
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "control": {
+        "F1_TIoU_reconstruction": 0.9374802019871388,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 2365,
+            "pred_count": 2353,
+            "recall_sum": 2168.9932981219827,
+            "precision_sum": 2144.4420620109036,
+            "duplicate_count": 1,
+            "hard_pairs_50": 2344,
+            "hard_recall_75_count": 2287,
+            "recall": 0.9171219019543267,
+            "precision": 0.9113650922273283,
+            "F1": 0.914234434718949,
+            "hard_recall_50": 0.9911205073995771,
+            "hard_precision_50": 0.9961750956226094
+          },
+          "hotspot": {
+            "gt_count": 216,
+            "pred_count": 228,
+            "recall_sum": 212.81261506630372,
+            "precision_sum": 213.72696191728892,
+            "duplicate_count": 0,
+            "hard_pairs_50": 216,
+            "hard_recall_75_count": 216,
+            "recall": 0.9852435882699246,
+            "precision": 0.9373989557775829,
+            "F1": 0.9607259692553285,
+            "hard_recall_50": 1.0,
+            "hard_precision_50": 0.9473684210526315
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "eo_context": {
+        "F1_TIoU_reconstruction": 0.9374802019871388,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 2365,
+            "pred_count": 2353,
+            "recall_sum": 2168.9932981219827,
+            "precision_sum": 2144.4420620109036,
+            "duplicate_count": 1,
+            "hard_pairs_50": 2344,
+            "hard_recall_75_count": 2287,
+            "recall": 0.9171219019543267,
+            "precision": 0.9113650922273283,
+            "F1": 0.914234434718949,
+            "hard_recall_50": 0.9911205073995771,
+            "hard_precision_50": 0.9961750956226094
+          },
+          "hotspot": {
+            "gt_count": 216,
+            "pred_count": 228,
+            "recall_sum": 212.81261506630372,
+            "precision_sum": 213.72696191728892,
+            "duplicate_count": 0,
+            "hard_pairs_50": 216,
+            "hard_recall_75_count": 216,
+            "recall": 0.9852435882699246,
+            "precision": 0.9373989557775829,
+            "F1": 0.9607259692553285,
+            "hard_recall_50": 1.0,
+            "hard_precision_50": 0.9473684210526315
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "zero_EO": {
+        "F1_TIoU_reconstruction": 0.9374802019871388,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 2365,
+            "pred_count": 2353,
+            "recall_sum": 2168.9932981219827,
+            "precision_sum": 2144.4420620109036,
+            "duplicate_count": 1,
+            "hard_pairs_50": 2344,
+            "hard_recall_75_count": 2287,
+            "recall": 0.9171219019543267,
+            "precision": 0.9113650922273283,
+            "F1": 0.914234434718949,
+            "hard_recall_50": 0.9911205073995771,
+            "hard_precision_50": 0.9961750956226094
+          },
+          "hotspot": {
+            "gt_count": 216,
+            "pred_count": 228,
+            "recall_sum": 212.81261506630372,
+            "precision_sum": 213.72696191728892,
+            "duplicate_count": 0,
+            "hard_pairs_50": 216,
+            "hard_recall_75_count": 216,
+            "recall": 0.9852435882699246,
+            "precision": 0.9373989557775829,
+            "F1": 0.9607259692553285,
+            "hard_recall_50": 1.0,
+            "hard_precision_50": 0.9473684210526315
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "constant_EO": {
+        "F1_TIoU_reconstruction": 0.9374802019871388,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 2365,
+            "pred_count": 2353,
+            "recall_sum": 2168.9932981219827,
+            "precision_sum": 2144.4420620109036,
+            "duplicate_count": 1,
+            "hard_pairs_50": 2344,
+            "hard_recall_75_count": 2287,
+            "recall": 0.9171219019543267,
+            "precision": 0.9113650922273283,
+            "F1": 0.914234434718949,
+            "hard_recall_50": 0.9911205073995771,
+            "hard_precision_50": 0.9961750956226094
+          },
+          "hotspot": {
+            "gt_count": 216,
+            "pred_count": 228,
+            "recall_sum": 212.81261506630372,
+            "precision_sum": 213.72696191728892,
+            "duplicate_count": 0,
+            "hard_pairs_50": 216,
+            "hard_recall_75_count": 216,
+            "recall": 0.9852435882699246,
+            "precision": 0.9373989557775829,
+            "F1": 0.9607259692553285,
+            "hard_recall_50": 1.0,
+            "hard_precision_50": 0.9473684210526315
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      }
+    },
+    "G05": {
+      "reference": {
+        "F1_TIoU_reconstruction": 0.4697709768042846,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 376,
+            "pred_count": 375,
+            "recall_sum": 352.70358817894623,
+            "precision_sum": 352.89272151970255,
+            "duplicate_count": 0,
+            "hard_pairs_50": 375,
+            "hard_recall_75_count": 375,
+            "recall": 0.9380414579227293,
+            "precision": 0.9410472573858735,
+            "F1": 0.9395419536085692,
+            "hard_recall_50": 0.9973404255319149,
+            "hard_precision_50": 1.0
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 1,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "control": {
+        "F1_TIoU_reconstruction": 0.4697709768042846,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 376,
+            "pred_count": 375,
+            "recall_sum": 352.70358817894623,
+            "precision_sum": 352.89272151970255,
+            "duplicate_count": 0,
+            "hard_pairs_50": 375,
+            "hard_recall_75_count": 375,
+            "recall": 0.9380414579227293,
+            "precision": 0.9410472573858735,
+            "F1": 0.9395419536085692,
+            "hard_recall_50": 0.9973404255319149,
+            "hard_precision_50": 1.0
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 1,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "eo_context": {
+        "F1_TIoU_reconstruction": 0.4697709768042846,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 376,
+            "pred_count": 375,
+            "recall_sum": 352.70358817894623,
+            "precision_sum": 352.89272151970255,
+            "duplicate_count": 0,
+            "hard_pairs_50": 375,
+            "hard_recall_75_count": 375,
+            "recall": 0.9380414579227293,
+            "precision": 0.9410472573858735,
+            "F1": 0.9395419536085692,
+            "hard_recall_50": 0.9973404255319149,
+            "hard_precision_50": 1.0
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 1,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "zero_EO": {
+        "F1_TIoU_reconstruction": 0.4691141127908118,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 376,
+            "pred_count": 374,
+            "recall_sum": 351.74400703601896,
+            "precision_sum": 351.927699950479,
+            "duplicate_count": 0,
+            "hard_pairs_50": 374,
+            "hard_recall_75_count": 374,
+            "recall": 0.935489380414944,
+            "precision": 0.9409831549478048,
+            "F1": 0.9382282255816236,
+            "hard_recall_50": 0.9946808510638298,
+            "hard_precision_50": 1.0
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 2,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "constant_EO": {
+        "F1_TIoU_reconstruction": 0.4697709768042846,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 376,
+            "pred_count": 375,
+            "recall_sum": 352.70358817894623,
+            "precision_sum": 352.89272151970255,
+            "duplicate_count": 0,
+            "hard_pairs_50": 375,
+            "hard_recall_75_count": 375,
+            "recall": 0.9380414579227293,
+            "precision": 0.9410472573858735,
+            "F1": 0.9395419536085692,
+            "hard_recall_50": 0.9973404255319149,
+            "hard_precision_50": 1.0
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 1,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      }
+    },
+    "G06": {
+      "reference": {
+        "F1_TIoU_reconstruction": 0.925671739791349,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 349,
+            "pred_count": 350,
+            "recall_sum": 321.2905457697042,
+            "precision_sum": 325.778710301918,
+            "duplicate_count": 1,
+            "hard_pairs_50": 349,
+            "hard_recall_75_count": 349,
+            "recall": 0.9206032830077484,
+            "precision": 0.9307963151483372,
+            "F1": 0.925671739791349,
+            "hard_recall_50": 1.0,
+            "hard_precision_50": 0.9971428571428571
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "control": {
+        "F1_TIoU_reconstruction": 0.46220107903510804,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 349,
+            "pred_count": 349,
+            "recall_sum": 320.3643872242825,
+            "precision_sum": 324.9002031237221,
+            "duplicate_count": 1,
+            "hard_pairs_50": 348,
+            "hard_recall_75_count": 348,
+            "recall": 0.9179495335939326,
+            "precision": 0.9309461407556507,
+            "F1": 0.9244021580702161,
+            "hard_recall_50": 0.997134670487106,
+            "hard_precision_50": 0.997134670487106
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 1,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "eo_context": {
+        "F1_TIoU_reconstruction": 0.925671739791349,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 349,
+            "pred_count": 350,
+            "recall_sum": 321.2905457697042,
+            "precision_sum": 325.778710301918,
+            "duplicate_count": 1,
+            "hard_pairs_50": 349,
+            "hard_recall_75_count": 349,
+            "recall": 0.9206032830077484,
+            "precision": 0.9307963151483372,
+            "F1": 0.925671739791349,
+            "hard_recall_50": 1.0,
+            "hard_precision_50": 0.9971428571428571
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "zero_EO": {
+        "F1_TIoU_reconstruction": 0.4600750691188887,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 349,
+            "pred_count": 346,
+            "recall_sum": 317.51349261308883,
+            "precision_sum": 322.042473168478,
+            "duplicate_count": 1,
+            "hard_pairs_50": 345,
+            "hard_recall_75_count": 345,
+            "recall": 0.909780781126329,
+            "precision": 0.9307585929724798,
+            "F1": 0.9201501382377774,
+            "hard_recall_50": 0.9885386819484241,
+            "hard_precision_50": 0.9971098265895953
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 4,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "constant_EO": {
+        "F1_TIoU_reconstruction": 0.925671739791349,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 349,
+            "pred_count": 350,
+            "recall_sum": 321.2905457697042,
+            "precision_sum": 325.778710301918,
+            "duplicate_count": 1,
+            "hard_pairs_50": 349,
+            "hard_recall_75_count": 349,
+            "recall": 0.9206032830077484,
+            "precision": 0.9307963151483372,
+            "F1": 0.925671739791349,
+            "hard_recall_50": 1.0,
+            "hard_precision_50": 0.9971428571428571
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      }
+    },
+    "G07": {
+      "reference": {
+        "F1_TIoU_reconstruction": 0.4742780308428765,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 274,
+            "pred_count": 271,
+            "recall_sum": 257.7650730917271,
+            "precision_sum": 259.20997228052414,
+            "duplicate_count": 2,
+            "hard_pairs_50": 269,
+            "hard_recall_75_count": 269,
+            "recall": 0.9407484419406099,
+            "precision": 0.9564943626587606,
+            "F1": 0.948556061685753,
+            "hard_recall_50": 0.9817518248175182,
+            "hard_precision_50": 0.992619926199262
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 5,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "control": {
+        "F1_TIoU_reconstruction": 0.4742780308428765,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 274,
+            "pred_count": 271,
+            "recall_sum": 257.7650730917271,
+            "precision_sum": 259.20997228052414,
+            "duplicate_count": 2,
+            "hard_pairs_50": 269,
+            "hard_recall_75_count": 269,
+            "recall": 0.9407484419406099,
+            "precision": 0.9564943626587606,
+            "F1": 0.948556061685753,
+            "hard_recall_50": 0.9817518248175182,
+            "hard_precision_50": 0.992619926199262
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 5,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "eo_context": {
+        "F1_TIoU_reconstruction": 0.4742780308428765,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 274,
+            "pred_count": 271,
+            "recall_sum": 257.7650730917271,
+            "precision_sum": 259.20997228052414,
+            "duplicate_count": 2,
+            "hard_pairs_50": 269,
+            "hard_recall_75_count": 269,
+            "recall": 0.9407484419406099,
+            "precision": 0.9564943626587606,
+            "F1": 0.948556061685753,
+            "hard_recall_50": 0.9817518248175182,
+            "hard_precision_50": 0.992619926199262
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 5,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "zero_EO": {
+        "F1_TIoU_reconstruction": 0.4742780308428765,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 274,
+            "pred_count": 271,
+            "recall_sum": 257.7650730917271,
+            "precision_sum": 259.20997228052414,
+            "duplicate_count": 2,
+            "hard_pairs_50": 269,
+            "hard_recall_75_count": 269,
+            "recall": 0.9407484419406099,
+            "precision": 0.9564943626587606,
+            "F1": 0.948556061685753,
+            "hard_recall_50": 0.9817518248175182,
+            "hard_precision_50": 0.992619926199262
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 5,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "constant_EO": {
+        "F1_TIoU_reconstruction": 0.4742780308428765,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 274,
+            "pred_count": 271,
+            "recall_sum": 257.7650730917271,
+            "precision_sum": 259.20997228052414,
+            "duplicate_count": 2,
+            "hard_pairs_50": 269,
+            "hard_recall_75_count": 269,
+            "recall": 0.9407484419406099,
+            "precision": 0.9564943626587606,
+            "F1": 0.948556061685753,
+            "hard_recall_50": 0.9817518248175182,
+            "hard_precision_50": 0.992619926199262
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 5,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      }
+    },
+    "G08": {
+      "reference": {
+        "F1_TIoU_reconstruction": 0.9492923011625108,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 460,
+            "pred_count": 458,
+            "recall_sum": 434.5423489134211,
+            "precision_sum": 436.91964792227066,
+            "duplicate_count": 0,
+            "hard_pairs_50": 457,
+            "hard_recall_75_count": 457,
+            "recall": 0.9446572802465676,
+            "precision": 0.9539730303979709,
+            "F1": 0.9492923011625108,
+            "hard_recall_50": 0.9934782608695653,
+            "hard_precision_50": 0.9978165938864629
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "control": {
+        "F1_TIoU_reconstruction": 0.9492923011625108,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 460,
+            "pred_count": 458,
+            "recall_sum": 434.5423489134211,
+            "precision_sum": 436.91964792227066,
+            "duplicate_count": 0,
+            "hard_pairs_50": 457,
+            "hard_recall_75_count": 457,
+            "recall": 0.9446572802465676,
+            "precision": 0.9539730303979709,
+            "F1": 0.9492923011625108,
+            "hard_recall_50": 0.9934782608695653,
+            "hard_precision_50": 0.9978165938864629
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "eo_context": {
+        "F1_TIoU_reconstruction": 0.9492923011625108,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 460,
+            "pred_count": 458,
+            "recall_sum": 434.5423489134211,
+            "precision_sum": 436.91964792227066,
+            "duplicate_count": 0,
+            "hard_pairs_50": 457,
+            "hard_recall_75_count": 457,
+            "recall": 0.9446572802465676,
+            "precision": 0.9539730303979709,
+            "F1": 0.9492923011625108,
+            "hard_recall_50": 0.9934782608695653,
+            "hard_precision_50": 0.9978165938864629
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "zero_EO": {
+        "F1_TIoU_reconstruction": 0.9492923011625108,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 460,
+            "pred_count": 458,
+            "recall_sum": 434.5423489134211,
+            "precision_sum": 436.91964792227066,
+            "duplicate_count": 0,
+            "hard_pairs_50": 457,
+            "hard_recall_75_count": 457,
+            "recall": 0.9446572802465676,
+            "precision": 0.9539730303979709,
+            "F1": 0.9492923011625108,
+            "hard_recall_50": 0.9934782608695653,
+            "hard_precision_50": 0.9978165938864629
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "constant_EO": {
+        "F1_TIoU_reconstruction": 0.9492923011625108,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 460,
+            "pred_count": 458,
+            "recall_sum": 434.5423489134211,
+            "precision_sum": 436.91964792227066,
+            "duplicate_count": 0,
+            "hard_pairs_50": 457,
+            "hard_recall_75_count": 457,
+            "recall": 0.9446572802465676,
+            "precision": 0.9539730303979709,
+            "F1": 0.9492923011625108,
+            "hard_recall_50": 0.9934782608695653,
+            "hard_precision_50": 0.9978165938864629
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      }
+    },
+    "G09": {
+      "reference": {
+        "F1_TIoU_reconstruction": 0.45944362016514206,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 1564,
+            "pred_count": 1561,
+            "recall_sum": 1415.7144456176122,
+            "precision_sum": 1456.424276549953,
+            "duplicate_count": 2,
+            "hard_pairs_50": 1560,
+            "hard_recall_75_count": 1557,
+            "recall": 0.9051882644613889,
+            "precision": 0.9330072239269398,
+            "F1": 0.9188872403302841,
+            "hard_recall_50": 0.9974424552429667,
+            "hard_precision_50": 0.9993593850096092
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 1,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "control": {
+        "F1_TIoU_reconstruction": 0.45944759612248876,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 1564,
+            "pred_count": 1559,
+            "recall_sum": 1414.8466824420332,
+            "precision_sum": 1455.5039749335197,
+            "duplicate_count": 1,
+            "hard_pairs_50": 1559,
+            "hard_recall_75_count": 1556,
+            "recall": 0.9046334286713767,
+            "precision": 0.9336138389567156,
+            "F1": 0.9188951922449775,
+            "hard_recall_50": 0.9968030690537084,
+            "hard_precision_50": 1.0
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 3,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "eo_context": {
+        "F1_TIoU_reconstruction": 0.45930261164670017,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 1564,
+            "pred_count": 1560,
+            "recall_sum": 1414.8466824420332,
+            "precision_sum": 1455.5039749335197,
+            "duplicate_count": 2,
+            "hard_pairs_50": 1559,
+            "hard_recall_75_count": 1556,
+            "recall": 0.9046334286713767,
+            "precision": 0.933015368547128,
+            "F1": 0.9186052232934003,
+            "hard_recall_50": 0.9968030690537084,
+            "hard_precision_50": 0.9993589743589744
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 2,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "zero_EO": {
+        "F1_TIoU_reconstruction": 0.45931001857955106,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 1564,
+            "pred_count": 1558,
+            "recall_sum": 1413.9818636380571,
+            "precision_sum": 1454.603170496574,
+            "duplicate_count": 1,
+            "hard_pairs_50": 1558,
+            "hard_recall_75_count": 1555,
+            "recall": 0.9040804754719035,
+            "precision": 0.9336348976229615,
+            "F1": 0.9186200371591021,
+            "hard_recall_50": 0.9961636828644501,
+            "hard_precision_50": 1.0
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 4,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "constant_EO": {
+        "F1_TIoU_reconstruction": 0.45930261164670017,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 1564,
+            "pred_count": 1560,
+            "recall_sum": 1414.8466824420332,
+            "precision_sum": 1455.5039749335197,
+            "duplicate_count": 2,
+            "hard_pairs_50": 1559,
+            "hard_recall_75_count": 1556,
+            "recall": 0.9046334286713767,
+            "precision": 0.933015368547128,
+            "F1": 0.9186052232934003,
+            "hard_recall_50": 0.9968030690537084,
+            "hard_precision_50": 0.9993589743589744
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 2,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      }
+    },
+    "G10": {
+      "reference": {
+        "F1_TIoU_reconstruction": 0.4465819028504044,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 500,
+            "pred_count": 485,
+            "recall_sum": 441.3745428309919,
+            "precision_sum": 438.3561951600821,
+            "duplicate_count": 0,
+            "hard_pairs_50": 484,
+            "hard_recall_75_count": 464,
+            "recall": 0.8827490856619838,
+            "precision": 0.9038272065156332,
+            "F1": 0.8931638057008088,
+            "hard_recall_50": 0.968,
+            "hard_precision_50": 0.9979381443298969
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 16,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "control": {
+        "F1_TIoU_reconstruction": 0.4465819028504044,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 500,
+            "pred_count": 485,
+            "recall_sum": 441.3745428309919,
+            "precision_sum": 438.3561951600821,
+            "duplicate_count": 0,
+            "hard_pairs_50": 484,
+            "hard_recall_75_count": 464,
+            "recall": 0.8827490856619838,
+            "precision": 0.9038272065156332,
+            "F1": 0.8931638057008088,
+            "hard_recall_50": 0.968,
+            "hard_precision_50": 0.9979381443298969
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 16,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "eo_context": {
+        "F1_TIoU_reconstruction": 0.4465819028504044,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 500,
+            "pred_count": 485,
+            "recall_sum": 441.3745428309919,
+            "precision_sum": 438.3561951600821,
+            "duplicate_count": 0,
+            "hard_pairs_50": 484,
+            "hard_recall_75_count": 464,
+            "recall": 0.8827490856619838,
+            "precision": 0.9038272065156332,
+            "F1": 0.8931638057008088,
+            "hard_recall_50": 0.968,
+            "hard_precision_50": 0.9979381443298969
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 16,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "zero_EO": {
+        "F1_TIoU_reconstruction": 0.4465819028504044,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 500,
+            "pred_count": 485,
+            "recall_sum": 441.3745428309919,
+            "precision_sum": 438.3561951600821,
+            "duplicate_count": 0,
+            "hard_pairs_50": 484,
+            "hard_recall_75_count": 464,
+            "recall": 0.8827490856619838,
+            "precision": 0.9038272065156332,
+            "F1": 0.8931638057008088,
+            "hard_recall_50": 0.968,
+            "hard_precision_50": 0.9979381443298969
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 16,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "constant_EO": {
+        "F1_TIoU_reconstruction": 0.4465819028504044,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 500,
+            "pred_count": 485,
+            "recall_sum": 441.3745428309919,
+            "precision_sum": 438.3561951600821,
+            "duplicate_count": 0,
+            "hard_pairs_50": 484,
+            "hard_recall_75_count": 464,
+            "recall": 0.8827490856619838,
+            "precision": 0.9038272065156332,
+            "F1": 0.8931638057008088,
+            "hard_recall_50": 0.968,
+            "hard_precision_50": 0.9979381443298969
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 16,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      }
+    },
+    "G11": {
+      "reference": {
+        "F1_TIoU_reconstruction": 0.44486416295896514,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 655,
+            "pred_count": 653,
+            "recall_sum": 585.3482129977166,
+            "precision_sum": 578.4468108693192,
+            "duplicate_count": 2,
+            "hard_pairs_50": 629,
+            "hard_recall_75_count": 586,
+            "recall": 0.8936613938896436,
+            "precision": 0.8858297256804275,
+            "F1": 0.8897283259179303,
+            "hard_recall_50": 0.9603053435114504,
+            "hard_precision_50": 0.9632465543644717
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 2,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "control": {
+        "F1_TIoU_reconstruction": 0.44414201194489406,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 655,
+            "pred_count": 651,
+            "recall_sum": 583.5130554505494,
+            "precision_sum": 576.6058494711166,
+            "duplicate_count": 2,
+            "hard_pairs_50": 627,
+            "hard_recall_75_count": 584,
+            "recall": 0.8908596266420601,
+            "precision": 0.885723271076984,
+            "F1": 0.8882840238897881,
+            "hard_recall_50": 0.9572519083969465,
+            "hard_precision_50": 0.9631336405529954
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 4,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "eo_context": {
+        "F1_TIoU_reconstruction": 0.4444540673930136,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 655,
+            "pred_count": 652,
+            "recall_sum": 584.3668021784218,
+            "precision_sum": 577.4613235811396,
+            "duplicate_count": 2,
+            "hard_pairs_50": 628,
+            "hard_recall_75_count": 585,
+            "recall": 0.8921630567609493,
+            "precision": 0.8856768766581896,
+            "F1": 0.8889081347860271,
+            "hard_recall_50": 0.9587786259541985,
+            "hard_precision_50": 0.9631901840490797
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 3,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "zero_EO": {
+        "F1_TIoU_reconstruction": 0.44252733847458364,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 655,
+            "pred_count": 647,
+            "recall_sum": 579.6431610462022,
+            "precision_sum": 572.6972176541711,
+            "duplicate_count": 2,
+            "hard_pairs_50": 623,
+            "hard_recall_75_count": 580,
+            "recall": 0.8849513909102323,
+            "precision": 0.8851579871007282,
+            "F1": 0.8850546769491673,
+            "hard_recall_50": 0.9511450381679389,
+            "hard_precision_50": 0.9629057187017002
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 8,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "constant_EO": {
+        "F1_TIoU_reconstruction": 0.4444540673930136,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 655,
+            "pred_count": 652,
+            "recall_sum": 584.3668021784218,
+            "precision_sum": 577.4613235811396,
+            "duplicate_count": 2,
+            "hard_pairs_50": 628,
+            "hard_recall_75_count": 585,
+            "recall": 0.8921630567609493,
+            "precision": 0.8856768766581896,
+            "F1": 0.8889081347860271,
+            "hard_recall_50": 0.9587786259541985,
+            "hard_precision_50": 0.9631901840490797
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 3,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      }
+    },
+    "G12": {
+      "reference": {
+        "F1_TIoU_reconstruction": 0.4663329536568924,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 1518,
+            "pred_count": 1517,
+            "recall_sum": 1404.546533224935,
+            "precision_sum": 1426.2683308145984,
+            "duplicate_count": 0,
+            "hard_pairs_50": 1517,
+            "hard_recall_75_count": 1517,
+            "recall": 0.9252612208332905,
+            "precision": 0.9401900664565579,
+            "F1": 0.9326659073137848,
+            "hard_recall_50": 0.9993412384716732,
+            "hard_precision_50": 1.0
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 1,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "control": {
+        "F1_TIoU_reconstruction": 0.4647822549339024,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 1518,
+            "pred_count": 1507,
+            "recall_sum": 1395.2962339584826,
+            "precision_sum": 1416.880556339806,
+            "duplicate_count": 0,
+            "hard_pairs_50": 1507,
+            "hard_recall_75_count": 1507,
+            "recall": 0.9191674795510426,
+            "precision": 0.9401994401723994,
+            "F1": 0.9295645098678048,
+            "hard_recall_50": 0.9927536231884058,
+            "hard_precision_50": 1.0
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 11,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "eo_context": {
+        "F1_TIoU_reconstruction": 0.4657356870318135,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 1518,
+            "pred_count": 1513,
+            "recall_sum": 1400.9208390695792,
+            "precision_sum": 1422.5706117070397,
+            "duplicate_count": 0,
+            "hard_pairs_50": 1513,
+            "hard_recall_75_count": 1513,
+            "recall": 0.922872753010263,
+            "precision": 0.9402317327872041,
+            "F1": 0.931471374063627,
+            "hard_recall_50": 0.9967061923583662,
+            "hard_precision_50": 1.0
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 5,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "zero_EO": {
+        "F1_TIoU_reconstruction": 0.4630509197661571,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 1518,
+            "pred_count": 1496,
+            "recall_sum": 1385.082664363281,
+            "precision_sum": 1406.5091150220137,
+            "duplicate_count": 0,
+            "hard_pairs_50": 1496,
+            "hard_recall_75_count": 1496,
+            "recall": 0.912439172834836,
+            "precision": 0.9401798897205974,
+            "F1": 0.9261018395323142,
+            "hard_recall_50": 0.9855072463768116,
+            "hard_precision_50": 1.0
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 22,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      },
+      "constant_EO": {
+        "F1_TIoU_reconstruction": 0.46557504349052287,
+        "classes": {
+          "solar_panel": {
+            "gt_count": 1518,
+            "pred_count": 1512,
+            "recall_sum": 1399.9790717973306,
+            "precision_sum": 1421.6144259766936,
+            "duplicate_count": 0,
+            "hard_pairs_50": 1512,
+            "hard_recall_75_count": 1512,
+            "recall": 0.9222523529626684,
+            "precision": 0.940221181201517,
+            "F1": 0.9311500869810457,
+            "hard_recall_50": 0.9960474308300395,
+            "hard_precision_50": 1.0
+          },
+          "hotspot": {
+            "gt_count": 0,
+            "pred_count": 6,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": 0.0
+          },
+          "crack": {
+            "gt_count": 0,
+            "pred_count": 0,
+            "recall_sum": 0.0,
+            "precision_sum": 0.0,
+            "duplicate_count": 0,
+            "hard_pairs_50": 0,
+            "hard_recall_75_count": 0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "F1": 0.0,
+            "hard_recall_50": null,
+            "hard_precision_50": null
+          }
+        },
+        "official_score": false
+      }
+    }
+  },
+  "diagnostic_probes": {
+    "G01": {
+      "actual_vs_constant_eligible_decisions_different": 0,
+      "actual_vs_constant_mean_probability_difference": 0.003586005327698846,
+      "actual_vs_constant_max_probability_difference": 0.15038716793060303,
+      "hotspot_F1": {
+        "reference": 0.0,
+        "control": 0.5184406501775352,
+        "eo_context": 0.46292223670755994,
+        "zero_EO": 0.5139287436923858,
+        "constant_EO": 0.46292223670755994
+      },
+      "new_hotspots": {
+        "control": 7,
+        "eo_context": 5,
+        "zero_EO": 11,
+        "constant_EO": 5
+      }
+    },
+    "G02": {
+      "actual_vs_constant_eligible_decisions_different": 0,
+      "actual_vs_constant_mean_probability_difference": 0.0009747469641216689,
+      "actual_vs_constant_max_probability_difference": 0.10178026556968689,
+      "hotspot_F1": {
+        "reference": 0.9282045211211711,
+        "control": 0.9282045211211711,
+        "eo_context": 0.9282045211211711,
+        "zero_EO": 0.9141288978233353,
+        "constant_EO": 0.9282045211211711
+      },
+      "new_hotspots": {
+        "control": 0,
+        "eo_context": 0,
+        "zero_EO": 6,
+        "constant_EO": 0
+      }
+    },
+    "G03": {
+      "actual_vs_constant_eligible_decisions_different": 0,
+      "actual_vs_constant_mean_probability_difference": 0.0014583378395033439,
+      "actual_vs_constant_max_probability_difference": 0.08039161562919617,
+      "hotspot_F1": {
+        "reference": 0.8319008157650917,
+        "control": 0.922995681365798,
+        "eo_context": 0.9402173600251006,
+        "zero_EO": 0.9566059027955546,
+        "constant_EO": 0.9402173600251006
+      },
+      "new_hotspots": {
+        "control": 5,
+        "eo_context": 6,
+        "zero_EO": 7,
+        "constant_EO": 6
+      }
+    },
+    "G04": {
+      "actual_vs_constant_eligible_decisions_different": 0,
+      "actual_vs_constant_mean_probability_difference": 0.0003960509874626517,
+      "actual_vs_constant_max_probability_difference": 0.09775006771087646,
+      "hotspot_F1": {
+        "reference": 0.9607259692553285,
+        "control": 0.9607259692553285,
+        "eo_context": 0.9607259692553285,
+        "zero_EO": 0.9607259692553285,
+        "constant_EO": 0.9607259692553285
+      },
+      "new_hotspots": {
+        "control": 0,
+        "eo_context": 0,
+        "zero_EO": 0,
+        "constant_EO": 0
+      }
+    },
+    "G05": {
+      "actual_vs_constant_eligible_decisions_different": 0,
+      "actual_vs_constant_mean_probability_difference": 0.002432544522462801,
+      "actual_vs_constant_max_probability_difference": 0.16353964805603027,
+      "hotspot_F1": {
+        "reference": 0.0,
+        "control": 0.0,
+        "eo_context": 0.0,
+        "zero_EO": 0.0,
+        "constant_EO": 0.0
+      },
+      "new_hotspots": {
+        "control": 0,
+        "eo_context": 0,
+        "zero_EO": 1,
+        "constant_EO": 0
+      }
+    },
+    "G06": {
+      "actual_vs_constant_eligible_decisions_different": 0,
+      "actual_vs_constant_mean_probability_difference": 0.014458734006246752,
+      "actual_vs_constant_max_probability_difference": 0.25194108486175537,
+      "hotspot_F1": {
+        "reference": 0.0,
+        "control": 0.0,
+        "eo_context": 0.0,
+        "zero_EO": 0.0,
+        "constant_EO": 0.0
+      },
+      "new_hotspots": {
+        "control": 1,
+        "eo_context": 0,
+        "zero_EO": 4,
+        "constant_EO": 0
+      }
+    },
+    "G07": {
+      "actual_vs_constant_eligible_decisions_different": 0,
+      "actual_vs_constant_mean_probability_difference": 0.0015086362933671503,
+      "actual_vs_constant_max_probability_difference": 0.08873715996742249,
+      "hotspot_F1": {
+        "reference": 0.0,
+        "control": 0.0,
+        "eo_context": 0.0,
+        "zero_EO": 0.0,
+        "constant_EO": 0.0
+      },
+      "new_hotspots": {
+        "control": 0,
+        "eo_context": 0,
+        "zero_EO": 0,
+        "constant_EO": 0
+      }
+    },
+    "G08": {
+      "actual_vs_constant_eligible_decisions_different": 0,
+      "actual_vs_constant_mean_probability_difference": 0.007875628260867079,
+      "actual_vs_constant_max_probability_difference": 0.1584276556968689,
+      "hotspot_F1": {
+        "reference": 0.0,
+        "control": 0.0,
+        "eo_context": 0.0,
+        "zero_EO": 0.0,
+        "constant_EO": 0.0
+      },
+      "new_hotspots": {
+        "control": 0,
+        "eo_context": 0,
+        "zero_EO": 0,
+        "constant_EO": 0
+      }
+    },
+    "G09": {
+      "actual_vs_constant_eligible_decisions_different": 0,
+      "actual_vs_constant_mean_probability_difference": 0.002114675675438006,
+      "actual_vs_constant_max_probability_difference": 0.07458427548408508,
+      "hotspot_F1": {
+        "reference": 0.0,
+        "control": 0.0,
+        "eo_context": 0.0,
+        "zero_EO": 0.0,
+        "constant_EO": 0.0
+      },
+      "new_hotspots": {
+        "control": 2,
+        "eo_context": 1,
+        "zero_EO": 3,
+        "constant_EO": 1
+      }
+    },
+    "G10": {
+      "actual_vs_constant_eligible_decisions_different": 0,
+      "actual_vs_constant_mean_probability_difference": 0.0008521370903874469,
+      "actual_vs_constant_max_probability_difference": 0.055960237979888916,
+      "hotspot_F1": {
+        "reference": 0.0,
+        "control": 0.0,
+        "eo_context": 0.0,
+        "zero_EO": 0.0,
+        "constant_EO": 0.0
+      },
+      "new_hotspots": {
+        "control": 0,
+        "eo_context": 0,
+        "zero_EO": 0,
+        "constant_EO": 0
+      }
+    },
+    "G11": {
+      "actual_vs_constant_eligible_decisions_different": 0,
+      "actual_vs_constant_mean_probability_difference": 0.0024993181148011616,
+      "actual_vs_constant_max_probability_difference": 0.11153194308280945,
+      "hotspot_F1": {
+        "reference": 0.0,
+        "control": 0.0,
+        "eo_context": 0.0,
+        "zero_EO": 0.0,
+        "constant_EO": 0.0
+      },
+      "new_hotspots": {
+        "control": 2,
+        "eo_context": 1,
+        "zero_EO": 6,
+        "constant_EO": 1
+      }
+    },
+    "G12": {
+      "actual_vs_constant_eligible_decisions_different": 1,
+      "actual_vs_constant_mean_probability_difference": 0.003918651703411171,
+      "actual_vs_constant_max_probability_difference": 0.15624681115150452,
+      "hotspot_F1": {
+        "reference": 0.0,
+        "control": 0.0,
+        "eo_context": 0.0,
+        "zero_EO": 0.0,
+        "constant_EO": 0.0
+      },
+      "new_hotspots": {
+        "control": 10,
+        "eo_context": 4,
+        "zero_EO": 21,
+        "constant_EO": 5
+      }
+    }
+  },
+  "probes_are_test_time_interventions_not_retrained_controls": true,
+  "probes_not_selectable_for_candidate": true,
+  "full_pipeline_group_independent": false,
+  "underlying_detector_and_mask_exposure_not_excluded": true,
+  "all_groups_research_exposed": true,
+  "historical_joint_negative_stress_not_replaced": true,
+  "same_stem_EO_not_claimed_pixel_registered": true,
+  "independent_decision_and_aggregation_replay": true,
+  "shared_local_metric_library": true,
+  "not_official_evaluation_kit": true,
+  "no_test_inference": true,
+  "no_submission_generated": true,
+  "source_bindings_unchanged": true,
+  "audit_source_sha256": "1162a6bc75c0e6dfc0765dda2f9a65c916b050e33b85648bde79b8b893a2bf87",
+  "result_sha256": "ef43695488c49aa19745a20f7d7cff100a6a08d2be912ada700f1d75afd9929c"
+}

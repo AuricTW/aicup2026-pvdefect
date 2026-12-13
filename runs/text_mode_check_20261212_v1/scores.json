@@ -1,0 +1,210 @@
+{
+ "settings": {
+  "bert": "D:\\SideProject\\AI Cup\\PVDefectVLM\\_archive\\codex_runs\\autonomous_reset_20261010_c18_BERT_resources_v1\\bert-base-chinese",
+  "layer": 8,
+  "baseline_tsv": "D:\\SideProject\\AI Cup\\PVDefectVLM\\.venv-c10-text-Windows-v1\\Lib\\site-packages\\bert_score\\rescale_baseline\\zh\\bert-base-chinese.tsv",
+  "idf": false,
+  "bert_score": "0.3.12"
+ },
+ "sanity": {
+  "identical_pair": 1.0
+ },
+ "A_candidates": {
+  "generate": {
+   "mean_s": 0.9466110893658229,
+   "group_m_k": {
+    "crack/破裂影響導電": 0.9630608069045203,
+    "crack/表層局部破損": 0.5416069560580783,
+    "hotspot/旁路二極體或電池串": 0.9281618680272784,
+    "hotspot/模組板破裂": 0.9893756822535866,
+    "hotspot/隱裂或電性異常": 0.9999999225139617,
+    "hotspot/電池片裂紋": 0.9999998807907104
+   },
+   "raw": 0.8604802549082414,
+   "F1_TEXT": 1.0,
+   "group_acc": 0.8872180451127819,
+   "mean_s_group_correct": 0.9999999262518802,
+   "n_group_correct": 118,
+   "exact_gold": 0.045112781954887216,
+   "in_pool_A": 1.0,
+   "distinct_by_label": {
+    "crack": 4,
+    "hotspot": 8
+   }
+  },
+  "snap": {
+   "mean_s": 0.9466110893658229,
+   "group_m_k": {
+    "crack/破裂影響導電": 0.9630608069045203,
+    "crack/表層局部破損": 0.5416069560580783,
+    "hotspot/旁路二極體或電池串": 0.9281618680272784,
+    "hotspot/模組板破裂": 0.9893756822535866,
+    "hotspot/隱裂或電性異常": 0.9999999225139617,
+    "hotspot/電池片裂紋": 0.9999998807907104
+   },
+   "raw": 0.8604802549082414,
+   "F1_TEXT": 1.0,
+   "group_acc": 0.8872180451127819,
+   "mean_s_group_correct": 0.9999999262518802,
+   "n_group_correct": 118,
+   "exact_gold": 0.045112781954887216,
+   "in_pool_A": 1.0,
+   "distinct_by_label": {
+    "crack": 4,
+    "hotspot": 8
+   }
+  },
+  "rank": {
+   "mean_s": 0.8571901823344984,
+   "group_m_k": {
+    "crack/破裂影響導電": 0.7354919452752385,
+    "crack/表層局部破損": 0.6302709844377306,
+    "hotspot/旁路二極體或電池串": 0.9281618680272784,
+    "hotspot/模組板破裂": 0.9907677236356234,
+    "hotspot/隱裂或電性異常": 0.9999999940395355,
+    "hotspot/電池片裂紋": 1.0
+   },
+   "raw": 0.8531246502568466,
+   "F1_TEXT": 1.0,
+   "group_acc": 0.6992481203007519,
+   "mean_s_group_correct": 0.9999999179634996,
+   "n_group_correct": 93,
+   "exact_gold": 0.03007518796992481,
+   "in_pool_A": 1.0,
+   "distinct_by_label": {
+    "crack": 4,
+    "hotspot": 9
+   }
+  },
+  "rule": {
+   "mean_s": 0.9537263158568763,
+   "group_m_k": {
+    "crack/破裂影響導電": 0.9999997615814209,
+    "crack/表層局部破損": 0.8896871407826742,
+    "hotspot/旁路二極體或電池串": 0.5032938293048314,
+    "hotspot/模組板破裂": 0.9899814222988329,
+    "hotspot/隱裂或電性異常": 1.0,
+    "hotspot/電池片裂紋": 0.5653594136238098
+   },
+   "raw": 0.7604747740469773,
+   "F1_TEXT": 1.0,
+   "group_acc": 0.8947368421052632,
+   "mean_s_group_correct": 0.9999998507379484,
+   "n_group_correct": 119,
+   "exact_gold": 0.05263157894736842,
+   "in_pool_A": 1.0,
+   "distinct_by_label": {
+    "crack": 2,
+    "hotspot": 2
+   }
+  },
+  "paired_generate_vs_snap_group_correct": {
+   "n": 118,
+   "generate": 0.9999999262518802,
+   "snap": 0.9999999262518802,
+   "snap_higher": 0,
+   "equal": 118,
+   "generate_higher": 0
+  },
+  "records_without_refs": 0
+ },
+ "B_train_only": {
+  "generate": {
+   "mean_s": 0.9466110920547542,
+   "group_m_k": {
+    "crack/破裂影響導電": 0.9630608069045203,
+    "crack/表層局部破損": 0.5416069560580783,
+    "hotspot/旁路二極體或電池串": 0.9281618680272784,
+    "hotspot/模組板破裂": 0.9893756822535866,
+    "hotspot/隱裂或電性異常": 0.9999999225139617,
+    "hotspot/電池片裂紋": 1.0
+   },
+   "raw": 0.8604802696191918,
+   "F1_TEXT": 1.0,
+   "group_acc": 0.8872180451127819,
+   "mean_s_group_correct": 0.9999999292826248,
+   "n_group_correct": 118,
+   "exact_gold": 0.045112781954887216,
+   "in_pool_A": 1.0,
+   "distinct_by_label": {
+    "crack": 4,
+    "hotspot": 8
+   }
+  },
+  "snap": {
+   "mean_s": 0.9466110920547542,
+   "group_m_k": {
+    "crack/破裂影響導電": 0.9630608069045203,
+    "crack/表層局部破損": 0.5416069560580783,
+    "hotspot/旁路二極體或電池串": 0.9281618680272784,
+    "hotspot/模組板破裂": 0.9893756822535866,
+    "hotspot/隱裂或電性異常": 0.9999999225139617,
+    "hotspot/電池片裂紋": 1.0
+   },
+   "raw": 0.8604802696191918,
+   "F1_TEXT": 1.0,
+   "group_acc": 0.8872180451127819,
+   "mean_s_group_correct": 0.9999999292826248,
+   "n_group_correct": 118,
+   "exact_gold": 0.045112781954887216,
+   "in_pool_A": 1.0,
+   "distinct_by_label": {
+    "crack": 4,
+    "hotspot": 8
+   }
+  },
+  "rank": {
+   "mean_s": 0.8571901823344984,
+   "group_m_k": {
+    "crack/破裂影響導電": 0.7354919452752385,
+    "crack/表層局部破損": 0.6302709844377306,
+    "hotspot/旁路二極體或電池串": 0.9281618680272784,
+    "hotspot/模組板破裂": 0.9907677236356234,
+    "hotspot/隱裂或電性異常": 0.9999999940395355,
+    "hotspot/電池片裂紋": 1.0
+   },
+   "raw": 0.8531246502568466,
+   "F1_TEXT": 1.0,
+   "group_acc": 0.6992481203007519,
+   "mean_s_group_correct": 0.9999999179634996,
+   "n_group_correct": 93,
+   "exact_gold": 0.03007518796992481,
+   "in_pool_A": 1.0,
+   "distinct_by_label": {
+    "crack": 4,
+    "hotspot": 9
+   }
+  },
+  "rule": {
+   "mean_s": 0.9535549368177142,
+   "group_m_k": {
+    "crack/破裂影響導電": 0.9999997615814209,
+    "crack/表層局部破損": 0.8896871407826742,
+    "hotspot/旁路二極體或電池串": 0.5032938293048314,
+    "hotspot/模組板破裂": 0.9899814222988329,
+    "hotspot/隱裂或電性異常": 1.0,
+    "hotspot/電池片裂紋": 0.5577616095542908
+   },
+   "raw": 0.7581594650115402,
+   "F1_TEXT": 1.0,
+   "group_acc": 0.8947368421052632,
+   "mean_s_group_correct": 0.9999998507379484,
+   "n_group_correct": 119,
+   "exact_gold": 0.05263157894736842,
+   "in_pool_A": 1.0,
+   "distinct_by_label": {
+    "crack": 2,
+    "hotspot": 2
+   }
+  },
+  "paired_generate_vs_snap_group_correct": {
+   "n": 118,
+   "generate": 0.9999999292826248,
+   "snap": 0.9999999292826248,
+   "snap_higher": 0,
+   "equal": 118,
+   "generate_higher": 0
+  },
+  "records_without_refs": 0
+ }
+}

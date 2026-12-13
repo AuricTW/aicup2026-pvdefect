@@ -1,0 +1,26 @@
+{
+  "recovery": "Only validate saved checkpoint with scoped NumPy string dtype support; original training failure and file retained",
+  "no_training": true,
+  "no_checkpoint_rewrite_or_copy": true,
+  "no_unrestricted_pickle": true,
+  "source_bindings": {
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_calibration_checkpoint_recovery_20261031_v1\\run.py": "9c4f4696b7225b295fa1e9d1941b5ac55c594d447473e5bc519cd9def4cd82a7",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_calibration_checkpoint_recovery_20261031_v1\\checkpoint_io.py": "f7d0d632c43e9aa5c0f99bf210b75f79f3473157c1d109688577b97481684ff7",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_calibration_submission_20261031_v1\\pipeline_model.py": "5b225663a6a57efb1e46e0272fb7902c0326ef0438e2c82e1255b3865a519f74",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_calibration_submission_20261031_v1\\eo_context.py": "11d56a29fdbd8769509b63b6b381237722ee1c2aca28096f60d97ce882309b76",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_calibration_submission_20261031_v1\\input_contract.py": "bead7a7149171d37da36bf7dbc5ebe67d637fd33168d60576032fc0ae2ba69bd",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_calibration_candidate_20261031_v1\\protocol.json": "ada95b20c86c11b02a3afde04359fd204fc28a148c3d60b9c3a40d061e58ce22",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_calibration_candidate_20261031_v1\\run.py": "5cae65e35febb4d8eb80d38325ef825c7ad3ffdaee4b95d06386287410d4149c",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_calibration_candidate_20261031_v1\\failure.json": "ced02deae2c7373ed77b4af5adba6bbfe17040c881a6129569b00d7de2d6c01d",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_calibration_candidate_20261031_v1\\launch_receipt.json": "01ad42f01c4132ecc3b168666998ddb006a4cdf2417a94b8b087c0f231285598",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_calibration_candidate_20261031_v1\\fullfit_observations.json": "dad8096770955625319a22b208cafada5b79fa5a94937e4e65614789c925f2d6",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_calibration_candidate_20261031_v1\\model_reload_fixture.npz": "067e665a93256d4bfba64aa7f3d075d1e1a2a8856536bd9e2ceaa9946176eb33",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_calibration_candidate_20261031_v1\\fixture_pixel_hashes.json": "a785eafa81eb45524b162359171b458194df613d95351dc18a87f42ce3331cbc",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_calibration_candidate_20261031_v1\\selection.json": "adbf7d4acc666b602ffd75c2d6d8c1d0089c2d4c83d3d30041187e2ec629e5a5",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_calibration_candidate_20261031_v1\\full_calibration_delta.pt": "99efa19cbf35e306cc47e6fe802e335e60dfee37c9f0178bdb892caf77c3c0d6",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_roi_adaptation_20261030_v1\\rows.json": "9c6ebdfceac1cedd10b6139cc743bf18233e037ed2a08e6bb9eb218337723e7a",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_roi_adaptation_20261030_v1\\gpu_trial.py": "2fd2cda9fd8895f5d08385eaa1ba819328ba52401ff221d37e8d95f7dd6ae8f4",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_thermal_init_20261030_v1\\run.py": "c360c811a27d069293a10a37fbc5b5999c45d37e88d2bd3f65ec9bc76b7a3f3d",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_module_rectify_transfer_20261030_v1\\module_transforms.jsonl.gz": "e0c8c242b11057433ca22b7a9c5197b57e3b7695661429c5422a6fa3063f47fd"
+  }
+}

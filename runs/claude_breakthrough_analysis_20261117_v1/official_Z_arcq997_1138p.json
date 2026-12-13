@@ -1,0 +1,10 @@
+{
+ "candidate": {
+  "total": 0.7702258940169366,
+  "F1_TEXT": 1.0,
+  "F1_TIoU": 0.67175,
+  "TIoU_crack": 0.66369,
+  "TIoU_hotspot": 0.45327,
+  "TIoU_solar_panel": 0.89828
+ }
+}

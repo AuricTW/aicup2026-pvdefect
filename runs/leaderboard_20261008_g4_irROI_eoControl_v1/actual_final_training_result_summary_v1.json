@@ -1,0 +1,50 @@
+{
+  "all_checks_passed": true,
+  "checks": 5128,
+  "models": [
+    {
+      "arm": "roi",
+      "modality": "IR",
+      "fold": 0,
+      "epochs": 120,
+      "seconds": 2501.6345865380063,
+      "last_losses": {
+        "train/box_loss": 0.13752,
+        "train/seg_loss": 0.15994,
+        "train/cls_loss": 0.09938,
+        "train/dfl_loss": 0.76836
+      },
+      "heldout_images": 0,
+      "genuine_updates": 1229,
+      "AMP_skips": 8,
+      "checkpoint_SHA": "f3699002efdf9f5a0d5a03104d8c8fbe83d15b9e1be34944d9f085fbcf61735f",
+      "archive_members": 721
+    },
+    {
+      "arm": "control",
+      "modality": "EO",
+      "fold": 0,
+      "epochs": 120,
+      "seconds": 3680.571141251996,
+      "last_losses": {
+        "train/box_loss": 0.14808,
+        "train/seg_loss": 0.24258,
+        "train/cls_loss": 0.10662,
+        "train/dfl_loss": 0.76102
+      },
+      "heldout_images": 0,
+      "genuine_updates": 1229,
+      "AMP_skips": 8,
+      "checkpoint_SHA": "4fb5d0f02cfd6605946132e12c929e522ac9dbebcf531b5515f97372fb6a995d",
+      "archive_members": 721
+    }
+  ],
+  "actual_two_fits_fixed120": true,
+  "complete_epochs": 240,
+  "total_archive_members": 1442,
+  "genuine_updates": 2458,
+  "normal_AMP_skips": 16,
+  "known_memory_faults_resolved": false,
+  "memory_health_clearance": false,
+  "no_new_dev_or_quality_score": true
+}

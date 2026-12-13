@@ -1,0 +1,50 @@
+{
+  "launcher_pid": 23632,
+  "scheduler_used": false,
+  "reserved_bytes": 400000000,
+  "reservation_id": "9bfbef5b8e754faca2553af1366983ef",
+  "worker_pid": 33388,
+  "training_exit_code": 0,
+  "scorer_pid": 29064,
+  "scoring_exit_code": 0,
+  "new_directory_bytes": 358809784,
+  "final_quota": {
+    "allowed": true,
+    "destination": "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_thermal_init_20261030_v1",
+    "planned_bytes": 0,
+    "runtime": true,
+    "volume": {
+      "allowed": true,
+      "destination": "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_thermal_init_20261030_v1",
+      "planned_bytes": 0,
+      "free_bytes": 74303037440,
+      "reserve_bytes": 8589934592,
+      "required_free_bytes": 8589934592,
+      "missing_bytes": 0,
+      "runtime": true,
+      "policy": "D:\\SideProject\\AI Cup\\PVDefectVLM\\configs\\storage_policy.json"
+    },
+    "project": {
+      "logical_bytes": 69363416356,
+      "charged_bytes": 69704310784,
+      "files": 133409,
+      "directories": 6789,
+      "charge_unit_bytes": 4096,
+      "errors": [],
+      "unmeasured_reparse_points": [],
+      "elapsed_seconds": 0.8899999999994179,
+      "method": "Sum file lengths rounded to 4KiB per pathname; no compression or hardlink discount"
+    },
+    "project_limit_bytes": 75000000000,
+    "project_startup_limit_bytes": 70000000000,
+    "effective_project_threshold_bytes": 75000000000,
+    "projected_charge_bytes": 70104310784,
+    "project_remaining_bytes": 5295689216,
+    "project_missing_bytes": 0,
+    "project_quota_allowed": true,
+    "outstanding_reserved_bytes": 400000000,
+    "quota_policy": "D:\\SideProject\\AI Cup\\PVDefectVLM\\configs\\project_quota.json"
+  },
+  "completed": true,
+  "elapsed_seconds": 1786.0319933891296
+}

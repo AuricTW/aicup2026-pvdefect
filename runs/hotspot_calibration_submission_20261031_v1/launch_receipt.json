@@ -1,0 +1,52 @@
+{
+  "launcher_pid": 5564,
+  "reservation_id": "2d06be7c0f864a9dac43441f51f0390b",
+  "reserved_bytes": 20000000,
+  "scheduler_used": false,
+  "infer_pid": 2544,
+  "infer_exit_code": 0,
+  "reason_export_pid": 4488,
+  "reason_export_exit_code": 0,
+  "validation_pid": 9140,
+  "validation_exit_code": 0,
+  "new_directory_bytes": 7352149,
+  "final_quota": {
+    "allowed": true,
+    "destination": "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_calibration_submission_20261031_v1",
+    "planned_bytes": 0,
+    "runtime": true,
+    "volume": {
+      "allowed": true,
+      "destination": "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_calibration_submission_20261031_v1",
+      "planned_bytes": 0,
+      "free_bytes": 70716801024,
+      "reserve_bytes": 8589934592,
+      "required_free_bytes": 8589934592,
+      "missing_bytes": 0,
+      "runtime": true,
+      "policy": "D:\\SideProject\\AI Cup\\PVDefectVLM\\configs\\storage_policy.json"
+    },
+    "project": {
+      "logical_bytes": 69635787765,
+      "charged_bytes": 69981593600,
+      "files": 135508,
+      "directories": 7239,
+      "charge_unit_bytes": 4096,
+      "errors": [],
+      "unmeasured_reparse_points": [],
+      "elapsed_seconds": 2.437999999994645,
+      "method": "Sum file lengths rounded to 4KiB per pathname; no compression or hardlink discount"
+    },
+    "project_limit_bytes": 75000000000,
+    "project_startup_limit_bytes": 70000000000,
+    "effective_project_threshold_bytes": 75000000000,
+    "projected_charge_bytes": 70001593600,
+    "project_remaining_bytes": 5018406400,
+    "project_missing_bytes": 0,
+    "project_quota_allowed": true,
+    "outstanding_reserved_bytes": 20000000,
+    "quota_policy": "D:\\SideProject\\AI Cup\\PVDefectVLM\\configs\\project_quota.json"
+  },
+  "completed": true,
+  "elapsed_seconds": 1053.0715067386627
+}

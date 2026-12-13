@@ -1,0 +1,11 @@
+{
+  "project_hard_limit_bytes": 75000000000,
+  "startup_headroom_bytes": 5000000000,
+  "charge_unit_bytes": 4096,
+  "runtime_scan_interval_seconds": 60,
+  "count_hardlinked_paths_separately": true,
+  "compression_reduces_quota_charge": false,
+  "unmeasured_reparse_points_fail_closed": true,
+  "user_instruction_date": "2026-10-30",
+  "notes": "75 GB is decimal. New jobs must leave 5 GB inside the project limit. Retain historical disk-only policy files unchanged for reproducibility; all new jobs must use pvdefect.experiment_budget."
+}

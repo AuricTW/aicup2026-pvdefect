@@ -1,0 +1,11 @@
+{
+  "stage": "completed",
+  "pid": 13332,
+  "at_UTC": "2026-10-25T16:45:15.734608+00:00",
+  "scheduler_used": false,
+  "no_automatic_upload": true,
+  "CPU_only": true,
+  "candidate": "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\IR_mask_geometry_only_20261025_v1\\delivery\\submission_IR_hotspot_geometry_only.json",
+  "candidate_sha256": "f923f03a28f1c1bc1cbd75588a853a695c9c486f03a8ff685235969066a4e1fe",
+  "modified_hotspots": 592
+}

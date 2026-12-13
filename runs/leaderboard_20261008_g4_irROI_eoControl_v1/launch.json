@@ -1,0 +1,15 @@
+{
+  "at_UTC": "2026-10-08T01:08:34.751977+00:00",
+  "driver_PID": 19188,
+  "driver_argv": [
+    "/home/auric/projects/PVDefectVLM/.venv-round7/bin/python",
+    "-B",
+    "-u",
+    "/home/auric/projects/PVDefectVLM/scripts/run_g4_final_candidate_job_v1.py",
+    "run"
+  ],
+  "memory_health_clearance": false,
+  "known_memory_faults_resolved": false,
+  "human_authorized_training": true,
+  "scheduler_used": false
+}

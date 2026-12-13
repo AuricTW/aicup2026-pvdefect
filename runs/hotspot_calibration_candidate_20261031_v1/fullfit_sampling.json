@@ -1,0 +1,18 @@
+{
+  "sequence_sha256": "52e8df79434e33716b7c6494b262decf30c241ff4b108e838acd68e3e50dc9ae",
+  "fit_groups": [
+    "G01",
+    "G02",
+    "G03",
+    "G04",
+    "G05",
+    "G06",
+    "G07",
+    "G08",
+    "G09",
+    "G10",
+    "G11",
+    "G12"
+  ],
+  "ignored_unmatched_rows": 96
+}

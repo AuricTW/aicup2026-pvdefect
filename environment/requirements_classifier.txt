@@ -1,0 +1,15 @@
+# Official baseline environment (organizer pipeline.py), also used by the DINOv2 hotspot classifier and its training.
+# Windows 11, RTX 4060 Laptop, Python 3.12.10. Versions from runs/official_baseline_reproduction_20261025_v1/pip_freeze.txt.
+# pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cu128
+# pip install -r <organizer app>/requirements.txt   (organizer baseline)
+numpy==2.2.6
+opencv-python==5.0.0.93
+pillow==12.3.0
+scipy==1.18.1
+transformers==4.57.6
+tokenizers==0.22.2
+accelerate==1.15.0
+peft==0.21.2
+safetensors==0.8.0
+# the classifier and the mask front end additionally load ultralytics 8.3.221 (installed next to this environment):
+ultralytics==8.3.221

@@ -1,0 +1,39 @@
+{
+  "baseline": {
+    "name": "Official PRB-FPN/YOLOv7 detector plus official Qwen2.5-0.5B reason baseline",
+    "source": "https://www.aicup.tw/ai-cup-2026-competition",
+    "archive": "aicup_tutorial code.zip",
+    "archive_sha256": "22db24b7c5d74d97c9a8dce6b518bda32eabce7e6cb1035f08d12c66e26b8202",
+    "detector_sha256": "5d714cefbd37fb8622945eb0833696a77713ee9d20e66cd533c51d22bcddd7b7",
+    "submitted_file_sha256": "7abd049ad0d9a0295e025138e2c71a25431ebd889987f2b41fc80c92b4b8099a",
+    "recomputed_for_test_candidate": false
+  },
+  "auxiliary": {
+    "name": "Historical PV-fitted YOLO11m-seg, IR ROI fold_0 last.pt",
+    "weights": "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\leaderboard_20261008_g4_irROI_eoControl_v1\\Windows_received_direct_v1\\roi\\IR\\fold_0\\train\\weights\\last.pt",
+    "weights_sha256": "f3699002efdf9f5a0d5a03104d8c8fbe83d15b9e1be34944d9f085fbcf61735f",
+    "frozen": true,
+    "new_training": false,
+    "usage": "Class-agnostic masks associated only with fixed baseline IR hotspot instances",
+    "all_auxiliary_class_outputs_ignored": true,
+    "PV_capture_exposure_not_excluded": true,
+    "historical_training_host_not_globally_health_certified": true
+  },
+  "runtime": {
+    "device": "CPU float32",
+    "versions": {
+      "torch": "2.8.0+cpu",
+      "torchvision": "0.23.0+cpu",
+      "ultralytics": "8.3.221",
+      "numpy": "2.4.3",
+      "opencv-python": "4.13.0.92",
+      "shapely": "2.1.2"
+    },
+    "private_packages": "D:/PVGap26_20261025_v1/packages"
+  },
+  "commercial_service_used": false,
+  "API_key_used": false,
+  "images_uploaded_to_model_service": false,
+  "manual_test_annotation_or_answer_editing": false,
+  "main_sampling_and_DINO_experiments_combined": false
+}

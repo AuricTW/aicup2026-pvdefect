@@ -1,0 +1,50 @@
+{
+  "source_url": "https://raw.githubusercontent.com/RaptorMaps/InfraredSolarModules/88e2d1febbcefe401c17ec80b8973f36a02a1653/2020-02-14_InfraredSolarModules.zip",
+  "revision": "88e2d1febbcefe401c17ec80b8973f36a02a1653",
+  "archive_git_blob_sha1": "2697c73ef1aa58af4dc8aad35ca182ce2586861a",
+  "archive_sha256": "b82c706bc719b045ac4f8930570d81767a8a170d0998ca3e09283b585db05b5e",
+  "license": "MIT",
+  "license_url": "https://raw.githubusercontent.com/RaptorMaps/InfraredSolarModules/88e2d1febbcefe401c17ec80b8973f36a02a1653/LICENSE",
+  "license_sha256": "90ced894dd4c8208a7b0b88cd7a629056d6028a372ed207920ef9a3b7c1cb04b",
+  "source_count": 20000,
+  "source_class_counts": {
+    "Offline-Module": 827,
+    "Diode-Multi": 175,
+    "No-Anomaly": 10000,
+    "Diode": 1499,
+    "Shadowing": 1056,
+    "Cell-Multi": 1288,
+    "Cell": 1877,
+    "Hot-Spot": 249,
+    "Cracking": 940,
+    "Hot-Spot-Multi": 246,
+    "Soiling": 204,
+    "Vegetation": 1639
+  },
+  "positive_source_classes": [
+    "Cell",
+    "Cell-Multi",
+    "Diode",
+    "Diode-Multi",
+    "Hot-Spot",
+    "Hot-Spot-Multi",
+    "Offline-Module"
+  ],
+  "negative_source_class": "No-Anomaly",
+  "selected": 16161,
+  "selected_positive": 6161,
+  "exact_official_image_overlaps_excluded": 0,
+  "conflicting_image_labels_excluded": 0,
+  "native_cache_shape": [
+    16161,
+    40,
+    40
+  ],
+  "native_cache_sha256": "1da2f9536900c7fbd4d9236836c5f7f03c4d2bdb7589429fc90b8303959fff8b",
+  "split": "20% by JPEG SHA256; identical images cannot cross internal split",
+  "split_is_capture_independent": false,
+  "parent_capture_overlap_with_competition_unknown": true,
+  "external_ontology_mapping_is_assumption": true,
+  "no_test_annotations_accessed": true,
+  "images_not_extracted_as_duplicate_files": true
+}

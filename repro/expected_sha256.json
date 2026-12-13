@@ -1,0 +1,127 @@
+{
+ "A": {
+  "output": "candidate_A_submission.json",
+  "sha256": "b80b0e1172b08a4cce9177afa2249715a4571fb8238506631b019da2b3e2f112",
+  "ledger": 16
+ },
+ "geomQuad": {
+  "output": "V_A_geom_submission.json",
+  "sha256": "8b7c3f4da124a6a272149e0ad9e4fc923694ad22f42200567c7a8e9ae3b8316e",
+  "ledger": 20
+ },
+ "noColor": {
+  "output": "V_AG_noColor_submission.json",
+  "sha256": "598380173dee588f2f6b124e533b5e2fe6165f581670e2e581e9d894012945b3",
+  "ledger": 23
+ },
+ "reasonU": {
+  "output": "V_AGN_reasonU_submission.json",
+  "sha256": "3a7a8304b7458837c592fcf69eab63eac1c77b73c952b1cbae4e8e65e52ee4f7",
+  "ledger": 24
+ },
+ "arcq995K850": {
+  "output": "Z_arcq995_850p_submission.json",
+  "sha256": "120bcca63d58ee0e559056a681ae5435d8d56ccc154bf0f9f17aebd3a40d7cd6",
+  "ledger": 33
+ },
+ "g40gate2": {
+  "output": "Z_q995K850_g40gate2_submission.json",
+  "sha256": "b358f03b33201085d602964e56eb282e5bdfdda4dea845834d7a7badbbef247f",
+  "ledger": 36
+ },
+ "denseNoRotLowOv": {
+  "output": "Z_q995K850_g40_denseNoRotLowOv_submission.json",
+  "sha256": "941e8062e6c6af0a807d1b1229f1f43a4c0b2d6d8bee15edb06c8234f1346d0c",
+  "ledger": 37
+ },
+ "yoloDense37": {
+  "output": "Z_q995K850_g40_yoloDense37_submission.json",
+  "sha256": "bd5100552168012bfa02a2fe6685c51ba912401f8b655d5ef52f7a593dffb07d",
+  "ledger": 38
+ },
+ "yoloSmall40": {
+  "output": "Z_q995K850_g40_yoloDense37_yoloSmall40_submission.json",
+  "sha256": "66bdbf10bc81a8a0af0bce99ed1497120a93176e5ac8470b47d9e961bd658cb7",
+  "ledger": 39
+ },
+ "yoloEOt02": {
+  "output": "Z_q995K850_g40_yoloDS_yoloEOt02_submission.json",
+  "sha256": "ed00fa1a208d02820d32a4be6dcf6e729d09e93b38359b7e468368a63aea428f",
+  "ledger": 41
+ },
+ "mvFuse": {
+  "output": "Z_yoloEOt02_mvFuse_submission.json",
+  "sha256": "f6ea1b961638827ed0d65a235c9d57b8696578a21de51df6a4b94f161ce0a52f",
+  "ledger": 42
+ },
+ "crack6": {
+  "output": "Z_mvFuse_crack6_submission.json",
+  "sha256": "50ff39b62f193a2d992be9719b56905cbe78c53fd472cad7f9b94eccfd76242b",
+  "ledger": null
+ },
+ "grayRm88": {
+  "output": "_gB_submission.json",
+  "sha256": "f52f9324b0fe716c49c08988ec79385173791e1d3bcf3a49a0a672f5d9605e4c",
+  "ledger": null
+ },
+ "crack4": {
+  "output": "U2B_grayRm_crack4_submission.json",
+  "sha256": "d50e8dd6dc26101447bb9707510a8450f6fe038d8ee01792f21cf4cbdcb7fdb6",
+  "ledger": 49
+ },
+ "yoloPseudo12": {
+  "output": "U3_yoloPseudo12_on_U2B_submission.json",
+  "sha256": "96e2411fc1a1bf341a23617c26c7a93bb764dc9e1ca0d3c52272228d2a523ea6",
+  "ledger": 50
+ },
+ "denseV4": {
+  "output": "P1_denseV4_submission.json",
+  "sha256": "e4503ef6cac75586e727faa413d5e6494e144cbfda6808ec3017d768fee2069a",
+  "ledger": 52
+ },
+ "ring123": {
+  "output": "g_review_1129/DRAFT_ring125_on_P1denseV4_submission.json",
+  "sha256": "e46d2707d56453a1a8c01ab7b212123a3b6f5d168d8ccfdf7acc2dffebe9acf9",
+  "ledger": null
+ },
+ "ring2t18": {
+  "output": "R2_ring2t18_on_ring123_submission.json",
+  "sha256": "42e5119d2477e8afe5a5906d8543f7282d8e31d709675109030e91678ebf8e08",
+  "ledger": 54
+ },
+ "snapIR": {
+  "output": "S1_snapIR_on_R2_submission.json",
+  "sha256": "590b2c0f087ca9025b499a1c5596a735a0b7eae568ea154c07e1a35e68532272",
+  "ledger": 57
+ },
+ "stripe5_onR2": {
+  "output": "g_review_1130/DRAFT_STRIPE5_clean_submission.json",
+  "sha256": "188ba24528c83edb88b989437abc54ecc290b6dd0fd4c9f9c222c446efe32da1",
+  "ledger": null
+ },
+ "stripe5": {
+  "output": "STRIPE5_clean_on_S1_submission.json",
+  "sha256": "5d73e0673bcc74c88cbe70bf5ad8712cb9e6470f3d1527b71aec89d881ff66ba",
+  "ledger": 60
+ },
+ "eoSnap": {
+  "output": "g_review_1201/DRAFT_EOSNAP_on_STRIPE5_submission.json",
+  "sha256": "573f6438bb2eedf09d89de278d03add815cc770996d5048f0ea459508bfcdd9c",
+  "ledger": 62
+ },
+ "denseSnap": {
+  "output": "g_review_1201/DRAFT_DSNAPY_on_STRIPE5_submission.json",
+  "sha256": "fa3519a83946478a14ef089409beafe5cfd9c75b17a682daa8e59f5d18d882f4",
+  "ledger": null
+ },
+ "geo2": {
+  "output": "g_review_1201/DRAFT_GEO2_DSNAPY_EOSNAP_submission.json",
+  "sha256": "f4f62e0cfd774ce5eca9a7f2a3fdc7ee276d079ebb6ecea6aa2a4488b2463869",
+  "ledger": null
+ },
+ "final": {
+  "output": "g_review_1201/DRAFT_FINAL_v1_submission.json",
+  "sha256": "35cbfbc0d23102529e7e560ca0952bd2994a1e8618ce74d5b4a31a7c2a67d411",
+  "ledger": 65
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "candidate": {
+  "total_derived": 0.744213,
+  "F1_TEXT": 1.0,
+  "F1_TIoU": 0.63459,
+  "TIoU_solar_panel": 0.89493,
+  "TIoU_crack_and_hotspot": "unchanged (F1_TIoU and solar identical to #23)"
+ }
+}

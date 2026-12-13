@@ -1,0 +1,79 @@
+{
+  "at_local": "2026-10-26T00:51:45.389024+08:00",
+  "passed": true,
+  "candidate_sha256": "f923f03a28f1c1bc1cbd75588a853a695c9c486f03a8ff685235969066a4e1fe",
+  "seal_script_sha256": "857abe3c021aabba56171967b42ce6e59fb338df90762d81b22fb68e4acf12ba",
+  "files": [
+    {
+      "name": "artifact_manifest.json",
+      "bytes": 1425,
+      "sha256": "2ead6ca2d9ce920d7bab0ea29013b3c302f0d382998424936dcac0fb06ac3f6c"
+    },
+    {
+      "name": "changed_hotspot_geometry.json",
+      "bytes": 647650,
+      "sha256": "7e1366606e1bb875d4485e28db15c95d916bd64aebd8244f6eaf94e12975c6d7"
+    },
+    {
+      "name": "control_official_baseline.json",
+      "bytes": 6770851,
+      "sha256": "7abd049ad0d9a0295e025138e2c71a25431ebd889987f2b41fc80c92b4b8099a"
+    },
+    {
+      "name": "control_official_baseline_format_check.txt",
+      "bytes": 119,
+      "sha256": "7bd67d9cfe24dcde6ce4a8d4d2d37d1e38ae0686d97c2de3fe954fd9551c406d"
+    },
+    {
+      "name": "model_sources_and_usage.json",
+      "bytes": 1765,
+      "sha256": "1a27dad5fa416ae90d40e3f8a2848682fc5c84019df8b69f18459a3dc0dd48a2"
+    },
+    {
+      "name": "official_CLI_checker.txt",
+      "bytes": 119,
+      "sha256": "e474ea208a5051cd07f58fc7720f78da83f6063c46b58a15514e7ceaf8706852"
+    },
+    {
+      "name": "official_CLI_checker_receipt.json",
+      "bytes": 1031,
+      "sha256": "48e76ffceb0ad59dab480b78fcbe8fd3643a0ae965e841a94f21d5c871062a64"
+    },
+    {
+      "name": "review_zhTW.txt",
+      "bytes": 2713,
+      "sha256": "4cffc85c7a0232069749f343f67f3d8cc60b977a0602ef2ab6cb2c289235f3a4"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "bytes": 206,
+      "sha256": "299f8f988b8895fb98ba7e6bcea5299f93160193226d6531bc6ef11616dd963a"
+    },
+    {
+      "name": "strict_verification.json",
+      "bytes": 3498,
+      "sha256": "348d9d0c4a4b0276456af1940e85adab879e528f315dfa50b097e94603b309d3"
+    },
+    {
+      "name": "submission_IR_hotspot_geometry_only.json",
+      "bytes": 6837691,
+      "sha256": "f923f03a28f1c1bc1cbd75588a853a695c9c486f03a8ff685235969066a4e1fe"
+    },
+    {
+      "name": "submission_IR_hotspot_geometry_only_format_check.txt",
+      "bytes": 119,
+      "sha256": "e474ea208a5051cd07f58fc7720f78da83f6063c46b58a15514e7ceaf8706852"
+    },
+    {
+      "name": "test_input_parity_vs_official_gray.json",
+      "bytes": 98340,
+      "sha256": "57f37ed62e01428ca49080783915e99abd319b6ddf2e91aadc1be3d51bb8c023"
+    }
+  ],
+  "research_diagnostics": {
+    "path": "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\IR_mask_geometry_only_20261025_v1\\localization_diagnostics.json",
+    "sha256": "caccdc1800cfd063488a71332df114e120690be20adc03612fbaa5b3d313801d"
+  },
+  "no_scheduler": true,
+  "no_automatic_upload": true
+}

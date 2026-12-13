@@ -1,0 +1,78 @@
+{
+  "selected": {
+    "variant": "actual",
+    "root": "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_eo_global_context_recovery_20261031_v1",
+    "result_sha256": "ef43695488c49aa19745a20f7d7cff100a6a08d2be912ada700f1d75afd9929c",
+    "all12_completed": true,
+    "strict_acceptance_passed": false,
+    "audit_sha256": "db94ebe29480d0cd923f07e1f94021ff21ab4f92c5a4252ceed38050f34295b0",
+    "gates": {
+      "two_positive_captures_gain_ge_01": true,
+      "positive_mean_gain_ge_01": true,
+      "every_positive_hotspot_drop_le_005": true,
+      "every_solar_drop_le_005": true,
+      "every_positive_pair_count_not_lower": true,
+      "every_negative_capture_false_hotspots_not_increased": false,
+      "all12_pooled_hotspot_F1_greater_than_fixed_reference": true,
+      "all12_pooled_hotspot_F1_greater_than_control": true,
+      "all12_IR_macro_TIoU_not_lower_than_fixed_reference": true
+    },
+    "exploratory_eligible": true,
+    "pooled_Hot_F1": 0.9047125313318823,
+    "fixed_reference_Hot_F1": 0.9001636723529329,
+    "new_negative_hotspots": 6
+  },
+  "compared": [
+    {
+      "variant": "actual",
+      "root": "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_eo_global_context_recovery_20261031_v1",
+      "result_sha256": "ef43695488c49aa19745a20f7d7cff100a6a08d2be912ada700f1d75afd9929c",
+      "all12_completed": true,
+      "strict_acceptance_passed": false,
+      "audit_sha256": "db94ebe29480d0cd923f07e1f94021ff21ab4f92c5a4252ceed38050f34295b0",
+      "gates": {
+        "two_positive_captures_gain_ge_01": true,
+        "positive_mean_gain_ge_01": true,
+        "every_positive_hotspot_drop_le_005": true,
+        "every_solar_drop_le_005": true,
+        "every_positive_pair_count_not_lower": true,
+        "every_negative_capture_false_hotspots_not_increased": false,
+        "all12_pooled_hotspot_F1_greater_than_fixed_reference": true,
+        "all12_pooled_hotspot_F1_greater_than_control": true,
+        "all12_IR_macro_TIoU_not_lower_than_fixed_reference": true
+      },
+      "exploratory_eligible": true,
+      "pooled_Hot_F1": 0.9047125313318823,
+      "fixed_reference_Hot_F1": 0.9001636723529329,
+      "new_negative_hotspots": 6
+    },
+    {
+      "variant": "constant",
+      "root": "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\hotspot_eo_constant_context_20261031_v1",
+      "result_sha256": "3484e22f8db5767abf2221e93d0d46eb603939f8b569414989a5c4a51eba5a78",
+      "all12_completed": true,
+      "strict_acceptance_passed": false,
+      "audit_sha256": "0c7e62635e8e0167e29c3bcb43f8bbf8c532939803d12915541e6e154bf649a5",
+      "gates": {
+        "two_positive_captures_gain_ge_01": true,
+        "positive_mean_gain_ge_01": true,
+        "every_positive_hotspot_drop_le_005": true,
+        "every_solar_drop_le_005": true,
+        "every_positive_pair_count_not_lower": true,
+        "every_negative_capture_false_hotspots_not_increased": false,
+        "all12_pooled_hotspot_F1_greater_than_fixed_reference": false,
+        "all12_pooled_hotspot_F1_greater_than_control": true,
+        "all12_IR_macro_TIoU_not_lower_than_fixed_reference": false
+      },
+      "exploratory_eligible": false,
+      "pooled_Hot_F1": 0.8997600969131235,
+      "fixed_reference_Hot_F1": 0.9001636723529329,
+      "new_negative_hotspots": 10
+    }
+  ],
+  "selected_at": "2026-10-31T06:14:21.984119+08:00",
+  "exploratory_delivery": true,
+  "strict_gate_failures_not_overridden": true,
+  "policy_sha256": "77f35a2ec510c3a200039d56334e33403f3e79bad10a22b9e68b8c30228aa944",
+  "selection_source_sha256": "0d9221bddac2df5b2b3ec5d57f15f896c38603dc3f2eba89dab960305609e716"
+}

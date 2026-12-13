@@ -1,0 +1,14 @@
+# Official data, the DJI palette and the Release weights are placed locally (see README sections 4 and 10); they are never committed.
+data/official/
+_runtime/
+weights/
+runs/official_update_review_20261023_v1/
+# Release weights put back at their original locations under runs/ (README section 10)
+*.pt
+
+# Python / tooling
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/

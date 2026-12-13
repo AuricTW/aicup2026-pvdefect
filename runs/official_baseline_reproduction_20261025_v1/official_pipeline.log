@@ -1,0 +1,1497 @@
+
+==================== ir-norm ====================
+
+$ D:\PVBase26_20261025_v1\.venv\Scripts\python.exe D:\PVBase26_20261025_v1\app\tools\ir_gray.py --images D:\PVBase26_20261025_v1\app\data\test\IR\image --out D:\PVBase26_20261025_v1\app\outputs\test_IR_gray
+D:\PVBase26_20261025_v1\app\data\test\IR\image：轉換偽彩色 200 張，其餘原樣複製 → D:\PVBase26_20261025_v1\app\outputs\test_IR_gray
+
+==================== detect ====================
+
+$ D:\PVBase26_20261025_v1\.venv\Scripts\python.exe detect.py --weights D:\PVBase26_20261025_v1\app\prb\runs\train\pv\weights\best.pt --source D:\PVBase26_20261025_v1\app\data\test\EO\image --img-size 1280 --conf-thres 0.05 --iou-thres 0.45 --save-txt --save-conf --nosave --no-trace --device 0 --project D:\PVBase26_20261025_v1\app\outputs\detect --name test_EO --exist-ok
+Namespace(weights=['D:\\PVBase26_20261025_v1\\app\\prb\\runs\\train\\pv\\weights\\best.pt'], source='D:\\PVBase26_20261025_v1\\app\\data\\test\\EO\\image', img_size=1280, conf_thres=0.05, iou_thres=0.45, device='0', view_img=False, save_txt=True, save_conf=True, nosave=True, classes=None, agnostic_nms=False, augment=False, update=False, project='D:\\PVBase26_20261025_v1\\app\\outputs\\detect', name='test_EO', exist_ok=True, no_trace=True)
+YOLOR  2026-10-25 torch 2.11.0+cu128 CUDA:0 (NVIDIA GeForce RTX 4060 Laptop GPU, 8187.5MB)
+
+Fusing layers... 
+Model Summary: 544 layers, 61246216 parameters, 0 gradients
+D:\PVBase26_20261025_v1\.venv\Lib\site-packages\torch\functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\TensorShape.cpp:4383.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+146 solar_panels, Done. (28.5ms) Inference, (143.6ms) NMS
+177 solar_panels, Done. (26.3ms) Inference, (2.0ms) NMS
+8 solar_panels, Done. (27.8ms) Inference, (4.9ms) NMS
+9 solar_panels, Done. (43.3ms) Inference, (2.7ms) NMS
+12 solar_panels, Done. (31.5ms) Inference, (2.1ms) NMS
+4 solar_panels, Done. (36.2ms) Inference, (3.4ms) NMS
+8 solar_panels, Done. (52.5ms) Inference, (3.0ms) NMS
+13 solar_panels, Done. (39.4ms) Inference, (2.4ms) NMS
+85 solar_panels, Done. (32.6ms) Inference, (4.1ms) NMS
+8 solar_panels, Done. (32.7ms) Inference, (2.6ms) NMS
+125 solar_panels, Done. (26.7ms) Inference, (3.0ms) NMS
+173 solar_panels, Done. (47.7ms) Inference, (5.5ms) NMS
+170 solar_panels, Done. (28.9ms) Inference, (2.0ms) NMS
+39 solar_panels, Done. (28.0ms) Inference, (0.0ms) NMS
+91 solar_panels, Done. (32.8ms) Inference, (1.0ms) NMS
+16 solar_panels, Done. (25.6ms) Inference, (0.0ms) NMS
+24 solar_panels, Done. (25.4ms) Inference, (0.0ms) NMS
+24 solar_panels, Done. (29.5ms) Inference, (1.6ms) NMS
+25 solar_panels, Done. (28.2ms) Inference, (3.5ms) NMS
+175 solar_panels, Done. (25.0ms) Inference, (2.5ms) NMS
+120 solar_panels, Done. (34.5ms) Inference, (3.3ms) NMS
+112 solar_panels, Done. (25.4ms) Inference, (3.0ms) NMS
+8 solar_panels, Done. (38.6ms) Inference, (2.5ms) NMS
+9 solar_panels, Done. (48.3ms) Inference, (2.3ms) NMS
+10 solar_panels, Done. (43.0ms) Inference, (3.9ms) NMS
+24 solar_panels, Done. (38.6ms) Inference, (1.9ms) NMS
+40 solar_panels, Done. (31.4ms) Inference, (2.7ms) NMS
+1 crack, 1 hotspot, 62 solar_panels, Done. (27.1ms) Inference, (3.0ms) NMS
+19 solar_panels, Done. (42.4ms) Inference, (2.1ms) NMS
+124 solar_panels, Done. (43.2ms) Inference, (1.5ms) NMS
+1 crack, 36 solar_panels, Done. (38.2ms) Inference, (2.0ms) NMS
+1 crack, 36 solar_panels, Done. (56.2ms) Inference, (3.4ms) NMS
+20 solar_panels, Done. (46.9ms) Inference, (1.5ms) NMS
+10 solar_panels, Done. (28.4ms) Inference, (2.0ms) NMS
+4 solar_panels, Done. (27.4ms) Inference, (0.0ms) NMS
+11 solar_panels, Done. (27.9ms) Inference, (3.1ms) NMS
+21 solar_panels, Done. (26.4ms) Inference, (5.1ms) NMS
+10 solar_panels, Done. (31.0ms) Inference, (1.0ms) NMS
+6 solar_panels, Done. (30.2ms) Inference, (6.1ms) NMS
+25 solar_panels, Done. (47.5ms) Inference, (2.5ms) NMS
+145 solar_panels, Done. (31.4ms) Inference, (2.0ms) NMS
+89 solar_panels, Done. (28.7ms) Inference, (2.3ms) NMS
+24 solar_panels, Done. (31.9ms) Inference, (4.6ms) NMS
+178 solar_panels, Done. (32.2ms) Inference, (2.5ms) NMS
+4 solar_panels, Done. (29.5ms) Inference, (2.0ms) NMS
+141 solar_panels, Done. (31.6ms) Inference, (2.0ms) NMS
+10 solar_panels, Done. (28.0ms) Inference, (1.9ms) NMS
+13 solar_panels, Done. (35.5ms) Inference, (0.0ms) NMS
+28 solar_panels, Done. (29.2ms) Inference, (0.0ms) NMS
+8 solar_panels, Done. (32.3ms) Inference, (1.0ms) NMS
+22 solar_panels, Done. (24.3ms) Inference, (4.8ms) NMS
+6 solar_panels, Done. (28.4ms) Inference, (2.0ms) NMS
+1 hotspot, 167 solar_panels, Done. (30.3ms) Inference, (3.1ms) NMS
+68 solar_panels, Done. (28.6ms) Inference, (2.5ms) NMS
+13 solar_panels, Done. (40.4ms) Inference, (6.2ms) NMS
+24 solar_panels, Done. (43.1ms) Inference, (5.2ms) NMS
+6 solar_panels, Done. (49.0ms) Inference, (2.3ms) NMS
+16 solar_panels, Done. (36.7ms) Inference, (2.0ms) NMS
+14 solar_panels, Done. (35.3ms) Inference, (2.0ms) NMS
+66 solar_panels, Done. (34.1ms) Inference, (1.9ms) NMS
+4 solar_panels, Done. (47.0ms) Inference, (7.7ms) NMS
+23 solar_panels, Done. (34.5ms) Inference, (0.0ms) NMS
+128 solar_panels, Done. (35.0ms) Inference, (2.0ms) NMS
+8 solar_panels, Done. (49.6ms) Inference, (0.0ms) NMS
+187 solar_panels, Done. (55.1ms) Inference, (5.1ms) NMS
+16 solar_panels, Done. (38.9ms) Inference, (4.4ms) NMS
+24 solar_panels, Done. (39.4ms) Inference, (2.2ms) NMS
+176 solar_panels, Done. (39.8ms) Inference, (0.0ms) NMS
+149 solar_panels, Done. (42.0ms) Inference, (3.1ms) NMS
+8 solar_panels, Done. (39.7ms) Inference, (5.2ms) NMS
+25 solar_panels, Done. (43.7ms) Inference, (4.7ms) NMS
+12 solar_panels, Done. (43.6ms) Inference, (6.9ms) NMS
+8 solar_panels, Done. (38.9ms) Inference, (0.0ms) NMS
+173 solar_panels, Done. (42.1ms) Inference, (5.6ms) NMS
+24 solar_panels, Done. (48.3ms) Inference, (4.5ms) NMS
+21 solar_panels, Done. (41.2ms) Inference, (2.0ms) NMS
+97 solar_panels, Done. (39.3ms) Inference, (2.0ms) NMS
+14 solar_panels, Done. (38.7ms) Inference, (0.7ms) NMS
+17 solar_panels, Done. (38.5ms) Inference, (0.0ms) NMS
+163 solar_panels, Done. (36.1ms) Inference, (6.1ms) NMS
+1 crack, 17 solar_panels, Done. (39.1ms) Inference, (2.0ms) NMS
+178 solar_panels, Done. (38.7ms) Inference, (0.0ms) NMS
+171 solar_panels, Done. (39.1ms) Inference, (2.2ms) NMS
+24 solar_panels, Done. (39.0ms) Inference, (4.8ms) NMS
+11 solar_panels, Done. (36.1ms) Inference, (4.1ms) NMS
+14 solar_panels, Done. (39.0ms) Inference, (3.0ms) NMS
+9 solar_panels, Done. (39.4ms) Inference, (0.0ms) NMS
+172 solar_panels, Done. (32.9ms) Inference, (2.5ms) NMS
+8 solar_panels, Done. (33.4ms) Inference, (2.5ms) NMS
+24 solar_panels, Done. (34.8ms) Inference, (2.0ms) NMS
+130 solar_panels, Done. (32.2ms) Inference, (3.0ms) NMS
+151 solar_panels, Done. (39.8ms) Inference, (2.7ms) NMS
+162 solar_panels, Done. (52.6ms) Inference, (3.5ms) NMS
+98 solar_panels, Done. (44.0ms) Inference, (7.7ms) NMS
+8 solar_panels, Done. (31.9ms) Inference, (2.4ms) NMS
+3 cracks, 1 hotspot, 83 solar_panels, Done. (32.4ms) Inference, (4.2ms) NMS
+98 solar_panels, Done. (36.8ms) Inference, (5.1ms) NMS
+79 solar_panels, Done. (39.3ms) Inference, (6.5ms) NMS
+25 solar_panels, Done. (40.9ms) Inference, (3.5ms) NMS
+85 solar_panels, Done. (46.6ms) Inference, (3.1ms) NMS
+8 solar_panels, Done. (41.0ms) Inference, (3.8ms) NMS
+33 solar_panels, Done. (41.7ms) Inference, (2.0ms) NMS
+8 solar_panels, Done. (38.9ms) Inference, (0.0ms) NMS
+45 solar_panels, Done. (38.7ms) Inference, (5.1ms) NMS
+172 solar_panels, Done. (39.9ms) Inference, (3.3ms) NMS
+1 crack, 9 solar_panels, Done. (38.9ms) Inference, (2.0ms) NMS
+12 solar_panels, Done. (37.3ms) Inference, (1.9ms) NMS
+24 solar_panels, Done. (38.1ms) Inference, (0.6ms) NMS
+2 cracks, 84 solar_panels, Done. (35.5ms) Inference, (0.0ms) NMS
+9 solar_panels, Done. (39.0ms) Inference, (1.8ms) NMS
+133 solar_panels, Done. (36.4ms) Inference, (2.7ms) NMS
+9 solar_panels, Done. (36.1ms) Inference, (2.1ms) NMS
+24 solar_panels, Done. (32.9ms) Inference, (6.4ms) NMS
+1 crack, 18 solar_panels, Done. (36.3ms) Inference, (2.0ms) NMS
+16 solar_panels, Done. (32.2ms) Inference, (6.0ms) NMS
+1 crack, 37 solar_panels, Done. (35.7ms) Inference, (3.9ms) NMS
+22 solar_panels, Done. (30.6ms) Inference, (2.0ms) NMS
+6 solar_panels, Done. (31.8ms) Inference, (2.4ms) NMS
+183 solar_panels, Done. (31.8ms) Inference, (2.0ms) NMS
+69 solar_panels, Done. (31.0ms) Inference, (3.0ms) NMS
+1 crack, 24 solar_panels, Done. (29.6ms) Inference, (5.5ms) NMS
+86 solar_panels, Done. (30.5ms) Inference, (2.0ms) NMS
+24 solar_panels, Done. (32.1ms) Inference, (2.0ms) NMS
+18 solar_panels, Done. (32.1ms) Inference, (2.9ms) NMS
+7 solar_panels, Done. (28.6ms) Inference, (5.4ms) NMS
+168 solar_panels, Done. (35.2ms) Inference, (2.0ms) NMS
+24 solar_panels, Done. (31.6ms) Inference, (5.2ms) NMS
+121 solar_panels, Done. (43.7ms) Inference, (3.6ms) NMS
+66 solar_panels, Done. (47.1ms) Inference, (5.0ms) NMS
+7 solar_panels, Done. (48.0ms) Inference, (3.0ms) NMS
+126 solar_panels, Done. (42.2ms) Inference, (3.7ms) NMS
+123 solar_panels, Done. (40.9ms) Inference, (5.6ms) NMS
+1 crack, 1 hotspot, 35 solar_panels, Done. (48.2ms) Inference, (4.9ms) NMS
+76 solar_panels, Done. (48.3ms) Inference, (5.0ms) NMS
+1 crack, 43 solar_panels, Done. (48.2ms) Inference, (5.7ms) NMS
+8 solar_panels, Done. (50.3ms) Inference, (4.6ms) NMS
+17 solar_panels, Done. (50.3ms) Inference, (2.5ms) NMS
+151 solar_panels, Done. (38.5ms) Inference, (3.6ms) NMS
+3 solar_panels, Done. (40.4ms) Inference, (2.5ms) NMS
+177 solar_panels, Done. (35.9ms) Inference, (9.8ms) NMS
+8 solar_panels, Done. (40.0ms) Inference, (3.1ms) NMS
+62 solar_panels, Done. (39.7ms) Inference, (2.5ms) NMS
+20 solar_panels, Done. (38.7ms) Inference, (7.4ms) NMS
+18 solar_panels, Done. (39.1ms) Inference, (2.0ms) NMS
+9 solar_panels, Done. (40.0ms) Inference, (2.3ms) NMS
+1 crack, 1 hotspot, 106 solar_panels, Done. (39.1ms) Inference, (2.0ms) NMS
+8 solar_panels, Done. (40.6ms) Inference, (2.6ms) NMS
+87 solar_panels, Done. (39.0ms) Inference, (4.9ms) NMS
+1 crack, 116 solar_panels, Done. (35.9ms) Inference, (6.2ms) NMS
+72 solar_panels, Done. (44.8ms) Inference, (3.0ms) NMS
+166 solar_panels, Done. (39.8ms) Inference, (2.5ms) NMS
+13 solar_panels, Done. (35.7ms) Inference, (6.0ms) NMS
+9 solar_panels, Done. (38.0ms) Inference, (4.2ms) NMS
+96 solar_panels, Done. (39.3ms) Inference, (3.0ms) NMS
+29 solar_panels, Done. (39.0ms) Inference, (0.6ms) NMS
+152 solar_panels, Done. (41.2ms) Inference, (0.0ms) NMS
+56 solar_panels, Done. (42.5ms) Inference, (3.4ms) NMS
+1 crack, 8 solar_panels, Done. (40.9ms) Inference, (3.0ms) NMS
+25 solar_panels, Done. (34.3ms) Inference, (8.1ms) NMS
+119 solar_panels, Done. (38.7ms) Inference, (3.0ms) NMS
+140 solar_panels, Done. (36.1ms) Inference, (3.9ms) NMS
+37 solar_panels, Done. (34.3ms) Inference, (3.0ms) NMS
+37 solar_panels, Done. (29.8ms) Inference, (6.5ms) NMS
+8 solar_panels, Done. (34.2ms) Inference, (3.1ms) NMS
+1 crack, 1 hotspot, 176 solar_panels, Done. (34.0ms) Inference, (0.0ms) NMS
+128 solar_panels, Done. (33.8ms) Inference, (2.0ms) NMS
+9 solar_panels, Done. (34.1ms) Inference, (0.8ms) NMS
+186 solar_panels, Done. (33.5ms) Inference, (2.1ms) NMS
+10 solar_panels, Done. (36.5ms) Inference, (2.0ms) NMS
+65 solar_panels, Done. (29.7ms) Inference, (5.0ms) NMS
+8 solar_panels, Done. (34.5ms) Inference, (2.3ms) NMS
+37 solar_panels, Done. (34.3ms) Inference, (2.0ms) NMS
+1 crack, 18 solar_panels, Done. (34.7ms) Inference, (3.0ms) NMS
+105 solar_panels, Done. (37.9ms) Inference, (2.9ms) NMS
+181 solar_panels, Done. (38.6ms) Inference, (2.5ms) NMS
+109 solar_panels, Done. (39.6ms) Inference, (0.0ms) NMS
+12 solar_panels, Done. (43.6ms) Inference, (2.7ms) NMS
+34 solar_panels, Done. (38.4ms) Inference, (0.0ms) NMS
+87 solar_panels, Done. (41.0ms) Inference, (4.0ms) NMS
+186 solar_panels, Done. (40.6ms) Inference, (3.1ms) NMS
+1 crack, 1 hotspot, 41 solar_panels, Done. (40.2ms) Inference, (2.5ms) NMS
+85 solar_panels, Done. (39.3ms) Inference, (2.0ms) NMS
+91 solar_panels, Done. (39.6ms) Inference, (2.5ms) NMS
+12 solar_panels, Done. (39.5ms) Inference, (5.2ms) NMS
+24 solar_panels, Done. (39.2ms) Inference, (2.9ms) NMS
+24 solar_panels, Done. (41.7ms) Inference, (2.9ms) NMS
+24 solar_panels, Done. (39.0ms) Inference, (4.0ms) NMS
+84 solar_panels, Done. (32.8ms) Inference, (6.9ms) NMS
+84 solar_panels, Done. (31.2ms) Inference, (6.3ms) NMS
+12 solar_panels, Done. (34.9ms) Inference, (3.0ms) NMS
+80 solar_panels, Done. (45.4ms) Inference, (1.7ms) NMS
+1 crack, 1 hotspot, 36 solar_panels, Done. (33.1ms) Inference, (5.4ms) NMS
+8 solar_panels, Done. (34.5ms) Inference, (4.2ms) NMS
+24 solar_panels, Done. (32.0ms) Inference, (7.3ms) NMS
+12 solar_panels, Done. (34.5ms) Inference, (0.0ms) NMS
+19 solar_panels, Done. (36.1ms) Inference, (3.4ms) NMS
+155 solar_panels, Done. (30.6ms) Inference, (2.0ms) NMS
+8 solar_panels, Done. (42.4ms) Inference, (3.0ms) NMS
+103 solar_panels, Done. (29.8ms) Inference, (3.0ms) NMS
+24 solar_panels, Done. (28.5ms) Inference, (6.8ms) NMS
+173 solar_panels, Done. (30.0ms) Inference, (4.3ms) NMS
+24 solar_panels, Done. (34.2ms) Inference, (3.0ms) NMS
+5 solar_panels, Done. (30.1ms) Inference, (3.0ms) NMS
+18 solar_panels, Done. (30.2ms) Inference, (3.6ms) NMS
+8 solar_panels, Done. (33.1ms) Inference, (0.0ms) NMS
+6 solar_panels, Done. (29.2ms) Inference, (3.9ms) NMS
+24 solar_panels, Done. (30.2ms) Inference, (3.0ms) NMS
+12 solar_panels, Done. (31.4ms) Inference, (2.0ms) NMS
+10 solar_panels, Done. (27.4ms) Inference, (2.0ms) NMS
+7 solar_panels, Done. (28.2ms) Inference, (0.0ms) NMS
+179 solar_panels, Done. (27.5ms) Inference, (0.0ms) NMS
+8 solar_panels, Done. (26.6ms) Inference, (2.5ms) NMS
+4 solar_panels, Done. (26.4ms) Inference, (3.4ms) NMS
+27 solar_panels, Done. (29.7ms) Inference, (2.2ms) NMS
+9 solar_panels, Done. (40.9ms) Inference, (2.8ms) NMS
+170 solar_panels, Done. (27.3ms) Inference, (3.0ms) NMS
+12 solar_panels, Done. (31.5ms) Inference, (2.0ms) NMS
+79 solar_panels, Done. (31.0ms) Inference, (2.6ms) NMS
+165 solar_panels, Done. (34.8ms) Inference, (0.6ms) NMS
+122 solar_panels, Done. (28.1ms) Inference, (2.0ms) NMS
+154 solar_panels, Done. (26.3ms) Inference, (0.0ms) NMS
+130 solar_panels, Done. (28.5ms) Inference, (3.0ms) NMS
+125 solar_panels, Done. (26.0ms) Inference, (3.5ms) NMS
+168 solar_panels, Done. (32.9ms) Inference, (3.6ms) NMS
+8 solar_panels, Done. (41.8ms) Inference, (0.0ms) NMS
+1 crack, 18 solar_panels, Done. (41.1ms) Inference, (2.0ms) NMS
+128 solar_panels, Done. (39.8ms) Inference, (2.0ms) NMS
+179 solar_panels, Done. (39.2ms) Inference, (2.5ms) NMS
+84 solar_panels, Done. (42.0ms) Inference, (3.6ms) NMS
+174 solar_panels, Done. (38.2ms) Inference, (5.5ms) NMS
+23 solar_panels, Done. (40.1ms) Inference, (2.7ms) NMS
+28 solar_panels, Done. (37.7ms) Inference, (0.0ms) NMS
+145 solar_panels, Done. (39.2ms) Inference, (0.0ms) NMS
+85 solar_panels, Done. (39.0ms) Inference, (3.1ms) NMS
+4 solar_panels, Done. (39.8ms) Inference, (2.9ms) NMS
+4 solar_panels, Done. (38.9ms) Inference, (3.5ms) NMS
+27 solar_panels, Done. (39.0ms) Inference, (3.1ms) NMS
+24 solar_panels, Done. (39.2ms) Inference, (0.0ms) NMS
+10 solar_panels, Done. (38.8ms) Inference, (2.4ms) NMS
+26 solar_panels, Done. (38.5ms) Inference, (0.0ms) NMS
+1 crack, 1 hotspot, 158 solar_panels, Done. (39.6ms) Inference, (3.6ms) NMS
+70 solar_panels, Done. (38.3ms) Inference, (3.4ms) NMS
+48 solar_panels, Done. (38.7ms) Inference, (3.0ms) NMS
+9 solar_panels, Done. (39.6ms) Inference, (3.0ms) NMS
+39 solar_panels, Done. (39.8ms) Inference, (3.0ms) NMS
+128 solar_panels, Done. (39.2ms) Inference, (2.9ms) NMS
+128 solar_panels, Done. (34.9ms) Inference, (0.0ms) NMS
+5 hotspots, 75 solar_panels, Done. (38.6ms) Inference, (3.5ms) NMS
+39 solar_panels, Done. (36.4ms) Inference, (2.2ms) NMS
+25 solar_panels, Done. (34.9ms) Inference, (0.0ms) NMS
+13 solar_panels, Done. (36.6ms) Inference, (3.8ms) NMS
+84 solar_panels, Done. (39.6ms) Inference, (2.1ms) NMS
+153 solar_panels, Done. (36.1ms) Inference, (0.0ms) NMS
+8 solar_panels, Done. (36.2ms) Inference, (3.6ms) NMS
+66 solar_panels, Done. (35.6ms) Inference, (3.0ms) NMS
+94 solar_panels, Done. (30.9ms) Inference, (0.0ms) NMS
+104 solar_panels, Done. (31.6ms) Inference, (2.5ms) NMS
+84 solar_panels, Done. (31.2ms) Inference, (0.0ms) NMS
+108 solar_panels, Done. (35.1ms) Inference, (3.7ms) NMS
+12 solar_panels, Done. (32.9ms) Inference, (1.9ms) NMS
+148 solar_panels, Done. (27.9ms) Inference, (0.0ms) NMS
+110 solar_panels, Done. (31.7ms) Inference, (1.7ms) NMS
+8 solar_panels, Done. (31.6ms) Inference, (3.1ms) NMS
+1 crack, 24 solar_panels, Done. (35.5ms) Inference, (2.5ms) NMS
+21 solar_panels, Done. (39.6ms) Inference, (2.0ms) NMS
+135 solar_panels, Done. (38.2ms) Inference, (4.3ms) NMS
+1 crack, 23 solar_panels, Done. (37.5ms) Inference, (2.5ms) NMS
+1 crack, 23 solar_panels, Done. (37.6ms) Inference, (3.4ms) NMS
+6 solar_panels, Done. (34.7ms) Inference, (5.7ms) NMS
+13 solar_panels, Done. (37.8ms) Inference, (2.0ms) NMS
+10 solar_panels, Done. (44.2ms) Inference, (4.1ms) NMS
+84 solar_panels, Done. (34.2ms) Inference, (5.3ms) NMS
+4 solar_panels, Done. (40.2ms) Inference, (3.1ms) NMS
+16 solar_panels, Done. (39.2ms) Inference, (4.0ms) NMS
+90 solar_panels, Done. (35.8ms) Inference, (0.0ms) NMS
+10 solar_panels, Done. (29.3ms) Inference, (2.0ms) NMS
+10 solar_panels, Done. (51.9ms) Inference, (5.3ms) NMS
+11 solar_panels, Done. (32.4ms) Inference, (0.0ms) NMS
+40 solar_panels, Done. (52.9ms) Inference, (4.0ms) NMS
+1 crack, 1 hotspot, 137 solar_panels, Done. (39.7ms) Inference, (3.1ms) NMS
+1 hotspot, 69 solar_panels, Done. (29.7ms) Inference, (3.1ms) NMS
+1 crack, 1 hotspot, 19 solar_panels, Done. (30.8ms) Inference, (1.5ms) NMS
+117 solar_panels, Done. (39.7ms) Inference, (1.0ms) NMS
+125 solar_panels, Done. (50.1ms) Inference, (5.3ms) NMS
+10 solar_panels, Done. (30.8ms) Inference, (2.0ms) NMS
+27 solar_panels, Done. (30.1ms) Inference, (0.8ms) NMS
+178 solar_panels, Done. (39.9ms) Inference, (2.1ms) NMS
+16 solar_panels, Done. (25.0ms) Inference, (2.9ms) NMS
+1 crack, 17 solar_panels, Done. (25.6ms) Inference, (5.2ms) NMS
+143 solar_panels, Done. (27.9ms) Inference, (1.8ms) NMS
+13 solar_panels, Done. (32.6ms) Inference, (0.0ms) NMS
+1 crack, 1 hotspot, 66 solar_panels, Done. (25.7ms) Inference, (0.0ms) NMS
+134 solar_panels, Done. (26.6ms) Inference, (3.8ms) NMS
+191 solar_panels, Done. (27.0ms) Inference, (3.0ms) NMS
+107 solar_panels, Done. (32.0ms) Inference, (6.5ms) NMS
+10 solar_panels, Done. (31.3ms) Inference, (1.6ms) NMS
+39 solar_panels, Done. (27.3ms) Inference, (2.0ms) NMS
+145 solar_panels, Done. (21.5ms) Inference, (8.4ms) NMS
+107 solar_panels, Done. (30.0ms) Inference, (0.0ms) NMS
+26 solar_panels, Done. (38.5ms) Inference, (2.0ms) NMS
+128 solar_panels, Done. (39.1ms) Inference, (0.0ms) NMS
+23 solar_panels, Done. (36.1ms) Inference, (5.5ms) NMS
+28 solar_panels, Done. (39.1ms) Inference, (2.6ms) NMS
+9 solar_panels, Done. (42.0ms) Inference, (4.0ms) NMS
+16 solar_panels, Done. (38.6ms) Inference, (3.2ms) NMS
+26 solar_panels, Done. (31.9ms) Inference, (2.0ms) NMS
+4 solar_panels, Done. (32.0ms) Inference, (3.0ms) NMS
+8 solar_panels, Done. (32.3ms) Inference, (3.5ms) NMS
+146 solar_panels, Done. (36.3ms) Inference, (2.0ms) NMS
+141 solar_panels, Done. (31.2ms) Inference, (1.4ms) NMS
+92 solar_panels, Done. (29.0ms) Inference, (3.8ms) NMS
+11 solar_panels, Done. (34.5ms) Inference, (5.8ms) NMS
+11 solar_panels, Done. (32.1ms) Inference, (2.0ms) NMS
+134 solar_panels, Done. (30.2ms) Inference, (0.0ms) NMS
+24 solar_panels, Done. (32.6ms) Inference, (2.0ms) NMS
+97 solar_panels, Done. (32.0ms) Inference, (2.5ms) NMS
+173 solar_panels, Done. (37.6ms) Inference, (3.0ms) NMS
+169 solar_panels, Done. (33.4ms) Inference, (3.0ms) NMS
+23 solar_panels, Done. (39.3ms) Inference, (2.7ms) NMS
+24 solar_panels, Done. (41.4ms) Inference, (2.0ms) NMS
+179 solar_panels, Done. (39.3ms) Inference, (4.8ms) NMS
+1 crack, 79 solar_panels, Done. (38.1ms) Inference, (2.0ms) NMS
+4 solar_panels, Done. (46.9ms) Inference, (6.9ms) NMS
+13 solar_panels, Done. (38.2ms) Inference, (5.2ms) NMS
+85 solar_panels, Done. (47.6ms) Inference, (2.0ms) NMS
+96 solar_panels, Done. (39.5ms) Inference, (3.1ms) NMS
+1 crack, 1 hotspot, 88 solar_panels, Done. (52.7ms) Inference, (1.4ms) NMS
+167 solar_panels, Done. (40.2ms) Inference, (4.2ms) NMS
+11 solar_panels, Done. (38.9ms) Inference, (4.0ms) NMS
+137 solar_panels, Done. (38.9ms) Inference, (5.6ms) NMS
+8 solar_panels, Done. (49.1ms) Inference, (4.0ms) NMS
+22 solar_panels, Done. (49.9ms) Inference, (2.7ms) NMS
+51 solar_panels, Done. (50.9ms) Inference, (3.0ms) NMS
+188 solar_panels, Done. (41.5ms) Inference, (5.0ms) NMS
+157 solar_panels, Done. (40.1ms) Inference, (2.0ms) NMS
+38 solar_panels, Done. (40.3ms) Inference, (1.3ms) NMS
+181 solar_panels, Done. (40.1ms) Inference, (2.5ms) NMS
+10 solar_panels, Done. (40.7ms) Inference, (3.0ms) NMS
+9 solar_panels, Done. (40.1ms) Inference, (2.5ms) NMS
+20 solar_panels, Done. (40.9ms) Inference, (2.0ms) NMS
+1 crack, 38 solar_panels, Done. (40.2ms) Inference, (4.2ms) NMS
+10 solar_panels, Done. (35.3ms) Inference, (4.6ms) NMS
+137 solar_panels, Done. (35.3ms) Inference, (2.5ms) NMS
+60 solar_panels, Done. (40.8ms) Inference, (3.0ms) NMS
+8 solar_panels, Done. (34.5ms) Inference, (5.0ms) NMS
+1 crack, 36 solar_panels, Done. (34.4ms) Inference, (3.5ms) NMS
+87 solar_panels, Done. (37.3ms) Inference, (4.5ms) NMS
+16 solar_panels, Done. (35.1ms) Inference, (2.0ms) NMS
+14 solar_panels, Done. (34.1ms) Inference, (4.1ms) NMS
+4 solar_panels, Done. (34.5ms) Inference, (3.5ms) NMS
+173 solar_panels, Done. (34.9ms) Inference, (3.4ms) NMS
+111 solar_panels, Done. (32.9ms) Inference, (0.0ms) NMS
+23 solar_panels, Done. (31.0ms) Inference, (2.0ms) NMS
+1 crack, 1 hotspot, 38 solar_panels, Done. (31.6ms) Inference, (1.9ms) NMS
+142 solar_panels, Done. (29.3ms) Inference, (3.5ms) NMS
+10 solar_panels, Done. (33.0ms) Inference, (1.7ms) NMS
+1 crack, 104 solar_panels, Done. (30.0ms) Inference, (3.2ms) NMS
+153 solar_panels, Done. (30.7ms) Inference, (3.0ms) NMS
+84 solar_panels, Done. (32.0ms) Inference, (2.4ms) NMS
+15 solar_panels, Done. (33.4ms) Inference, (0.0ms) NMS
+13 solar_panels, Done. (31.3ms) Inference, (3.5ms) NMS
+23 solar_panels, Done. (31.3ms) Inference, (1.5ms) NMS
+36 solar_panels, Done. (34.2ms) Inference, (4.9ms) NMS
+125 solar_panels, Done. (32.9ms) Inference, (6.8ms) NMS
+8 solar_panels, Done. (32.3ms) Inference, (3.0ms) NMS
+7 solar_panels, Done. (35.7ms) Inference, (4.9ms) NMS
+12 solar_panels, Done. (33.1ms) Inference, (0.0ms) NMS
+8 solar_panels, Done. (37.0ms) Inference, (2.0ms) NMS
+16 solar_panels, Done. (31.9ms) Inference, (1.0ms) NMS
+75 solar_panels, Done. (32.1ms) Inference, (3.3ms) NMS
+17 solar_panels, Done. (30.8ms) Inference, (5.8ms) NMS
+54 solar_panels, Done. (31.8ms) Inference, (2.0ms) NMS
+108 solar_panels, Done. (40.2ms) Inference, (2.0ms) NMS
+5 solar_panels, Done. (30.5ms) Inference, (2.5ms) NMS
+4 solar_panels, Done. (30.1ms) Inference, (3.1ms) NMS
+1 hotspot, 92 solar_panels, Done. (35.1ms) Inference, (1.0ms) NMS
+1 hotspot, 177 solar_panels, Done. (24.6ms) Inference, (7.5ms) NMS
+7 solar_panels, Done. (28.8ms) Inference, (3.2ms) NMS
+69 solar_panels, Done. (32.3ms) Inference, (0.0ms) NMS
+11 solar_panels, Done. (30.0ms) Inference, (0.4ms) NMS
+175 solar_panels, Done. (34.7ms) Inference, (0.0ms) NMS
+1 crack, 39 solar_panels, Done. (30.2ms) Inference, (1.0ms) NMS
+133 solar_panels, Done. (30.9ms) Inference, (3.0ms) NMS
+179 solar_panels, Done. (32.2ms) Inference, (2.7ms) NMS
+27 solar_panels, Done. (29.7ms) Inference, (0.0ms) NMS
+1 crack, 22 solar_panels, Done. (29.7ms) Inference, (2.2ms) NMS
+12 solar_panels, Done. (28.9ms) Inference, (2.1ms) NMS
+91 solar_panels, Done. (30.6ms) Inference, (2.0ms) NMS
+4 solar_panels, Done. (26.0ms) Inference, (2.0ms) NMS
+20 solar_panels, Done. (26.7ms) Inference, (2.0ms) NMS
+9 solar_panels, Done. (28.1ms) Inference, (2.3ms) NMS
+8 solar_panels, Done. (26.5ms) Inference, (2.5ms) NMS
+177 solar_panels, Done. (30.9ms) Inference, (2.0ms) NMS
+155 solar_panels, Done. (26.5ms) Inference, (2.2ms) NMS
+10 solar_panels, Done. (24.2ms) Inference, (5.2ms) NMS
+167 solar_panels, Done. (25.0ms) Inference, (0.0ms) NMS
+8 solar_panels, Done. (29.0ms) Inference, (1.0ms) NMS
+93 solar_panels, Done. (26.2ms) Inference, (2.9ms) NMS
+32 solar_panels, Done. (26.7ms) Inference, (2.0ms) NMS
+13 solar_panels, Done. (27.7ms) Inference, (3.5ms) NMS
+1 crack, 102 solar_panels, Done. (27.4ms) Inference, (0.7ms) NMS
+89 solar_panels, Done. (31.8ms) Inference, (2.4ms) NMS
+100 solar_panels, Done. (26.6ms) Inference, (2.8ms) NMS
+174 solar_panels, Done. (27.3ms) Inference, (2.0ms) NMS
+34 solar_panels, Done. (20.2ms) Inference, (9.8ms) NMS
+24 solar_panels, Done. (26.1ms) Inference, (3.3ms) NMS
+158 solar_panels, Done. (24.7ms) Inference, (5.3ms) NMS
+24 solar_panels, Done. (28.1ms) Inference, (3.0ms) NMS
+9 solar_panels, Done. (29.6ms) Inference, (2.5ms) NMS
+13 solar_panels, Done. (28.6ms) Inference, (3.5ms) NMS
+16 solar_panels, Done. (34.7ms) Inference, (5.1ms) NMS
+24 solar_panels, Done. (26.6ms) Inference, (3.0ms) NMS
+6 solar_panels, Done. (29.0ms) Inference, (3.0ms) NMS
+4 solar_panels, Done. (26.8ms) Inference, (2.4ms) NMS
+8 solar_panels, Done. (29.3ms) Inference, (0.0ms) NMS
+8 solar_panels, Done. (22.3ms) Inference, (7.5ms) NMS
+11 solar_panels, Done. (27.1ms) Inference, (2.0ms) NMS
+132 solar_panels, Done. (25.1ms) Inference, (1.0ms) NMS
+34 solar_panels, Done. (25.4ms) Inference, (6.1ms) NMS
+1 crack, 24 solar_panels, Done. (31.6ms) Inference, (1.5ms) NMS
+7 solar_panels, Done. (24.8ms) Inference, (4.0ms) NMS
+10 solar_panels, Done. (23.2ms) Inference, (2.0ms) NMS
+174 solar_panels, Done. (25.6ms) Inference, (3.0ms) NMS
+1 crack, 1 hotspot, 38 solar_panels, Done. (21.1ms) Inference, (0.0ms) NMS
+10 solar_panels, Done. (24.6ms) Inference, (2.0ms) NMS
+83 solar_panels, Done. (38.0ms) Inference, (3.0ms) NMS
+66 solar_panels, Done. (26.5ms) Inference, (3.5ms) NMS
+8 solar_panels, Done. (28.3ms) Inference, (0.0ms) NMS
+128 solar_panels, Done. (41.0ms) Inference, (0.0ms) NMS
+1 crack, 63 solar_panels, Done. (23.8ms) Inference, (2.5ms) NMS
+84 solar_panels, Done. (31.5ms) Inference, (5.3ms) NMS
+66 solar_panels, Done. (35.5ms) Inference, (2.1ms) NMS
+25 solar_panels, Done. (37.4ms) Inference, (0.0ms) NMS
+7 solar_panels, Done. (33.3ms) Inference, (3.3ms) NMS
+34 solar_panels, Done. (33.5ms) Inference, (3.4ms) NMS
+178 solar_panels, Done. (28.9ms) Inference, (2.9ms) NMS
+23 solar_panels, Done. (29.5ms) Inference, (2.0ms) NMS
+24 solar_panels, Done. (32.5ms) Inference, (2.0ms) NMS
+13 solar_panels, Done. (30.0ms) Inference, (0.0ms) NMS
+13 solar_panels, Done. (23.3ms) Inference, (8.7ms) NMS
+9 solar_panels, Done. (29.1ms) Inference, (2.0ms) NMS
+1 crack, 37 solar_panels, Done. (32.2ms) Inference, (2.0ms) NMS
+137 solar_panels, Done. (37.9ms) Inference, (2.0ms) NMS
+66 solar_panels, Done. (24.9ms) Inference, (0.0ms) NMS
+10 solar_panels, Done. (26.3ms) Inference, (5.5ms) NMS
+24 solar_panels, Done. (26.8ms) Inference, (2.0ms) NMS
+8 solar_panels, Done. (28.4ms) Inference, (3.5ms) NMS
+1 crack, 190 solar_panels, Done. (31.7ms) Inference, (1.0ms) NMS
+22 solar_panels, Done. (26.4ms) Inference, (0.0ms) NMS
+13 solar_panels, Done. (27.3ms) Inference, (1.5ms) NMS
+9 solar_panels, Done. (26.8ms) Inference, (2.3ms) NMS
+24 solar_panels, Done. (26.4ms) Inference, (2.0ms) NMS
+6 solar_panels, Done. (31.8ms) Inference, (2.1ms) NMS
+8 solar_panels, Done. (25.8ms) Inference, (0.0ms) NMS
+8 solar_panels, Done. (34.5ms) Inference, (2.2ms) NMS
+24 solar_panels, Done. (24.3ms) Inference, (4.2ms) NMS
+30 solar_panels, Done. (27.1ms) Inference, (2.8ms) NMS
+1 crack, 17 solar_panels, Done. (30.0ms) Inference, (0.0ms) NMS
+128 solar_panels, Done. (35.2ms) Inference, (7.0ms) NMS
+10 solar_panels, Done. (30.0ms) Inference, (0.0ms) NMS
+4 solar_panels, Done. (33.5ms) Inference, (3.5ms) NMS
+8 solar_panels, Done. (27.4ms) Inference, (2.4ms) NMS
+86 solar_panels, Done. (27.1ms) Inference, (2.0ms) NMS
+143 solar_panels, Done. (26.1ms) Inference, (0.0ms) NMS
+18 solar_panels, Done. (26.4ms) Inference, (0.0ms) NMS
+8 solar_panels, Done. (26.1ms) Inference, (0.0ms) NMS
+24 solar_panels, Done. (36.0ms) Inference, (2.0ms) NMS
+80 solar_panels, Done. (29.4ms) Inference, (2.0ms) NMS
+123 solar_panels, Done. (28.3ms) Inference, (1.6ms) NMS
+10 solar_panels, Done. (26.8ms) Inference, (3.0ms) NMS
+1 hotspot, 24 solar_panels, Done. (26.2ms) Inference, (3.2ms) NMS
+71 solar_panels, Done. (29.1ms) Inference, (2.1ms) NMS
+93 solar_panels, Done. (26.8ms) Inference, (2.0ms) NMS
+14 solar_panels, Done. (32.4ms) Inference, (2.7ms) NMS
+130 solar_panels, Done. (27.3ms) Inference, (1.5ms) NMS
+84 solar_panels, Done. (24.0ms) Inference, (4.0ms) NMS
+92 solar_panels, Done. (33.1ms) Inference, (2.0ms) NMS
+8 solar_panels, Done. (36.9ms) Inference, (2.0ms) NMS
+15 solar_panels, Done. (33.3ms) Inference, (8.2ms) NMS
+79 solar_panels, Done. (30.5ms) Inference, (8.5ms) NMS
+24 solar_panels, Done. (33.9ms) Inference, (2.3ms) NMS
+112 solar_panels, Done. (34.0ms) Inference, (3.1ms) NMS
+171 solar_panels, Done. (35.0ms) Inference, (1.0ms) NMS
+73 solar_panels, Done. (36.8ms) Inference, (4.2ms) NMS
+24 solar_panels, Done. (37.4ms) Inference, (2.7ms) NMS
+103 solar_panels, Done. (36.8ms) Inference, (3.0ms) NMS
+11 solar_panels, Done. (31.0ms) Inference, (8.8ms) NMS
+4 solar_panels, Done. (38.9ms) Inference, (3.0ms) NMS
+176 solar_panels, Done. (42.0ms) Inference, (2.0ms) NMS
+131 solar_panels, Done. (31.0ms) Inference, (2.5ms) NMS
+4 solar_panels, Done. (30.6ms) Inference, (2.2ms) NMS
+9 solar_panels, Done. (30.3ms) Inference, (2.0ms) NMS
+4 solar_panels, Done. (31.0ms) Inference, (2.0ms) NMS
+162 solar_panels, Done. (31.6ms) Inference, (3.0ms) NMS
+9 solar_panels, Done. (29.9ms) Inference, (2.8ms) NMS
+175 solar_panels, Done. (30.3ms) Inference, (4.0ms) NMS
+1 crack, 1 hotspot, 24 solar_panels, Done. (28.0ms) Inference, (2.0ms) NMS
+13 solar_panels, Done. (43.6ms) Inference, (2.2ms) NMS
+21 solar_panels, Done. (28.0ms) Inference, (2.0ms) NMS
+85 solar_panels, Done. (26.9ms) Inference, (4.0ms) NMS
+167 solar_panels, Done. (27.9ms) Inference, (0.0ms) NMS
+15 solar_panels, Done. (31.4ms) Inference, (2.0ms) NMS
+18 solar_panels, Done. (27.2ms) Inference, (3.3ms) NMS
+8 solar_panels, Done. (33.5ms) Inference, (2.0ms) NMS
+23 solar_panels, Done. (26.8ms) Inference, (2.5ms) NMS
+4 solar_panels, Done. (28.2ms) Inference, (3.0ms) NMS
+7 solar_panels, Done. (28.1ms) Inference, (2.4ms) NMS
+8 solar_panels, Done. (25.3ms) Inference, (0.0ms) NMS
+6 solar_panels, Done. (26.3ms) Inference, (3.0ms) NMS
+6 solar_panels, Done. (27.3ms) Inference, (1.5ms) NMS
+24 solar_panels, Done. (26.6ms) Inference, (3.9ms) NMS
+1 crack, 1 hotspot, 32 solar_panels, Done. (29.0ms) Inference, (2.0ms) NMS
+84 solar_panels, Done. (25.6ms) Inference, (0.0ms) NMS
+71 solar_panels, Done. (24.9ms) Inference, (3.8ms) NMS
+84 solar_panels, Done. (25.2ms) Inference, (2.5ms) NMS
+117 solar_panels, Done. (27.3ms) Inference, (2.8ms) NMS
+1 crack, 32 solar_panels, Done. (27.7ms) Inference, (2.1ms) NMS
+13 solar_panels, Done. (24.1ms) Inference, (4.5ms) NMS
+41 solar_panels, Done. (24.1ms) Inference, (3.0ms) NMS
+8 solar_panels, Done. (29.1ms) Inference, (2.0ms) NMS
+179 solar_panels, Done. (29.1ms) Inference, (1.0ms) NMS
+178 solar_panels, Done. (44.0ms) Inference, (3.2ms) NMS
+1 crack, 19 solar_panels, Done. (25.3ms) Inference, (4.0ms) NMS
+176 solar_panels, Done. (28.4ms) Inference, (3.1ms) NMS
+13 solar_panels, Done. (26.3ms) Inference, (1.5ms) NMS
+15 solar_panels, Done. (24.6ms) Inference, (3.5ms) NMS
+38 solar_panels, Done. (33.6ms) Inference, (3.0ms) NMS
+1 crack, 23 solar_panels, Done. (33.1ms) Inference, (2.4ms) NMS
+119 solar_panels, Done. (30.4ms) Inference, (3.5ms) NMS
+5 solar_panels, Done. (30.0ms) Inference, (2.0ms) NMS
+167 solar_panels, Done. (29.9ms) Inference, (2.5ms) NMS
+34 solar_panels, Done. (27.7ms) Inference, (5.6ms) NMS
+10 solar_panels, Done. (30.8ms) Inference, (2.0ms) NMS
+2 cracks, 1 hotspot, 187 solar_panels, Done. (30.1ms) Inference, (2.0ms) NMS
+4 solar_panels, Done. (32.2ms) Inference, (2.0ms) NMS
+55 solar_panels, Done. (30.7ms) Inference, (2.9ms) NMS
+154 solar_panels, Done. (30.9ms) Inference, (4.0ms) NMS
+168 solar_panels, Done. (30.5ms) Inference, (2.8ms) NMS
+24 solar_panels, Done. (30.3ms) Inference, (2.0ms) NMS
+14 solar_panels, Done. (33.2ms) Inference, (0.0ms) NMS
+65 solar_panels, Done. (32.6ms) Inference, (5.1ms) NMS
+145 solar_panels, Done. (29.7ms) Inference, (2.0ms) NMS
+1 hotspot, 97 solar_panels, Done. (31.9ms) Inference, (2.0ms) NMS
+78 solar_panels, Done. (28.8ms) Inference, (3.6ms) NMS
+4 solar_panels, Done. (34.0ms) Inference, (0.0ms) NMS
+1 crack, 24 solar_panels, Done. (29.3ms) Inference, (2.8ms) NMS
+54 solar_panels, Done. (29.8ms) Inference, (0.0ms) NMS
+16 solar_panels, Done. (31.0ms) Inference, (2.2ms) NMS
+23 solar_panels, Done. (26.6ms) Inference, (0.0ms) NMS
+125 solar_panels, Done. (28.6ms) Inference, (3.5ms) NMS
+1 crack, 2 hotspots, 151 solar_panels, Done. (29.2ms) Inference, (4.0ms) NMS
+24 solar_panels, Done. (25.0ms) Inference, (5.1ms) NMS
+21 solar_panels, Done. (25.5ms) Inference, (0.0ms) NMS
+1 crack, 1 hotspot, 39 solar_panels, Done. (29.9ms) Inference, (0.0ms) NMS
+25 solar_panels, Done. (27.8ms) Inference, (0.0ms) NMS
+153 solar_panels, Done. (29.1ms) Inference, (4.0ms) NMS
+142 solar_panels, Done. (25.1ms) Inference, (0.0ms) NMS
+11 solar_panels, Done. (27.4ms) Inference, (3.9ms) NMS
+4 solar_panels, Done. (34.4ms) Inference, (2.0ms) NMS
+9 solar_panels, Done. (35.3ms) Inference, (0.0ms) NMS
+16 solar_panels, Done. (29.0ms) Inference, (2.6ms) NMS
+184 solar_panels, Done. (27.4ms) Inference, (4.0ms) NMS
+18 solar_panels, Done. (34.0ms) Inference, (3.0ms) NMS
+86 solar_panels, Done. (25.4ms) Inference, (0.0ms) NMS
+16 solar_panels, Done. (22.1ms) Inference, (7.2ms) NMS
+23 solar_panels, Done. (27.6ms) Inference, (3.4ms) NMS
+13 solar_panels, Done. (29.8ms) Inference, (2.0ms) NMS
+7 solar_panels, Done. (29.0ms) Inference, (2.1ms) NMS
+19 solar_panels, Done. (30.4ms) Inference, (3.0ms) NMS
+84 solar_panels, Done. (28.9ms) Inference, (0.0ms) NMS
+15 solar_panels, Done. (26.2ms) Inference, (3.0ms) NMS
+112 solar_panels, Done. (27.1ms) Inference, (2.0ms) NMS
+34 solar_panels, Done. (26.6ms) Inference, (2.4ms) NMS
+166 solar_panels, Done. (22.7ms) Inference, (5.3ms) NMS
+117 solar_panels, Done. (26.4ms) Inference, (1.5ms) NMS
+108 solar_panels, Done. (26.2ms) Inference, (2.0ms) NMS
+8 solar_panels, Done. (26.4ms) Inference, (3.0ms) NMS
+4 solar_panels, Done. (28.6ms) Inference, (1.0ms) NMS
+32 solar_panels, Done. (31.3ms) Inference, (2.0ms) NMS
+56 solar_panels, Done. (26.9ms) Inference, (1.8ms) NMS
+1 crack, 1 hotspot, 24 solar_panels, Done. (23.1ms) Inference, (5.3ms) NMS
+8 solar_panels, Done. (26.7ms) Inference, (2.0ms) NMS
+4 solar_panels, Done. (30.0ms) Inference, (3.1ms) NMS
+24 solar_panels, Done. (25.9ms) Inference, (1.4ms) NMS
+1 crack, 161 solar_panels, Done. (26.7ms) Inference, (2.2ms) NMS
+181 solar_panels, Done. (26.5ms) Inference, (2.8ms) NMS
+8 solar_panels, Done. (26.1ms) Inference, (2.0ms) NMS
+25 solar_panels, Done. (28.0ms) Inference, (0.0ms) NMS
+1 crack, 186 solar_panels, Done. (26.2ms) Inference, (4.7ms) NMS
+156 solar_panels, Done. (26.8ms) Inference, (3.4ms) NMS
+8 solar_panels, Done. (26.8ms) Inference, (2.0ms) NMS
+7 solar_panels, Done. (27.4ms) Inference, (2.0ms) NMS
+109 solar_panels, Done. (26.1ms) Inference, (2.9ms) NMS
+105 solar_panels, Done. (26.7ms) Inference, (1.9ms) NMS
+68 solar_panels, Done. (20.6ms) Inference, (9.4ms) NMS
+84 solar_panels, Done. (26.2ms) Inference, (2.2ms) NMS
+8 solar_panels, Done. (33.8ms) Inference, (2.8ms) NMS
+92 solar_panels, Done. (34.2ms) Inference, (2.0ms) NMS
+25 solar_panels, Done. (34.4ms) Inference, (1.8ms) NMS
+25 solar_panels, Done. (41.2ms) Inference, (2.3ms) NMS
+148 solar_panels, Done. (39.3ms) Inference, (2.0ms) NMS
+15 solar_panels, Done. (31.0ms) Inference, (6.3ms) NMS
+165 solar_panels, Done. (34.7ms) Inference, (2.1ms) NMS
+112 solar_panels, Done. (40.3ms) Inference, (3.0ms) NMS
+1 crack, 36 solar_panels, Done. (37.7ms) Inference, (2.0ms) NMS
+26 solar_panels, Done. (35.2ms) Inference, (7.3ms) NMS
+128 solar_panels, Done. (32.8ms) Inference, (7.9ms) NMS
+45 solar_panels, Done. (43.1ms) Inference, (0.0ms) NMS
+23 solar_panels, Done. (40.3ms) Inference, (3.2ms) NMS
+8 solar_panels, Done. (38.3ms) Inference, (4.2ms) NMS
+1 hotspot, 34 solar_panels, Done. (42.0ms) Inference, (0.0ms) NMS
+14 solar_panels, Done. (42.7ms) Inference, (0.0ms) NMS
+1 hotspot, 135 solar_panels, Done. (36.9ms) Inference, (0.0ms) NMS
+80 solar_panels, Done. (41.2ms) Inference, (1.4ms) NMS
+9 solar_panels, Done. (38.4ms) Inference, (2.0ms) NMS
+174 solar_panels, Done. (43.0ms) Inference, (3.3ms) NMS
+161 solar_panels, Done. (38.4ms) Inference, (2.0ms) NMS
+10 solar_panels, Done. (39.1ms) Inference, (2.0ms) NMS
+112 solar_panels, Done. (37.2ms) Inference, (3.1ms) NMS
+6 solar_panels, Done. (37.9ms) Inference, (3.0ms) NMS
+122 solar_panels, Done. (37.6ms) Inference, (3.4ms) NMS
+7 solar_panels, Done. (42.1ms) Inference, (1.2ms) NMS
+8 solar_panels, Done. (38.2ms) Inference, (6.3ms) NMS
+24 solar_panels, Done. (38.0ms) Inference, (5.2ms) NMS
+107 solar_panels, Done. (37.8ms) Inference, (3.9ms) NMS
+175 solar_panels, Done. (40.4ms) Inference, (1.3ms) NMS
+157 solar_panels, Done. (41.9ms) Inference, (7.0ms) NMS
+27 solar_panels, Done. (46.3ms) Inference, (5.6ms) NMS
+4 solar_panels, Done. (47.5ms) Inference, (1.3ms) NMS
+169 solar_panels, Done. (46.6ms) Inference, (0.0ms) NMS
+14 solar_panels, Done. (40.4ms) Inference, (4.0ms) NMS
+9 solar_panels, Done. (49.0ms) Inference, (5.9ms) NMS
+24 solar_panels, Done. (42.9ms) Inference, (2.9ms) NMS
+13 solar_panels, Done. (37.0ms) Inference, (6.3ms) NMS
+1 crack, 40 solar_panels, Done. (39.6ms) Inference, (5.4ms) NMS
+133 solar_panels, Done. (39.2ms) Inference, (3.8ms) NMS
+152 solar_panels, Done. (39.5ms) Inference, (3.3ms) NMS
+162 solar_panels, Done. (38.9ms) Inference, (4.0ms) NMS
+19 solar_panels, Done. (36.9ms) Inference, (5.2ms) NMS
+184 solar_panels, Done. (39.8ms) Inference, (4.2ms) NMS
+15 solar_panels, Done. (39.9ms) Inference, (2.2ms) NMS
+65 solar_panels, Done. (39.3ms) Inference, (2.8ms) NMS
+10 solar_panels, Done. (39.0ms) Inference, (1.9ms) NMS
+1 crack, 1 hotspot, 105 solar_panels, Done. (41.1ms) Inference, (0.0ms) NMS
+82 solar_panels, Done. (38.9ms) Inference, (3.0ms) NMS
+14 solar_panels, Done. (35.0ms) Inference, (5.6ms) NMS
+1 crack, 26 solar_panels, Done. (38.8ms) Inference, (3.0ms) NMS
+171 solar_panels, Done. (39.5ms) Inference, (3.0ms) NMS
+25 solar_panels, Done. (39.4ms) Inference, (2.8ms) NMS
+17 solar_panels, Done. (39.7ms) Inference, (3.0ms) NMS
+16 solar_panels, Done. (39.6ms) Inference, (2.5ms) NMS
+23 solar_panels, Done. (40.4ms) Inference, (4.4ms) NMS
+8 solar_panels, Done. (31.7ms) Inference, (2.0ms) NMS
+30 solar_panels, Done. (31.5ms) Inference, (2.0ms) NMS
+88 solar_panels, Done. (32.0ms) Inference, (2.7ms) NMS
+169 solar_panels, Done. (31.0ms) Inference, (3.6ms) NMS
+152 solar_panels, Done. (34.3ms) Inference, (3.0ms) NMS
+14 solar_panels, Done. (30.5ms) Inference, (2.0ms) NMS
+14 solar_panels, Done. (32.7ms) Inference, (2.0ms) NMS
+1 crack, 183 solar_panels, Done. (31.1ms) Inference, (2.3ms) NMS
+12 solar_panels, Done. (27.8ms) Inference, (2.0ms) NMS
+1 crack, 40 solar_panels, Done. (26.4ms) Inference, (3.3ms) NMS
+8 solar_panels, Done. (27.3ms) Inference, (2.7ms) NMS
+16 solar_panels, Done. (27.1ms) Inference, (3.0ms) NMS
+165 solar_panels, Done. (27.2ms) Inference, (2.7ms) NMS
+10 solar_panels, Done. (27.6ms) Inference, (0.7ms) NMS
+66 solar_panels, Done. (29.7ms) Inference, (3.0ms) NMS
+1 crack, 36 solar_panels, Done. (23.5ms) Inference, (7.3ms) NMS
+9 solar_panels, Done. (26.2ms) Inference, (3.7ms) NMS
+78 solar_panels, Done. (27.9ms) Inference, (2.0ms) NMS
+122 solar_panels, Done. (27.5ms) Inference, (2.0ms) NMS
+30 solar_panels, Done. (27.5ms) Inference, (2.9ms) NMS
+38 solar_panels, Done. (28.1ms) Inference, (2.0ms) NMS
+24 solar_panels, Done. (23.6ms) Inference, (6.3ms) NMS
+179 solar_panels, Done. (27.5ms) Inference, (3.4ms) NMS
+164 solar_panels, Done. (30.4ms) Inference, (2.2ms) NMS
+10 solar_panels, Done. (34.7ms) Inference, (2.3ms) NMS
+7 solar_panels, Done. (33.4ms) Inference, (0.0ms) NMS
+1 crack, 7 solar_panels, Done. (34.4ms) Inference, (2.8ms) NMS
+84 solar_panels, Done. (36.2ms) Inference, (2.0ms) NMS
+12 solar_panels, Done. (28.2ms) Inference, (3.2ms) NMS
+8 solar_panels, Done. (28.0ms) Inference, (2.5ms) NMS
+8 solar_panels, Done. (25.5ms) Inference, (4.8ms) NMS
+10 solar_panels, Done. (28.1ms) Inference, (3.5ms) NMS
+93 solar_panels, Done. (28.2ms) Inference, (2.4ms) NMS
+12 solar_panels, Done. (35.1ms) Inference, (2.3ms) NMS
+9 solar_panels, Done. (27.8ms) Inference, (3.7ms) NMS
+137 solar_panels, Done. (27.4ms) Inference, (3.3ms) NMS
+149 solar_panels, Done. (28.0ms) Inference, (2.0ms) NMS
+13 solar_panels, Done. (27.3ms) Inference, (4.1ms) NMS
+148 solar_panels, Done. (32.2ms) Inference, (1.3ms) NMS
+11 solar_panels, Done. (28.3ms) Inference, (2.1ms) NMS
+11 solar_panels, Done. (28.2ms) Inference, (2.1ms) NMS
+91 solar_panels, Done. (27.3ms) Inference, (3.2ms) NMS
+27 solar_panels, Done. (28.0ms) Inference, (2.8ms) NMS
+10 solar_panels, Done. (41.6ms) Inference, (2.2ms) NMS
+Done. (86.754s)
+
+$ D:\PVBase26_20261025_v1\.venv\Scripts\python.exe detect.py --weights D:\PVBase26_20261025_v1\app\prb\runs\train\pv\weights\best.pt --source D:\PVBase26_20261025_v1\app\outputs\test_IR_gray --img-size 1280 --conf-thres 0.05 --iou-thres 0.45 --save-txt --save-conf --nosave --no-trace --device 0 --project D:\PVBase26_20261025_v1\app\outputs\detect --name test_IR --exist-ok
+Namespace(weights=['D:\\PVBase26_20261025_v1\\app\\prb\\runs\\train\\pv\\weights\\best.pt'], source='D:\\PVBase26_20261025_v1\\app\\outputs\\test_IR_gray', img_size=1280, conf_thres=0.05, iou_thres=0.45, device='0', view_img=False, save_txt=True, save_conf=True, nosave=True, classes=None, agnostic_nms=False, augment=False, update=False, project='D:\\PVBase26_20261025_v1\\app\\outputs\\detect', name='test_IR', exist_ok=True, no_trace=True)
+YOLOR  2026-10-25 torch 2.11.0+cu128 CUDA:0 (NVIDIA GeForce RTX 4060 Laptop GPU, 8187.5MB)
+
+Fusing layers... 
+Model Summary: 544 layers, 61246216 parameters, 0 gradients
+D:\PVBase26_20261025_v1\.venv\Lib\site-packages\torch\functional.py:505: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\TensorShape.cpp:4383.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+65 solar_panels, Done. (36.3ms) Inference, (62.3ms) NMS
+98 solar_panels, Done. (39.1ms) Inference, (3.0ms) NMS
+4 solar_panels, Done. (34.3ms) Inference, (3.0ms) NMS
+10 solar_panels, Done. (35.3ms) Inference, (2.0ms) NMS
+10 solar_panels, Done. (34.6ms) Inference, (2.0ms) NMS
+4 solar_panels, Done. (30.1ms) Inference, (9.1ms) NMS
+8 solar_panels, Done. (34.7ms) Inference, (3.6ms) NMS
+8 solar_panels, Done. (38.0ms) Inference, (1.8ms) NMS
+85 solar_panels, Done. (35.9ms) Inference, (2.0ms) NMS
+3 solar_panels, Done. (35.4ms) Inference, (2.4ms) NMS
+1 crack, 7 hotspots, 84 solar_panels, Done. (34.6ms) Inference, (3.0ms) NMS
+3 hotspots, 98 solar_panels, Done. (31.3ms) Inference, (0.0ms) NMS
+1 crack, 12 hotspots, 111 solar_panels, Done. (37.7ms) Inference, (2.2ms) NMS
+1 hotspot, 5 solar_panels, Done. (42.0ms) Inference, (2.0ms) NMS
+1 crack, 4 hotspots, 88 solar_panels, Done. (35.5ms) Inference, (3.6ms) NMS
+24 solar_panels, Done. (35.2ms) Inference, (2.0ms) NMS
+1 hotspot, 27 solar_panels, Done. (34.5ms) Inference, (2.0ms) NMS
+22 solar_panels, Done. (35.2ms) Inference, (3.9ms) NMS
+22 solar_panels, Done. (35.3ms) Inference, (2.5ms) NMS
+5 hotspots, 112 solar_panels, Done. (30.0ms) Inference, (8.8ms) NMS
+96 solar_panels, Done. (34.7ms) Inference, (2.0ms) NMS
+88 solar_panels, Done. (35.9ms) Inference, (3.0ms) NMS
+8 solar_panels, Done. (32.1ms) Inference, (4.7ms) NMS
+4 solar_panels, Done. (36.6ms) Inference, (2.3ms) NMS
+1 hotspot, 12 solar_panels, Done. (35.9ms) Inference, (2.0ms) NMS
+25 solar_panels, Done. (34.7ms) Inference, (2.3ms) NMS
+32 solar_panels, Done. (32.4ms) Inference, (6.1ms) NMS
+32 solar_panels, Done. (35.2ms) Inference, (3.5ms) NMS
+16 solar_panels, Done. (31.7ms) Inference, (4.8ms) NMS
+2 cracks, 8 hotspots, 89 solar_panels, Done. (36.7ms) Inference, (0.0ms) NMS
+1 hotspot, 32 solar_panels, Done. (35.6ms) Inference, (2.0ms) NMS
+1 hotspot, 32 solar_panels, Done. (31.7ms) Inference, (7.0ms) NMS
+12 solar_panels, Done. (34.8ms) Inference, (2.0ms) NMS
+1 hotspot, 13 solar_panels, Done. (34.6ms) Inference, (0.0ms) NMS
+2 solar_panels, Done. (36.9ms) Inference, (64.3ms) NMS
+2 solar_panels, Done. (38.8ms) Inference, (2.9ms) NMS
+15 solar_panels, Done. (35.5ms) Inference, (2.0ms) NMS
+4 solar_panels, Done. (37.3ms) Inference, (2.0ms) NMS
+8 solar_panels, Done. (31.6ms) Inference, (5.2ms) NMS
+20 solar_panels, Done. (29.7ms) Inference, (11.9ms) NMS
+78 solar_panels, Done. (34.5ms) Inference, (2.7ms) NMS
+56 solar_panels, Done. (35.0ms) Inference, (2.0ms) NMS
+1 hotspot, 23 solar_panels, Done. (34.2ms) Inference, (2.1ms) NMS
+1 crack, 10 hotspots, 105 solar_panels, Done. (36.0ms) Inference, (2.5ms) NMS
+2 solar_panels, Done. (34.5ms) Inference, (0.0ms) NMS
+1 crack, 5 hotspots, 91 solar_panels, Done. (32.3ms) Inference, (0.0ms) NMS
+1 hotspot, 12 solar_panels, Done. (36.6ms) Inference, (4.8ms) NMS
+6 solar_panels, Done. (34.3ms) Inference, (2.8ms) NMS
+1 hotspot, 24 solar_panels, Done. (34.9ms) Inference, (0.9ms) NMS
+6 solar_panels, Done. (34.4ms) Inference, (0.0ms) NMS
+12 solar_panels, Done. (34.9ms) Inference, (3.9ms) NMS
+2 solar_panels, Done. (34.7ms) Inference, (2.0ms) NMS
+8 hotspots, 100 solar_panels, Done. (41.4ms) Inference, (3.1ms) NMS
+42 solar_panels, Done. (34.8ms) Inference, (2.0ms) NMS
+1 hotspot, 9 solar_panels, Done. (34.3ms) Inference, (2.4ms) NMS
+26 solar_panels, Done. (35.0ms) Inference, (2.1ms) NMS
+5 solar_panels, Done. (35.8ms) Inference, (2.0ms) NMS
+3 solar_panels, Done. (35.5ms) Inference, (2.0ms) NMS
+9 solar_panels, Done. (41.1ms) Inference, (0.0ms) NMS
+1 hotspot, 2 solar_panels, Done. (33.1ms) Inference, (4.6ms) NMS
+1 hotspot, 1 solar_panel, Done. (37.7ms) Inference, (1.0ms) NMS
+21 solar_panels, Done. (35.6ms) Inference, (2.0ms) NMS
+3 hotspots, 112 solar_panels, Done. (34.5ms) Inference, (3.6ms) NMS
+1 hotspot, 4 solar_panels, Done. (34.9ms) Inference, (0.0ms) NMS
+3 hotspots, 91 solar_panels, Done. (37.6ms) Inference, (2.0ms) NMS
+16 solar_panels, Done. (30.9ms) Inference, (10.3ms) NMS
+32 solar_panels, Done. (34.6ms) Inference, (2.4ms) NMS
+4 hotspots, 105 solar_panels, Done. (29.9ms) Inference, (0.0ms) NMS
+6 hotspots, 101 solar_panels, Done. (34.3ms) Inference, (4.3ms) NMS
+8 solar_panels, Done. (35.3ms) Inference, (0.0ms) NMS
+19 solar_panels, Done. (35.6ms) Inference, (0.0ms) NMS
+10 solar_panels, Done. (35.5ms) Inference, (1.7ms) NMS
+6 solar_panels, Done. (35.2ms) Inference, (2.0ms) NMS
+1 crack, 11 hotspots, 96 solar_panels, Done. (35.4ms) Inference, (0.0ms) NMS
+20 solar_panels, Done. (36.3ms) Inference, (2.3ms) NMS
+13 solar_panels, Done. (35.8ms) Inference, (1.3ms) NMS
+56 solar_panels, Done. (27.5ms) Inference, (0.0ms) NMS
+1 crack, 1 hotspot, 12 solar_panels, Done. (35.7ms) Inference, (1.0ms) NMS
+8 solar_panels, Done. (34.7ms) Inference, (3.8ms) NMS
+78 solar_panels, Done. (34.3ms) Inference, (2.0ms) NMS
+4 solar_panels, Done. (36.2ms) Inference, (2.0ms) NMS
+6 hotspots, 92 solar_panels, Done. (34.7ms) Inference, (2.0ms) NMS
+1 crack, 2 hotspots, 91 solar_panels, Done. (39.5ms) Inference, (3.3ms) NMS
+13 solar_panels, Done. (33.9ms) Inference, (0.0ms) NMS
+8 solar_panels, Done. (38.1ms) Inference, (1.8ms) NMS
+10 solar_panels, Done. (36.1ms) Inference, (1.9ms) NMS
+8 solar_panels, Done. (34.6ms) Inference, (2.5ms) NMS
+3 hotspots, 91 solar_panels, Done. (34.7ms) Inference, (3.5ms) NMS
+5 solar_panels, Done. (39.9ms) Inference, (3.0ms) NMS
+1 hotspot, 27 solar_panels, Done. (38.4ms) Inference, (2.7ms) NMS
+1 hotspot, 52 solar_panels, Done. (38.2ms) Inference, (2.0ms) NMS
+1 crack, 8 hotspots, 112 solar_panels, Done. (34.6ms) Inference, (3.2ms) NMS
+2 cracks, 9 hotspots, 110 solar_panels, Done. (36.2ms) Inference, (3.0ms) NMS
+2 cracks, 84 solar_panels, Done. (34.4ms) Inference, (2.5ms) NMS
+4 solar_panels, Done. (30.4ms) Inference, (7.3ms) NMS
+2 cracks, 5 hotspots, 51 solar_panels, Done. (35.2ms) Inference, (0.0ms) NMS
+2 hotspots, 92 solar_panels, Done. (33.6ms) Inference, (0.0ms) NMS
+1 crack, 1 hotspot, 61 solar_panels, Done. (34.7ms) Inference, (2.7ms) NMS
+11 solar_panels, Done. (37.5ms) Inference, (4.2ms) NMS
+29 solar_panels, Done. (34.3ms) Inference, (3.0ms) NMS
+8 solar_panels, Done. (34.4ms) Inference, (0.0ms) NMS
+32 solar_panels, Done. (36.6ms) Inference, (2.0ms) NMS
+8 solar_panels, Done. (34.6ms) Inference, (3.0ms) NMS
+28 solar_panels, Done. (35.1ms) Inference, (4.6ms) NMS
+3 hotspots, 98 solar_panels, Done. (35.8ms) Inference, (2.0ms) NMS
+4 solar_panels, Done. (35.9ms) Inference, (0.0ms) NMS
+16 solar_panels, Done. (37.6ms) Inference, (3.0ms) NMS
+21 solar_panels, Done. (34.9ms) Inference, (3.2ms) NMS
+1 crack, 1 hotspot, 52 solar_panels, Done. (35.1ms) Inference, (0.8ms) NMS
+4 solar_panels, Done. (35.1ms) Inference, (0.0ms) NMS
+93 solar_panels, Done. (34.0ms) Inference, (0.0ms) NMS
+12 solar_panels, Done. (36.2ms) Inference, (2.1ms) NMS
+32 solar_panels, Done. (34.9ms) Inference, (2.5ms) NMS
+4 solar_panels, Done. (34.5ms) Inference, (2.6ms) NMS
+24 solar_panels, Done. (35.0ms) Inference, (2.0ms) NMS
+1 hotspot, 32 solar_panels, Done. (35.8ms) Inference, (2.0ms) NMS
+3 solar_panels, Done. (30.1ms) Inference, (9.5ms) NMS
+3 solar_panels, Done. (30.8ms) Inference, (0.0ms) NMS
+1 crack, 5 hotspots, 89 solar_panels, Done. (36.2ms) Inference, (2.0ms) NMS
+1 hotspot, 60 solar_panels, Done. (36.1ms) Inference, (4.4ms) NMS
+1 hotspot, 32 solar_panels, Done. (35.3ms) Inference, (2.0ms) NMS
+1 hotspot, 86 solar_panels, Done. (34.6ms) Inference, (2.1ms) NMS
+24 solar_panels, Done. (34.6ms) Inference, (2.1ms) NMS
+6 solar_panels, Done. (32.4ms) Inference, (6.9ms) NMS
+3 solar_panels, Done. (35.0ms) Inference, (2.0ms) NMS
+10 hotspots, 96 solar_panels, Done. (34.8ms) Inference, (2.2ms) NMS
+28 solar_panels, Done. (36.0ms) Inference, (4.6ms) NMS
+3 hotspots, 54 solar_panels, Done. (35.0ms) Inference, (0.0ms) NMS
+69 solar_panels, Done. (34.4ms) Inference, (1.9ms) NMS
+4 solar_panels, Done. (35.7ms) Inference, (2.0ms) NMS
+5 hotspots, 91 solar_panels, Done. (35.6ms) Inference, (1.5ms) NMS
+65 solar_panels, Done. (34.9ms) Inference, (2.0ms) NMS
+2 hotspots, 32 solar_panels, Done. (34.1ms) Inference, (4.0ms) NMS
+3 solar_panels, Done. (35.1ms) Inference, (4.3ms) NMS
+4 solar_panels, Done. (33.7ms) Inference, (8.2ms) NMS
+8 solar_panels, Done. (34.8ms) Inference, (2.0ms) NMS
+4 solar_panels, Done. (35.3ms) Inference, (3.0ms) NMS
+3 hotspots, 99 solar_panels, Done. (35.3ms) Inference, (2.0ms) NMS
+3 solar_panels, Done. (33.3ms) Inference, (3.8ms) NMS
+3 hotspots, 91 solar_panels, Done. (35.7ms) Inference, (3.5ms) NMS
+8 solar_panels, Done. (34.6ms) Inference, (2.0ms) NMS
+1 hotspot, 4 solar_panels, Done. (31.7ms) Inference, (12.2ms) NMS
+11 solar_panels, Done. (34.6ms) Inference, (2.7ms) NMS
+18 solar_panels, Done. (34.8ms) Inference, (0.0ms) NMS
+1 hotspot, 4 solar_panels, Done. (35.1ms) Inference, (2.0ms) NMS
+7 hotspots, 74 solar_panels, Done. (32.7ms) Inference, (0.0ms) NMS
+2 hotspots, 7 solar_panels, Done. (34.6ms) Inference, (2.0ms) NMS
+2 hotspots, 88 solar_panels, Done. (36.0ms) Inference, (0.0ms) NMS
+2 hotspots, 56 solar_panels, Done. (34.1ms) Inference, (0.0ms) NMS
+1 hotspot, 51 solar_panels, Done. (37.4ms) Inference, (2.7ms) NMS
+4 hotspots, 89 solar_panels, Done. (34.9ms) Inference, (3.0ms) NMS
+11 solar_panels, Done. (34.6ms) Inference, (2.8ms) NMS
+2 solar_panels, Done. (34.4ms) Inference, (5.4ms) NMS
+1 hotspot, 65 solar_panels, Done. (30.1ms) Inference, (0.0ms) NMS
+4 solar_panels, Done. (32.6ms) Inference, (4.0ms) NMS
+5 hotspots, 102 solar_panels, Done. (35.1ms) Inference, (5.2ms) NMS
+43 solar_panels, Done. (34.4ms) Inference, (2.7ms) NMS
+4 solar_panels, Done. (35.2ms) Inference, (2.0ms) NMS
+1 hotspot, 4 solar_panels, Done. (31.6ms) Inference, (10.4ms) NMS
+3 hotspots, 94 solar_panels, Done. (35.7ms) Inference, (1.4ms) NMS
+1 crack, 8 hotspots, 97 solar_panels, Done. (38.4ms) Inference, (2.0ms) NMS
+2 hotspots, 32 solar_panels, Done. (34.4ms) Inference, (2.6ms) NMS
+1 hotspot, 32 solar_panels, Done. (36.2ms) Inference, (3.9ms) NMS
+1 solar_panel, Done. (37.0ms) Inference, (1.5ms) NMS
+2 hotspots, 98 solar_panels, Done. (35.1ms) Inference, (3.0ms) NMS
+3 hotspots, 76 solar_panels, Done. (33.1ms) Inference, (6.3ms) NMS
+5 solar_panels, Done. (40.9ms) Inference, (0.0ms) NMS
+3 hotspots, 103 solar_panels, Done. (32.8ms) Inference, (0.0ms) NMS
+9 solar_panels, Done. (35.2ms) Inference, (1.0ms) NMS
+1 crack, 3 hotspots, 51 solar_panels, Done. (35.7ms) Inference, (3.1ms) NMS
+8 solar_panels, Done. (31.7ms) Inference, (6.1ms) NMS
+1 hotspot, 24 solar_panels, Done. (35.1ms) Inference, (1.0ms) NMS
+21 solar_panels, Done. (31.3ms) Inference, (6.5ms) NMS
+86 solar_panels, Done. (29.9ms) Inference, (0.0ms) NMS
+1 crack, 4 hotspots, 102 solar_panels, Done. (29.9ms) Inference, (7.3ms) NMS
+80 solar_panels, Done. (34.1ms) Inference, (2.0ms) NMS
+8 solar_panels, Done. (34.2ms) Inference, (2.1ms) NMS
+28 solar_panels, Done. (30.8ms) Inference, (0.0ms) NMS
+41 solar_panels, Done. (34.0ms) Inference, (0.0ms) NMS
+104 solar_panels, Done. (34.3ms) Inference, (1.0ms) NMS
+1 hotspot, 32 solar_panels, Done. (34.2ms) Inference, (2.2ms) NMS
+86 solar_panels, Done. (34.1ms) Inference, (0.0ms) NMS
+1 crack, 2 hotspots, 70 solar_panels, Done. (34.5ms) Inference, (1.0ms) NMS
+1 hotspot, 6 solar_panels, Done. (34.3ms) Inference, (2.1ms) NMS
+27 solar_panels, Done. (34.1ms) Inference, (1.0ms) NMS
+26 solar_panels, Done. (35.1ms) Inference, (1.0ms) NMS
+3 solar_panels, Done. (34.2ms) Inference, (2.2ms) NMS
+6 cracks, 8 hotspots, 89 solar_panels, Done. (34.6ms) Inference, (0.0ms) NMS
+4 cracks, 4 hotspots, 86 solar_panels, Done. (35.0ms) Inference, (1.0ms) NMS
+6 solar_panels, Done. (35.9ms) Inference, (0.0ms) NMS
+40 solar_panels, Done. (35.2ms) Inference, (1.0ms) NMS
+1 hotspot, 32 solar_panels, Done. (34.7ms) Inference, (1.5ms) NMS
+8 solar_panels, Done. (31.2ms) Inference, (4.3ms) NMS
+1 hotspot, 28 solar_panels, Done. (34.5ms) Inference, (0.0ms) NMS
+1 hotspot, 9 solar_panels, Done. (32.3ms) Inference, (3.7ms) NMS
+16 solar_panels, Done. (34.4ms) Inference, (1.2ms) NMS
+2 hotspots, 91 solar_panels, Done. (29.4ms) Inference, (7.4ms) NMS
+8 solar_panels, Done. (35.6ms) Inference, (1.0ms) NMS
+2 hotspots, 69 solar_panels, Done. (34.6ms) Inference, (2.1ms) NMS
+24 solar_panels, Done. (34.9ms) Inference, (2.0ms) NMS
+11 hotspots, 109 solar_panels, Done. (34.9ms) Inference, (1.5ms) NMS
+23 solar_panels, Done. (34.8ms) Inference, (2.0ms) NMS
+2 solar_panels, Done. (31.6ms) Inference, (0.0ms) NMS
+20 solar_panels, Done. (34.7ms) Inference, (1.0ms) NMS
+2 hotspots, 6 solar_panels, Done. (35.1ms) Inference, (1.0ms) NMS
+6 solar_panels, Done. (34.5ms) Inference, (2.0ms) NMS
+1 crack, 2 hotspots, 26 solar_panels, Done. (34.8ms) Inference, (2.0ms) NMS
+7 solar_panels, Done. (34.6ms) Inference, (2.0ms) NMS
+8 solar_panels, Done. (33.5ms) Inference, (0.0ms) NMS
+8 solar_panels, Done. (34.3ms) Inference, (2.0ms) NMS
+7 hotspots, 96 solar_panels, Done. (35.2ms) Inference, (1.2ms) NMS
+16 solar_panels, Done. (32.8ms) Inference, (0.0ms) NMS
+5 solar_panels, Done. (33.2ms) Inference, (0.0ms) NMS
+15 solar_panels, Done. (34.9ms) Inference, (1.0ms) NMS
+8 solar_panels, Done. (35.0ms) Inference, (0.0ms) NMS
+1 crack, 6 hotspots, 103 solar_panels, Done. (35.4ms) Inference, (0.0ms) NMS
+1 hotspot, 9 solar_panels, Done. (34.1ms) Inference, (2.0ms) NMS
+1 crack, 2 hotspots, 60 solar_panels, Done. (34.1ms) Inference, (2.7ms) NMS
+1 crack, 10 hotspots, 97 solar_panels, Done. (35.3ms) Inference, (0.6ms) NMS
+82 solar_panels, Done. (34.4ms) Inference, (0.0ms) NMS
+1 hotspot, 76 solar_panels, Done. (34.7ms) Inference, (2.0ms) NMS
+2 hotspots, 96 solar_panels, Done. (34.5ms) Inference, (3.3ms) NMS
+2 hotspots, 104 solar_panels, Done. (35.5ms) Inference, (2.1ms) NMS
+2 hotspots, 91 solar_panels, Done. (35.8ms) Inference, (3.1ms) NMS
+3 hotspots, 5 solar_panels, Done. (35.0ms) Inference, (4.0ms) NMS
+4 solar_panels, Done. (36.2ms) Inference, (6.9ms) NMS
+2 hotspots, 85 solar_panels, Done. (34.7ms) Inference, (3.3ms) NMS
+4 hotspots, 91 solar_panels, Done. (40.1ms) Inference, (4.2ms) NMS
+1 crack, 5 hotspots, 92 solar_panels, Done. (34.4ms) Inference, (2.0ms) NMS
+5 hotspots, 97 solar_panels, Done. (37.3ms) Inference, (2.5ms) NMS
+1 hotspot, 28 solar_panels, Done. (30.7ms) Inference, (5.5ms) NMS
+18 solar_panels, Done. (36.7ms) Inference, (3.1ms) NMS
+2 hotspots, 67 solar_panels, Done. (36.9ms) Inference, (0.0ms) NMS
+1 crack, 1 hotspot, 83 solar_panels, Done. (41.3ms) Inference, (2.0ms) NMS
+1 hotspot, 1 solar_panel, Done. (39.7ms) Inference, (0.0ms) NMS
+3 solar_panels, Done. (33.9ms) Inference, (4.3ms) NMS
+20 solar_panels, Done. (38.7ms) Inference, (1.0ms) NMS
+1 hotspot, 26 solar_panels, Done. (35.7ms) Inference, (2.0ms) NMS
+10 solar_panels, Done. (35.2ms) Inference, (0.0ms) NMS
+18 solar_panels, Done. (37.0ms) Inference, (0.0ms) NMS
+7 hotspots, 89 solar_panels, Done. (35.2ms) Inference, (1.0ms) NMS
+37 solar_panels, Done. (35.4ms) Inference, (2.4ms) NMS
+34 solar_panels, Done. (34.7ms) Inference, (3.2ms) NMS
+6 solar_panels, Done. (34.9ms) Inference, (1.4ms) NMS
+6 solar_panels, Done. (35.4ms) Inference, (1.9ms) NMS
+1 hotspot, 84 solar_panels, Done. (34.1ms) Inference, (3.0ms) NMS
+1 crack, 6 hotspots, 90 solar_panels, Done. (33.2ms) Inference, (4.0ms) NMS
+5 solar_panels, Done. (35.3ms) Inference, (4.2ms) NMS
+32 solar_panels, Done. (31.7ms) Inference, (5.1ms) NMS
+17 solar_panels, Done. (36.3ms) Inference, (2.0ms) NMS
+8 solar_panels, Done. (35.4ms) Inference, (2.5ms) NMS
+4 hotspots, 86 solar_panels, Done. (33.0ms) Inference, (4.2ms) NMS
+75 solar_panels, Done. (34.6ms) Inference, (2.6ms) NMS
+8 solar_panels, Done. (35.5ms) Inference, (5.9ms) NMS
+68 solar_panels, Done. (35.7ms) Inference, (2.0ms) NMS
+70 solar_panels, Done. (32.0ms) Inference, (5.7ms) NMS
+2 hotspots, 58 solar_panels, Done. (35.1ms) Inference, (3.0ms) NMS
+3 cracks, 7 hotspots, 90 solar_panels, Done. (31.4ms) Inference, (5.7ms) NMS
+3 hotspots, 83 solar_panels, Done. (34.4ms) Inference, (2.5ms) NMS
+8 solar_panels, Done. (31.4ms) Inference, (5.0ms) NMS
+98 solar_panels, Done. (35.3ms) Inference, (3.0ms) NMS
+80 solar_panels, Done. (34.3ms) Inference, (2.5ms) NMS
+8 solar_panels, Done. (34.8ms) Inference, (2.0ms) NMS
+1 hotspot, 24 solar_panels, Done. (35.2ms) Inference, (2.4ms) NMS
+20 solar_panels, Done. (35.2ms) Inference, (3.1ms) NMS
+92 solar_panels, Done. (35.7ms) Inference, (2.2ms) NMS
+4 solar_panels, Done. (30.6ms) Inference, (0.0ms) NMS
+4 solar_panels, Done. (34.1ms) Inference, (0.0ms) NMS
+3 solar_panels, Done. (41.4ms) Inference, (2.3ms) NMS
+3 hotspots, 8 solar_panels, Done. (41.8ms) Inference, (2.0ms) NMS
+6 solar_panels, Done. (32.0ms) Inference, (6.2ms) NMS
+2 cracks, 5 hotspots, 88 solar_panels, Done. (39.8ms) Inference, (5.5ms) NMS
+2 solar_panels, Done. (34.9ms) Inference, (2.0ms) NMS
+1 hotspot, 24 solar_panels, Done. (35.5ms) Inference, (3.0ms) NMS
+1 crack, 3 hotspots, 77 solar_panels, Done. (40.9ms) Inference, (3.1ms) NMS
+10 solar_panels, Done. (34.7ms) Inference, (0.0ms) NMS
+8 solar_panels, Done. (37.0ms) Inference, (2.0ms) NMS
+2 hotspots, 12 solar_panels, Done. (35.2ms) Inference, (2.0ms) NMS
+1 hotspot, 32 solar_panels, Done. (29.4ms) Inference, (7.2ms) NMS
+1 crack, 3 hotspots, 98 solar_panels, Done. (34.0ms) Inference, (2.9ms) NMS
+2 hotspots, 55 solar_panels, Done. (38.7ms) Inference, (2.5ms) NMS
+15 solar_panels, Done. (36.4ms) Inference, (0.0ms) NMS
+88 solar_panels, Done. (36.1ms) Inference, (0.0ms) NMS
+3 hotspots, 66 solar_panels, Done. (35.8ms) Inference, (3.0ms) NMS
+12 solar_panels, Done. (34.8ms) Inference, (2.5ms) NMS
+19 solar_panels, Done. (32.9ms) Inference, (0.0ms) NMS
+4 hotspots, 98 solar_panels, Done. (35.8ms) Inference, (2.0ms) NMS
+16 solar_panels, Done. (34.8ms) Inference, (2.0ms) NMS
+6 solar_panels, Done. (40.9ms) Inference, (0.0ms) NMS
+3 hotspots, 76 solar_panels, Done. (35.7ms) Inference, (4.1ms) NMS
+10 solar_panels, Done. (37.4ms) Inference, (2.1ms) NMS
+1 hotspot, 32 solar_panels, Done. (37.6ms) Inference, (2.6ms) NMS
+98 solar_panels, Done. (37.6ms) Inference, (3.0ms) NMS
+4 hotspots, 113 solar_panels, Done. (37.1ms) Inference, (2.0ms) NMS
+2 hotspots, 53 solar_panels, Done. (37.2ms) Inference, (0.0ms) NMS
+4 solar_panels, Done. (41.1ms) Inference, (2.0ms) NMS
+2 hotspots, 32 solar_panels, Done. (39.0ms) Inference, (2.0ms) NMS
+4 hotspots, 99 solar_panels, Done. (39.4ms) Inference, (2.0ms) NMS
+2 hotspots, 58 solar_panels, Done. (45.8ms) Inference, (3.0ms) NMS
+25 solar_panels, Done. (40.5ms) Inference, (2.0ms) NMS
+5 hotspots, 121 solar_panels, Done. (40.2ms) Inference, (3.0ms) NMS
+1 hotspot, 3 solar_panels, Done. (41.3ms) Inference, (2.0ms) NMS
+18 solar_panels, Done. (41.6ms) Inference, (2.3ms) NMS
+9 solar_panels, Done. (40.9ms) Inference, (0.0ms) NMS
+16 solar_panels, Done. (34.9ms) Inference, (2.0ms) NMS
+19 solar_panels, Done. (32.7ms) Inference, (0.0ms) NMS
+2 solar_panels, Done. (35.4ms) Inference, (4.0ms) NMS
+5 solar_panels, Done. (35.5ms) Inference, (4.0ms) NMS
+2 cracks, 5 hotspots, 88 solar_panels, Done. (37.2ms) Inference, (2.6ms) NMS
+1 crack, 8 hotspots, 97 solar_panels, Done. (35.4ms) Inference, (2.5ms) NMS
+70 solar_panels, Done. (35.1ms) Inference, (2.3ms) NMS
+11 solar_panels, Done. (35.2ms) Inference, (2.7ms) NMS
+4 solar_panels, Done. (35.3ms) Inference, (2.6ms) NMS
+104 solar_panels, Done. (35.0ms) Inference, (2.0ms) NMS
+1 hotspot, 29 solar_panels, Done. (34.8ms) Inference, (2.4ms) NMS
+65 solar_panels, Done. (34.8ms) Inference, (2.3ms) NMS
+3 hotspots, 105 solar_panels, Done. (40.9ms) Inference, (2.2ms) NMS
+2 hotspots, 98 solar_panels, Done. (35.6ms) Inference, (2.0ms) NMS
+1 hotspot, 26 solar_panels, Done. (34.0ms) Inference, (0.0ms) NMS
+24 solar_panels, Done. (35.4ms) Inference, (1.0ms) NMS
+6 hotspots, 77 solar_panels, Done. (35.4ms) Inference, (0.5ms) NMS
+1 hotspot, 52 solar_panels, Done. (35.8ms) Inference, (1.4ms) NMS
+2 solar_panels, Done. (35.0ms) Inference, (4.5ms) NMS
+6 solar_panels, Done. (36.0ms) Inference, (2.0ms) NMS
+2 cracks, 3 hotspots, 89 solar_panels, Done. (34.8ms) Inference, (2.0ms) NMS
+1 hotspot, 65 solar_panels, Done. (35.2ms) Inference, (3.1ms) NMS
+1 crack, 2 hotspots, 49 solar_panels, Done. (35.0ms) Inference, (2.3ms) NMS
+6 hotspots, 105 solar_panels, Done. (34.8ms) Inference, (2.7ms) NMS
+8 solar_panels, Done. (33.3ms) Inference, (3.9ms) NMS
+1 crack, 3 hotspots, 104 solar_panels, Done. (38.7ms) Inference, (4.6ms) NMS
+2 hotspots, 7 solar_panels, Done. (40.7ms) Inference, (3.8ms) NMS
+22 solar_panels, Done. (40.2ms) Inference, (4.3ms) NMS
+32 solar_panels, Done. (40.3ms) Inference, (2.0ms) NMS
+3 hotspots, 105 solar_panels, Done. (40.1ms) Inference, (5.0ms) NMS
+3 hotspots, 116 solar_panels, Done. (39.8ms) Inference, (2.9ms) NMS
+32 solar_panels, Done. (41.0ms) Inference, (3.8ms) NMS
+3 hotspots, 100 solar_panels, Done. (42.4ms) Inference, (2.3ms) NMS
+8 solar_panels, Done. (43.3ms) Inference, (2.0ms) NMS
+4 solar_panels, Done. (43.2ms) Inference, (2.6ms) NMS
+10 solar_panels, Done. (42.5ms) Inference, (3.4ms) NMS
+1 hotspot, 32 solar_panels, Done. (34.8ms) Inference, (2.0ms) NMS
+1 hotspot, 7 solar_panels, Done. (35.0ms) Inference, (3.0ms) NMS
+5 hotspots, 91 solar_panels, Done. (35.1ms) Inference, (2.0ms) NMS
+40 solar_panels, Done. (35.6ms) Inference, (4.0ms) NMS
+16 solar_panels, Done. (34.8ms) Inference, (1.8ms) NMS
+1 hotspot, 32 solar_panels, Done. (35.6ms) Inference, (1.3ms) NMS
+1 hotspot, 86 solar_panels, Done. (35.0ms) Inference, (2.0ms) NMS
+12 solar_panels, Done. (36.6ms) Inference, (8.5ms) NMS
+10 solar_panels, Done. (35.1ms) Inference, (2.0ms) NMS
+4 solar_panels, Done. (35.2ms) Inference, (2.6ms) NMS
+11 hotspots, 113 solar_panels, Done. (36.7ms) Inference, (2.0ms) NMS
+68 solar_panels, Done. (37.5ms) Inference, (2.0ms) NMS
+20 solar_panels, Done. (34.9ms) Inference, (3.0ms) NMS
+1 hotspot, 32 solar_panels, Done. (35.2ms) Inference, (2.0ms) NMS
+2 hotspots, 75 solar_panels, Done. (34.4ms) Inference, (3.1ms) NMS
+8 solar_panels, Done. (35.5ms) Inference, (1.6ms) NMS
+7 hotspots, 55 solar_panels, Done. (35.3ms) Inference, (2.0ms) NMS
+1 crack, 2 hotspots, 79 solar_panels, Done. (34.6ms) Inference, (2.5ms) NMS
+1 hotspot, 90 solar_panels, Done. (31.6ms) Inference, (0.0ms) NMS
+15 solar_panels, Done. (35.1ms) Inference, (1.5ms) NMS
+15 solar_panels, Done. (34.5ms) Inference, (2.5ms) NMS
+12 solar_panels, Done. (36.5ms) Inference, (2.3ms) NMS
+1 hotspot, 32 solar_panels, Done. (34.1ms) Inference, (3.0ms) NMS
+88 solar_panels, Done. (42.8ms) Inference, (0.5ms) NMS
+8 solar_panels, Done. (37.5ms) Inference, (2.0ms) NMS
+6 solar_panels, Done. (33.2ms) Inference, (0.0ms) NMS
+6 solar_panels, Done. (35.5ms) Inference, (2.0ms) NMS
+3 solar_panels, Done. (34.3ms) Inference, (3.0ms) NMS
+16 solar_panels, Done. (35.7ms) Inference, (2.0ms) NMS
+2 solar_panels, Done. (34.5ms) Inference, (3.3ms) NMS
+2 hotspots, 7 solar_panels, Done. (33.3ms) Inference, (0.0ms) NMS
+1 hotspot, 35 solar_panels, Done. (33.2ms) Inference, (5.3ms) NMS
+2 hotspots, 56 solar_panels, Done. (35.3ms) Inference, (3.0ms) NMS
+3 solar_panels, Done. (34.2ms) Inference, (3.6ms) NMS
+2 solar_panels, Done. (38.4ms) Inference, (2.1ms) NMS
+1 hotspot, 67 solar_panels, Done. (35.4ms) Inference, (2.2ms) NMS
+1 crack, 11 hotspots, 103 solar_panels, Done. (35.4ms) Inference, (2.6ms) NMS
+4 solar_panels, Done. (35.8ms) Inference, (1.5ms) NMS
+41 solar_panels, Done. (38.3ms) Inference, (2.7ms) NMS
+1 hotspot, 8 solar_panels, Done. (35.0ms) Inference, (3.2ms) NMS
+7 hotspots, 103 solar_panels, Done. (35.3ms) Inference, (3.0ms) NMS
+1 hotspot, 32 solar_panels, Done. (35.2ms) Inference, (2.0ms) NMS
+1 hotspot, 84 solar_panels, Done. (34.4ms) Inference, (3.8ms) NMS
+1 hotspot, 91 solar_panels, Done. (30.4ms) Inference, (7.1ms) NMS
+12 solar_panels, Done. (39.0ms) Inference, (3.2ms) NMS
+3 solar_panels, Done. (37.0ms) Inference, (2.0ms) NMS
+1 hotspot, 9 solar_panels, Done. (34.2ms) Inference, (2.5ms) NMS
+1 crack, 2 hotspots, 93 solar_panels, Done. (34.8ms) Inference, (2.4ms) NMS
+1 hotspot, 2 solar_panels, Done. (38.4ms) Inference, (0.0ms) NMS
+2 solar_panels, Done. (36.2ms) Inference, (1.6ms) NMS
+1 hotspot, 3 solar_panels, Done. (39.8ms) Inference, (3.4ms) NMS
+6 solar_panels, Done. (36.3ms) Inference, (3.3ms) NMS
+3 hotspots, 113 solar_panels, Done. (40.0ms) Inference, (0.0ms) NMS
+4 hotspots, 105 solar_panels, Done. (35.0ms) Inference, (2.5ms) NMS
+8 solar_panels, Done. (35.1ms) Inference, (2.0ms) NMS
+1 crack, 3 hotspots, 99 solar_panels, Done. (34.8ms) Inference, (2.0ms) NMS
+10 solar_panels, Done. (34.7ms) Inference, (2.0ms) NMS
+70 solar_panels, Done. (35.2ms) Inference, (3.7ms) NMS
+24 solar_panels, Done. (33.9ms) Inference, (3.5ms) NMS
+1 solar_panel, Done. (35.7ms) Inference, (1.6ms) NMS
+1 crack, 9 hotspots, 60 solar_panels, Done. (35.8ms) Inference, (2.7ms) NMS
+2 hotspots, 85 solar_panels, Done. (35.1ms) Inference, (2.5ms) NMS
+1 hotspot, 84 solar_panels, Done. (36.1ms) Inference, (2.0ms) NMS
+1 crack, 13 hotspots, 104 solar_panels, Done. (35.4ms) Inference, (2.8ms) NMS
+21 solar_panels, Done. (36.3ms) Inference, (2.0ms) NMS
+1 hotspot, 28 solar_panels, Done. (39.4ms) Inference, (3.3ms) NMS
+1 crack, 6 hotspots, 102 solar_panels, Done. (34.6ms) Inference, (0.0ms) NMS
+24 solar_panels, Done. (33.8ms) Inference, (3.1ms) NMS
+7 solar_panels, Done. (35.1ms) Inference, (2.2ms) NMS
+8 solar_panels, Done. (39.7ms) Inference, (1.7ms) NMS
+24 solar_panels, Done. (42.1ms) Inference, (3.8ms) NMS
+20 solar_panels, Done. (32.5ms) Inference, (7.6ms) NMS
+1 hotspot, 1 solar_panel, Done. (35.9ms) Inference, (2.9ms) NMS
+2 solar_panels, Done. (36.3ms) Inference, (3.2ms) NMS
+16 solar_panels, Done. (35.8ms) Inference, (2.0ms) NMS
+8 solar_panels, Done. (34.3ms) Inference, (3.2ms) NMS
+3 hotspots, 11 solar_panels, Done. (35.1ms) Inference, (1.4ms) NMS
+92 solar_panels, Done. (36.8ms) Inference, (0.0ms) NMS
+1 crack, 1 hotspot, 27 solar_panels, Done. (40.0ms) Inference, (4.0ms) NMS
+1 hotspot, 32 solar_panels, Done. (34.8ms) Inference, (2.0ms) NMS
+6 solar_panels, Done. (37.7ms) Inference, (3.0ms) NMS
+10 solar_panels, Done. (34.9ms) Inference, (3.5ms) NMS
+1 hotspot, 91 solar_panels, Done. (36.9ms) Inference, (0.0ms) NMS
+1 hotspot, 32 solar_panels, Done. (35.1ms) Inference, (2.9ms) NMS
+4 solar_panels, Done. (30.6ms) Inference, (0.0ms) NMS
+1 hotspot, 85 solar_panels, Done. (40.8ms) Inference, (4.1ms) NMS
+68 solar_panels, Done. (40.1ms) Inference, (0.0ms) NMS
+8 solar_panels, Done. (34.6ms) Inference, (0.0ms) NMS
+65 solar_panels, Done. (40.0ms) Inference, (2.4ms) NMS
+4 solar_panels, Done. (35.9ms) Inference, (2.0ms) NMS
+85 solar_panels, Done. (34.5ms) Inference, (0.0ms) NMS
+68 solar_panels, Done. (34.4ms) Inference, (2.4ms) NMS
+3 solar_panels, Done. (38.2ms) Inference, (3.7ms) NMS
+6 solar_panels, Done. (35.1ms) Inference, (3.0ms) NMS
+32 solar_panels, Done. (35.5ms) Inference, (2.0ms) NMS
+5 hotspots, 91 solar_panels, Done. (36.5ms) Inference, (3.4ms) NMS
+1 hotspot, 27 solar_panels, Done. (33.0ms) Inference, (0.0ms) NMS
+1 hotspot, 24 solar_panels, Done. (39.6ms) Inference, (4.0ms) NMS
+16 solar_panels, Done. (35.1ms) Inference, (2.3ms) NMS
+11 solar_panels, Done. (37.5ms) Inference, (2.8ms) NMS
+8 solar_panels, Done. (34.5ms) Inference, (3.0ms) NMS
+1 hotspot, 32 solar_panels, Done. (35.9ms) Inference, (1.7ms) NMS
+78 solar_panels, Done. (34.5ms) Inference, (3.0ms) NMS
+68 solar_panels, Done. (33.1ms) Inference, (0.0ms) NMS
+8 solar_panels, Done. (32.3ms) Inference, (0.0ms) NMS
+27 solar_panels, Done. (41.5ms) Inference, (2.0ms) NMS
+3 solar_panels, Done. (35.3ms) Inference, (2.0ms) NMS
+13 hotspots, 86 solar_panels, Done. (35.0ms) Inference, (2.2ms) NMS
+6 solar_panels, Done. (28.0ms) Inference, (11.5ms) NMS
+1 hotspot, 6 solar_panels, Done. (35.2ms) Inference, (2.1ms) NMS
+5 solar_panels, Done. (32.9ms) Inference, (3.3ms) NMS
+3 solar_panels, Done. (33.6ms) Inference, (0.0ms) NMS
+5 solar_panels, Done. (33.0ms) Inference, (0.0ms) NMS
+3 solar_panels, Done. (36.3ms) Inference, (0.5ms) NMS
+16 solar_panels, Done. (38.0ms) Inference, (0.0ms) NMS
+1 hotspot, 27 solar_panels, Done. (35.2ms) Inference, (2.0ms) NMS
+1 hotspot, 24 solar_panels, Done. (40.1ms) Inference, (3.6ms) NMS
+4 solar_panels, Done. (35.7ms) Inference, (2.0ms) NMS
+2 hotspots, 128 solar_panels, Done. (31.4ms) Inference, (4.0ms) NMS
+6 solar_panels, Done. (35.1ms) Inference, (1.9ms) NMS
+3 solar_panels, Done. (35.6ms) Inference, (2.0ms) NMS
+4 solar_panels, Done. (34.3ms) Inference, (4.6ms) NMS
+1 crack, 2 hotspots, 85 solar_panels, Done. (34.5ms) Inference, (2.5ms) NMS
+98 solar_panels, Done. (34.8ms) Inference, (3.0ms) NMS
+1 hotspot, 12 solar_panels, Done. (37.3ms) Inference, (0.0ms) NMS
+6 solar_panels, Done. (34.9ms) Inference, (2.0ms) NMS
+28 solar_panels, Done. (35.7ms) Inference, (2.0ms) NMS
+74 solar_panels, Done. (39.8ms) Inference, (0.0ms) NMS
+104 solar_panels, Done. (34.5ms) Inference, (3.1ms) NMS
+11 solar_panels, Done. (34.8ms) Inference, (2.0ms) NMS
+32 solar_panels, Done. (35.1ms) Inference, (1.0ms) NMS
+1 hotspot, 1 solar_panel, Done. (35.2ms) Inference, (3.0ms) NMS
+52 solar_panels, Done. (36.4ms) Inference, (0.0ms) NMS
+12 solar_panels, Done. (32.4ms) Inference, (4.0ms) NMS
+92 solar_panels, Done. (35.3ms) Inference, (1.0ms) NMS
+4 hotspots, 90 solar_panels, Done. (34.2ms) Inference, (0.0ms) NMS
+5 hotspots, 84 solar_panels, Done. (34.7ms) Inference, (1.5ms) NMS
+6 solar_panels, Done. (34.4ms) Inference, (0.0ms) NMS
+12 solar_panels, Done. (34.3ms) Inference, (1.0ms) NMS
+74 solar_panels, Done. (35.7ms) Inference, (1.0ms) NMS
+29 solar_panels, Done. (34.6ms) Inference, (2.0ms) NMS
+79 solar_panels, Done. (34.5ms) Inference, (1.1ms) NMS
+1 hotspot, 98 solar_panels, Done. (38.4ms) Inference, (0.0ms) NMS
+52 solar_panels, Done. (34.3ms) Inference, (2.0ms) NMS
+32 solar_panels, Done. (42.5ms) Inference, (1.0ms) NMS
+1 crack, 2 hotspots, 72 solar_panels, Done. (34.3ms) Inference, (1.0ms) NMS
+1 hotspot, 10 solar_panels, Done. (34.9ms) Inference, (1.0ms) NMS
+2 solar_panels, Done. (35.2ms) Inference, (1.0ms) NMS
+4 hotspots, 98 solar_panels, Done. (34.1ms) Inference, (3.7ms) NMS
+2 hotspots, 84 solar_panels, Done. (35.0ms) Inference, (0.0ms) NMS
+4 solar_panels, Done. (33.4ms) Inference, (0.0ms) NMS
+6 solar_panels, Done. (32.5ms) Inference, (0.0ms) NMS
+2 solar_panels, Done. (34.5ms) Inference, (1.5ms) NMS
+1 crack, 4 hotspots, 83 solar_panels, Done. (34.5ms) Inference, (0.5ms) NMS
+3 solar_panels, Done. (31.7ms) Inference, (0.0ms) NMS
+2 cracks, 6 hotspots, 103 solar_panels, Done. (35.1ms) Inference, (0.8ms) NMS
+1 hotspot, 32 solar_panels, Done. (34.8ms) Inference, (1.0ms) NMS
+9 solar_panels, Done. (30.1ms) Inference, (0.0ms) NMS
+20 solar_panels, Done. (36.7ms) Inference, (0.0ms) NMS
+2 hotspots, 87 solar_panels, Done. (34.7ms) Inference, (1.0ms) NMS
+2 cracks, 9 hotspots, 110 solar_panels, Done. (34.6ms) Inference, (1.0ms) NMS
+1 hotspot, 2 solar_panels, Done. (34.5ms) Inference, (0.0ms) NMS
+1 hotspot, 4 solar_panels, Done. (35.0ms) Inference, (0.8ms) NMS
+16 solar_panels, Done. (30.0ms) Inference, (0.0ms) NMS
+11 solar_panels, Done. (32.6ms) Inference, (0.0ms) NMS
+3 solar_panels, Done. (35.9ms) Inference, (1.0ms) NMS
+4 solar_panels, Done. (34.6ms) Inference, (0.0ms) NMS
+8 solar_panels, Done. (33.9ms) Inference, (0.0ms) NMS
+4 solar_panels, Done. (39.8ms) Inference, (0.0ms) NMS
+4 solar_panels, Done. (34.7ms) Inference, (2.0ms) NMS
+32 solar_panels, Done. (36.4ms) Inference, (2.0ms) NMS
+1 hotspot, 32 solar_panels, Done. (38.8ms) Inference, (1.0ms) NMS
+86 solar_panels, Done. (35.3ms) Inference, (0.0ms) NMS
+3 hotspots, 68 solar_panels, Done. (34.9ms) Inference, (1.9ms) NMS
+4 cracks, 3 hotspots, 85 solar_panels, Done. (32.2ms) Inference, (0.0ms) NMS
+104 solar_panels, Done. (38.0ms) Inference, (0.0ms) NMS
+4 solar_panels, Done. (34.8ms) Inference, (2.0ms) NMS
+10 solar_panels, Done. (30.2ms) Inference, (6.1ms) NMS
+1 hotspot, 32 solar_panels, Done. (38.7ms) Inference, (0.0ms) NMS
+8 solar_panels, Done. (35.8ms) Inference, (1.0ms) NMS
+3 hotspots, 113 solar_panels, Done. (34.5ms) Inference, (2.4ms) NMS
+104 solar_panels, Done. (35.8ms) Inference, (0.0ms) NMS
+3 solar_panels, Done. (34.0ms) Inference, (0.0ms) NMS
+1 crack, 11 hotspots, 103 solar_panels, Done. (34.7ms) Inference, (2.0ms) NMS
+6 solar_panels, Done. (35.2ms) Inference, (2.0ms) NMS
+1 hotspot, 2 solar_panels, Done. (35.5ms) Inference, (2.1ms) NMS
+5 solar_panels, Done. (35.1ms) Inference, (2.5ms) NMS
+1 hotspot, 4 solar_panels, Done. (35.2ms) Inference, (2.4ms) NMS
+2 hotspots, 84 solar_panels, Done. (35.8ms) Inference, (2.2ms) NMS
+2 solar_panels, Done. (34.3ms) Inference, (0.0ms) NMS
+2 hotspots, 99 solar_panels, Done. (35.3ms) Inference, (4.2ms) NMS
+32 solar_panels, Done. (41.4ms) Inference, (2.0ms) NMS
+12 solar_panels, Done. (32.0ms) Inference, (7.8ms) NMS
+5 hotspots, 112 solar_panels, Done. (36.4ms) Inference, (5.6ms) NMS
+3 solar_panels, Done. (34.6ms) Inference, (2.0ms) NMS
+28 solar_panels, Done. (35.2ms) Inference, (2.0ms) NMS
+2 hotspots, 68 solar_panels, Done. (35.6ms) Inference, (5.2ms) NMS
+3 hotspots, 94 solar_panels, Done. (35.5ms) Inference, (1.0ms) NMS
+32 solar_panels, Done. (35.2ms) Inference, (2.0ms) NMS
+8 solar_panels, Done. (35.4ms) Inference, (3.3ms) NMS
+45 solar_panels, Done. (34.7ms) Inference, (2.1ms) NMS
+11 hotspots, 111 solar_panels, Done. (34.8ms) Inference, (4.2ms) NMS
+5 hotspots, 71 solar_panels, Done. (34.6ms) Inference, (3.1ms) NMS
+56 solar_panels, Done. (35.9ms) Inference, (2.6ms) NMS
+2 solar_panels, Done. (40.2ms) Inference, (2.6ms) NMS
+1 hotspot, 32 solar_panels, Done. (34.5ms) Inference, (4.8ms) NMS
+30 solar_panels, Done. (33.0ms) Inference, (5.7ms) NMS
+16 solar_panels, Done. (34.3ms) Inference, (6.0ms) NMS
+1 hotspot, 21 solar_panels, Done. (37.0ms) Inference, (3.0ms) NMS
+3 hotspots, 87 solar_panels, Done. (34.4ms) Inference, (5.4ms) NMS
+3 hotspots, 91 solar_panels, Done. (35.7ms) Inference, (5.5ms) NMS
+28 solar_panels, Done. (41.1ms) Inference, (4.0ms) NMS
+23 solar_panels, Done. (41.1ms) Inference, (3.9ms) NMS
+1 hotspot, 35 solar_panels, Done. (36.7ms) Inference, (3.0ms) NMS
+20 solar_panels, Done. (37.6ms) Inference, (2.7ms) NMS
+2 hotspots, 68 solar_panels, Done. (35.1ms) Inference, (4.0ms) NMS
+14 hotspots, 99 solar_panels, Done. (34.4ms) Inference, (3.9ms) NMS
+12 solar_panels, Done. (31.9ms) Inference, (7.6ms) NMS
+2 solar_panels, Done. (34.3ms) Inference, (2.9ms) NMS
+4 solar_panels, Done. (35.3ms) Inference, (2.1ms) NMS
+12 solar_panels, Done. (35.4ms) Inference, (3.3ms) NMS
+6 hotspots, 103 solar_panels, Done. (35.1ms) Inference, (3.6ms) NMS
+20 solar_panels, Done. (34.8ms) Inference, (1.9ms) NMS
+1 hotspot, 75 solar_panels, Done. (34.1ms) Inference, (4.2ms) NMS
+16 solar_panels, Done. (35.1ms) Inference, (2.5ms) NMS
+2 hotspots, 26 solar_panels, Done. (38.4ms) Inference, (0.0ms) NMS
+6 solar_panels, Done. (35.5ms) Inference, (3.5ms) NMS
+4 solar_panels, Done. (39.6ms) Inference, (0.0ms) NMS
+12 solar_panels, Done. (35.7ms) Inference, (3.5ms) NMS
+2 cracks, 5 hotspots, 90 solar_panels, Done. (34.7ms) Inference, (3.0ms) NMS
+11 solar_panels, Done. (31.5ms) Inference, (0.0ms) NMS
+98 solar_panels, Done. (35.3ms) Inference, (2.0ms) NMS
+1 hotspot, 27 solar_panels, Done. (44.4ms) Inference, (2.6ms) NMS
+11 hotspots, 97 solar_panels, Done. (35.4ms) Inference, (2.0ms) NMS
+66 solar_panels, Done. (35.7ms) Inference, (2.3ms) NMS
+1 crack, 4 hotspots, 52 solar_panels, Done. (34.1ms) Inference, (3.5ms) NMS
+2 hotspots, 7 solar_panels, Done. (35.2ms) Inference, (2.0ms) NMS
+2 solar_panels, Done. (35.9ms) Inference, (3.0ms) NMS
+1 crack, 2 hotspots, 28 solar_panels, Done. (32.7ms) Inference, (4.6ms) NMS
+30 solar_panels, Done. (35.2ms) Inference, (2.1ms) NMS
+1 hotspot, 32 solar_panels, Done. (34.7ms) Inference, (2.0ms) NMS
+3 solar_panels, Done. (36.0ms) Inference, (2.0ms) NMS
+3 solar_panels, Done. (34.3ms) Inference, (3.5ms) NMS
+31 solar_panels, Done. (35.1ms) Inference, (1.4ms) NMS
+9 hotspots, 97 solar_panels, Done. (35.3ms) Inference, (1.9ms) NMS
+17 hotspots, 102 solar_panels, Done. (37.5ms) Inference, (3.0ms) NMS
+8 solar_panels, Done. (35.3ms) Inference, (2.5ms) NMS
+27 solar_panels, Done. (32.5ms) Inference, (5.5ms) NMS
+4 hotspots, 90 solar_panels, Done. (34.3ms) Inference, (1.1ms) NMS
+1 crack, 2 hotspots, 68 solar_panels, Done. (35.1ms) Inference, (0.0ms) NMS
+3 solar_panels, Done. (36.1ms) Inference, (3.1ms) NMS
+1 hotspot, 4 solar_panels, Done. (35.0ms) Inference, (2.0ms) NMS
+86 solar_panels, Done. (35.3ms) Inference, (2.0ms) NMS
+1 crack, 4 hotspots, 79 solar_panels, Done. (35.6ms) Inference, (2.4ms) NMS
+68 solar_panels, Done. (35.9ms) Inference, (3.0ms) NMS
+86 solar_panels, Done. (35.0ms) Inference, (1.8ms) NMS
+4 solar_panels, Done. (34.2ms) Inference, (0.0ms) NMS
+3 hotspots, 72 solar_panels, Done. (35.4ms) Inference, (2.5ms) NMS
+21 solar_panels, Done. (35.9ms) Inference, (3.2ms) NMS
+20 solar_panels, Done. (39.4ms) Inference, (3.1ms) NMS
+5 hotspots, 92 solar_panels, Done. (35.9ms) Inference, (4.2ms) NMS
+12 solar_panels, Done. (34.7ms) Inference, (2.0ms) NMS
+1 hotspot, 99 solar_panels, Done. (37.2ms) Inference, (3.0ms) NMS
+4 cracks, 3 hotspots, 78 solar_panels, Done. (33.2ms) Inference, (4.2ms) NMS
+1 hotspot, 32 solar_panels, Done. (34.9ms) Inference, (2.5ms) NMS
+20 solar_panels, Done. (38.3ms) Inference, (2.0ms) NMS
+2 hotspots, 128 solar_panels, Done. (35.2ms) Inference, (5.0ms) NMS
+28 solar_panels, Done. (38.5ms) Inference, (1.5ms) NMS
+18 solar_panels, Done. (40.5ms) Inference, (5.6ms) NMS
+16 solar_panels, Done. (35.6ms) Inference, (3.8ms) NMS
+13 solar_panels, Done. (35.1ms) Inference, (2.5ms) NMS
+2 hotspots, 6 solar_panels, Done. (36.0ms) Inference, (5.0ms) NMS
+3 hotspots, 91 solar_panels, Done. (35.0ms) Inference, (1.8ms) NMS
+74 solar_panels, Done. (36.3ms) Inference, (1.6ms) NMS
+5 solar_panels, Done. (35.2ms) Inference, (2.0ms) NMS
+2 hotspots, 98 solar_panels, Done. (35.3ms) Inference, (2.0ms) NMS
+1 crack, 4 hotspots, 104 solar_panels, Done. (37.2ms) Inference, (2.0ms) NMS
+6 solar_panels, Done. (36.9ms) Inference, (2.5ms) NMS
+1 hotspot, 86 solar_panels, Done. (43.7ms) Inference, (4.9ms) NMS
+4 solar_panels, Done. (38.6ms) Inference, (2.0ms) NMS
+3 hotspots, 98 solar_panels, Done. (38.1ms) Inference, (2.0ms) NMS
+3 solar_panels, Done. (39.8ms) Inference, (2.1ms) NMS
+11 solar_panels, Done. (39.1ms) Inference, (1.0ms) NMS
+24 solar_panels, Done. (38.7ms) Inference, (2.2ms) NMS
+73 solar_panels, Done. (38.7ms) Inference, (3.0ms) NMS
+1 hotspot, 104 solar_panels, Done. (39.4ms) Inference, (3.0ms) NMS
+1 hotspot, 112 solar_panels, Done. (40.4ms) Inference, (2.5ms) NMS
+2 solar_panels, Done. (40.2ms) Inference, (2.5ms) NMS
+2 solar_panels, Done. (41.6ms) Inference, (2.2ms) NMS
+16 hotspots, 94 solar_panels, Done. (41.3ms) Inference, (2.5ms) NMS
+14 solar_panels, Done. (34.9ms) Inference, (2.0ms) NMS
+8 solar_panels, Done. (36.1ms) Inference, (4.2ms) NMS
+1 crack, 1 hotspot, 32 solar_panels, Done. (35.5ms) Inference, (3.0ms) NMS
+1 hotspot, 10 solar_panels, Done. (34.5ms) Inference, (4.7ms) NMS
+1 hotspot, 32 solar_panels, Done. (35.2ms) Inference, (3.0ms) NMS
+1 hotspot, 88 solar_panels, Done. (35.6ms) Inference, (1.7ms) NMS
+9 hotspots, 97 solar_panels, Done. (34.4ms) Inference, (2.5ms) NMS
+2 hotspots, 100 solar_panels, Done. (36.0ms) Inference, (2.4ms) NMS
+21 solar_panels, Done. (35.1ms) Inference, (2.0ms) NMS
+5 hotspots, 90 solar_panels, Done. (35.7ms) Inference, (3.0ms) NMS
+6 solar_panels, Done. (35.8ms) Inference, (2.3ms) NMS
+4 solar_panels, Done. (34.9ms) Inference, (3.5ms) NMS
+10 solar_panels, Done. (35.3ms) Inference, (2.5ms) NMS
+5 hotspots, 81 solar_panels, Done. (35.5ms) Inference, (1.0ms) NMS
+74 solar_panels, Done. (35.4ms) Inference, (4.5ms) NMS
+10 solar_panels, Done. (34.5ms) Inference, (2.6ms) NMS
+21 solar_panels, Done. (34.3ms) Inference, (4.0ms) NMS
+4 hotspots, 97 solar_panels, Done. (35.0ms) Inference, (2.6ms) NMS
+24 solar_panels, Done. (34.4ms) Inference, (3.0ms) NMS
+20 solar_panels, Done. (35.4ms) Inference, (2.8ms) NMS
+16 solar_panels, Done. (35.3ms) Inference, (3.0ms) NMS
+1 hotspot, 26 solar_panels, Done. (35.5ms) Inference, (1.5ms) NMS
+5 solar_panels, Done. (34.7ms) Inference, (3.1ms) NMS
+25 solar_panels, Done. (35.6ms) Inference, (4.0ms) NMS
+69 solar_panels, Done. (34.6ms) Inference, (3.6ms) NMS
+3 hotspots, 110 solar_panels, Done. (35.5ms) Inference, (2.7ms) NMS
+96 solar_panels, Done. (35.3ms) Inference, (2.6ms) NMS
+11 solar_panels, Done. (36.0ms) Inference, (2.4ms) NMS
+8 solar_panels, Done. (34.8ms) Inference, (1.9ms) NMS
+1 crack, 8 hotspots, 88 solar_panels, Done. (34.6ms) Inference, (3.1ms) NMS
+1 hotspot, 10 solar_panels, Done. (37.7ms) Inference, (3.0ms) NMS
+2 hotspots, 32 solar_panels, Done. (37.2ms) Inference, (2.2ms) NMS
+6 solar_panels, Done. (37.1ms) Inference, (3.5ms) NMS
+16 solar_panels, Done. (37.9ms) Inference, (2.2ms) NMS
+1 hotspot, 78 solar_panels, Done. (36.6ms) Inference, (3.2ms) NMS
+8 solar_panels, Done. (35.6ms) Inference, (1.5ms) NMS
+69 solar_panels, Done. (35.2ms) Inference, (3.0ms) NMS
+1 hotspot, 32 solar_panels, Done. (35.9ms) Inference, (2.5ms) NMS
+4 solar_panels, Done. (35.1ms) Inference, (3.0ms) NMS
+74 solar_panels, Done. (35.3ms) Inference, (2.0ms) NMS
+72 solar_panels, Done. (34.4ms) Inference, (3.1ms) NMS
+24 solar_panels, Done. (35.4ms) Inference, (2.0ms) NMS
+27 solar_panels, Done. (35.0ms) Inference, (3.0ms) NMS
+22 solar_panels, Done. (35.1ms) Inference, (2.5ms) NMS
+6 hotspots, 99 solar_panels, Done. (28.4ms) Inference, (9.7ms) NMS
+1 crack, 3 hotspots, 86 solar_panels, Done. (34.6ms) Inference, (2.4ms) NMS
+6 solar_panels, Done. (30.2ms) Inference, (7.5ms) NMS
+4 solar_panels, Done. (35.1ms) Inference, (1.3ms) NMS
+5 solar_panels, Done. (35.8ms) Inference, (1.0ms) NMS
+2 hotspots, 88 solar_panels, Done. (37.4ms) Inference, (0.0ms) NMS
+6 solar_panels, Done. (35.7ms) Inference, (1.5ms) NMS
+6 solar_panels, Done. (35.4ms) Inference, (2.6ms) NMS
+2 hotspots, 8 solar_panels, Done. (34.9ms) Inference, (3.3ms) NMS
+10 solar_panels, Done. (34.6ms) Inference, (2.0ms) NMS
+80 solar_panels, Done. (39.1ms) Inference, (1.5ms) NMS
+11 solar_panels, Done. (40.1ms) Inference, (2.0ms) NMS
+8 solar_panels, Done. (36.5ms) Inference, (2.0ms) NMS
+10 hotspots, 98 solar_panels, Done. (35.1ms) Inference, (3.0ms) NMS
+4 hotspots, 64 solar_panels, Done. (35.0ms) Inference, (2.3ms) NMS
+8 solar_panels, Done. (35.1ms) Inference, (2.4ms) NMS
+72 solar_panels, Done. (34.6ms) Inference, (2.1ms) NMS
+8 solar_panels, Done. (34.2ms) Inference, (4.0ms) NMS
+4 hotspots, 13 solar_panels, Done. (33.8ms) Inference, (3.5ms) NMS
+2 hotspots, 69 solar_panels, Done. (35.4ms) Inference, (2.0ms) NMS
+19 solar_panels, Done. (36.1ms) Inference, (3.6ms) NMS
+12 solar_panels, Done. (37.2ms) Inference, (1.5ms) NMS
+Done. (68.158s)
+偵測候選框（信心 0.05 以上）：EO 42136 個、IR 29263 個
+
+==================== dets ====================
+
+$ D:\PVBase26_20261025_v1\.venv\Scripts\python.exe D:\PVBase26_20261025_v1\app\reason\yolo2dets.py --test-root D:\PVBase26_20261025_v1\app\data\test --eo-labels D:\PVBase26_20261025_v1\app\outputs\detect\test_EO\labels --ir-labels D:\PVBase26_20261025_v1\app\outputs\detect\test_IR\labels --prb-dir D:\PVBase26_20261025_v1\app\prb --weights D:\PVBase26_20261025_v1\app\prb\runs\train\pv\weights\best.pt --conf solar_panel=0.25,hotspot=0.25,crack=0.25 --out D:\PVBase26_20261025_v1\app\outputs\detections.json
+類別順序： ['crack', 'hotspot', 'solar_panel']
+各類別門檻： {'solar_panel': 0.25, 'hotspot': 0.25, 'crack': 0.25}
+1392 張影像；偵測數 {'solar_panel': 64523, 'hotspot': 611, 'crack': 52}；已寫入 D:\PVBase26_20261025_v1\app\outputs\detections.json
+
+==================== sft-data ====================
+
+$ D:\PVBase26_20261025_v1\.venv\Scripts\python.exe D:\PVBase26_20261025_v1\app\reason\build_sft_data.py --train-root D:\PVBase26_20261025_v1\app\data\train --out D:\PVBase26_20261025_v1\app\outputs\sft_data --val-ratio 0.15
+train 2340 筆、val 133 筆（val 影像編號 156 個）
+候選句：hotspot 80 句、crack 49 句
+
+==================== train-sft ====================
+--reason-model D:\PVBase26_20261025_v1\app\weights\qwen_reason：不重訓，略過
+
+==================== eval ====================
+成因模型： D:\PVBase26_20261025_v1\app\weights\qwen_reason
+
+$ D:\PVBase26_20261025_v1\.venv\Scripts\python.exe D:\PVBase26_20261025_v1\app\reason\eval_val.py --data D:\PVBase26_20261025_v1\app\outputs\sft_data --baseline --show-errors 0
+val 133 筆  group acc 0.895  exact 0.053
+  crack/破裂影響導電                  56/ 56  1.00
+  crack/表層局部破損                   6/  9  0.67
+  hotspot/旁路二極體或電池串              0/  7  0.00
+  hotspot/模組板破裂                 37/ 38  0.97
+  hotspot/隱裂或電性異常               20/ 20  1.00
+  hotspot/電池片裂紋                  0/  3  0.00
+各群組 recall 的調和平均 0.000（接近官方的聚合方式）
+
+$ D:\PVBase26_20261025_v1\.venv\Scripts\python.exe D:\PVBase26_20261025_v1\app\reason\eval_val.py --data D:\PVBase26_20261025_v1\app\outputs\sft_data --model D:\PVBase26_20261025_v1\app\weights\qwen_reason --mode snap
+The tokenizer you are loading from 'D:\PVBase26_20261025_v1\app\weights\qwen_reason' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+val 133 筆  group acc 0.887  exact 0.045
+  crack/破裂影響導電                  52/ 56  0.93
+  crack/表層局部破損                   0/  9  0.00
+  hotspot/旁路二極體或電池串              6/  7  0.86
+  hotspot/模組板破裂                 37/ 38  0.97
+  hotspot/隱裂或電性異常               20/ 20  1.00
+  hotspot/電池片裂紋                  3/  3  1.00
+各群組 recall 的調和平均 0.000（接近官方的聚合方式）
+  錯：EO/train_0080#4  gold=crack/表層局部破損  pred=crack/外力撞擊  「模組表面出現明顯裂紋，推測為外部物理衝擊所造成。」
+  錯：EO/train_0272#1  gold=crack/表層局部破損  pred=crack/外力撞擊  「模組表面出現明顯裂紋，推測為外部物理衝擊所造成。」
+  錯：EO/train_0307#6  gold=crack/表層局部破損  pred=crack/外力撞擊  「模組表面出現明顯裂紋，推測為外部物理衝擊所造成。」
+  錯：EO/train_0390#1  gold=crack/表層局部破損  pred=crack/外力撞擊  「模組表面出現明顯裂紋，推測為外部物理衝擊所造成。」
+  錯：EO/train_0441#4  gold=crack/破裂影響導電  pred=crack/表層局部破損  「模組板出現裂損，並非單純表層刮傷。」
+  錯：EO/train_0449#4  gold=crack/表層局部破損  pred=crack/破裂影響導電  「模組板結構破裂，電流路徑的完整性受到破壞。」
+  錯：EO/train_0576#4  gold=crack/破裂影響導電  pred=crack/表層局部破損  「模組板出現裂損，並非單純表層刮傷。」
+  錯：IR/train_0638#0  gold=hotspot/模組板破裂  pred=hotspot/隱裂或電性異常  「推測模組內部存在隱裂或電性異常，導致該區域電阻偏高而發熱。」
+  錯：EO/train_0656#4  gold=crack/破裂影響導電  pred=crack/表層局部破損  「模組板出現裂損，並非單純表層刮傷。」
+  錯：EO/train_0682#8  gold=crack/表層局部破損  pred=crack/破裂影響導電  「模組板出現貫穿性破裂，內部導電結構受波及。」
+
+==================== submit ====================
+成因模型： D:\PVBase26_20261025_v1\app\weights\qwen_reason
+
+$ D:\PVBase26_20261025_v1\.venv\Scripts\python.exe D:\PVBase26_20261025_v1\app\reason\infer_submission.py --dets D:\PVBase26_20261025_v1\app\outputs\detections.json --model D:\PVBase26_20261025_v1\app\weights\qwen_reason --candidates D:\PVBase26_20261025_v1\app\outputs\sft_data\candidates.json --mode snap --out D:\PVBase26_20261025_v1\app\outputs\submission.json
+異常物件 663 個，開始產生 reason（mode=snap）
+The tokenizer you are loading from 'D:\PVBase26_20261025_v1\app\weights\qwen_reason' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+已寫入 D:\PVBase26_20261025_v1\app\outputs\submission.json（1392 張影像、65186 個物件）
+
+[hotspot] 前幾名 reason：
+   279  推測旁路二極體處於導通狀態，造成該電池串電流繞流而發熱。
+   142  推測係電池片內部微裂或接觸電阻上升，於運轉時形成異常溫升。
+    61  推測部分電池串運作異常，或其旁路二極體已進入導通狀態。
+    55  推測可能旁路二極體導通/異常或部分電池串工作異常。
+    49  推測模組板破損導致導電截面減少，電阻增加並於該處發熱。
+    13  推測模組內部存在隱裂或電性異常，導致該區域電阻偏高而發熱。
+     9  推測該電池串已被旁路二極體短接，或串內元件工作不正常。
+     2  電池片局部溫度異常，疑似裂紋損害導電路徑，電阻上升而發熱。
+
+[crack] 前幾名 reason：
+    25  模組板出現裂損，並非單純表層刮傷。
+    24  模組表面出現明顯裂紋，推測為外部物理衝擊所造成。
+     3  模組板結構破裂，電流路徑的完整性受到破壞。
+
+完成：ir-norm → detect → dets → sft-data → train-sft → eval → submit

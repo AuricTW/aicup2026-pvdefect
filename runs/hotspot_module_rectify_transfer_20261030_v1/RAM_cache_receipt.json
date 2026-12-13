@@ -1,0 +1,11 @@
+{
+  "rows": 26681,
+  "bytes": 1338745856,
+  "raw_pixels_sha256": "edc458272ecb5054967e4f8ba9094cbba354de0c1f5fd0049e659bbc77d9057f",
+  "matched": 26656,
+  "fallback": 25,
+  "all_source_images_SHA_and_raw_transfers_verified": 1046,
+  "known_pilot_crops_bit_exact": 3,
+  "disk_crop_cache_written": false,
+  "transform_archive_sha256": "e0c8c242b11057433ca22b7a9c5197b57e3b7695661429c5422a6fa3063f47fd"
+}

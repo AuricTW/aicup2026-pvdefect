@@ -1,0 +1,18 @@
+{
+  "state": "complete",
+  "started_utc": "2026-10-25T04:54:23.473181+00:00",
+  "command": [
+    "D:\\PVBase26_20261025_v1\\.venv\\Scripts\\python.exe",
+    "-u",
+    "pipeline.py",
+    "all",
+    "--reason-model",
+    "weights/qwen_reason"
+  ],
+  "cwd": "D:\\PVBase26_20261025_v1\\app",
+  "wrapper_PID": 35952,
+  "pipeline_PID": 16832,
+  "returncode": 0,
+  "elapsed_seconds": 344.0940000000119,
+  "ended_utc": "2026-10-25T05:00:07.573353+00:00"
+}

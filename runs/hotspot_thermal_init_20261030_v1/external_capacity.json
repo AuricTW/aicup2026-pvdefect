@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "loss": 0.19356395856448216,
+  "internal_balanced_accuracy": 0.8946520655100989,
+  "internal_capture_independence_unknown": true,
+  "fixed_final_epoch": true,
+  "elapsed_seconds": 285.03121995925903
+}

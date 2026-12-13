@@ -1,0 +1,11 @@
+{
+  "at_UTC": "2026-10-25T16:38:52.201411+00:00",
+  "no_scheduler": true,
+  "test_ground_truth": false,
+  "bindings": {
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\IR_mask_geometry_only_20261025_v1\\run_test_delivery.py": "9ff0aa86ccf231bf6dc20f3136f0ad7e53c9dfd70b954bb62df15f256a64c247",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\IR_mask_geometry_only_20261025_v1\\mask_geometry.py": "3c4026726c1cecee5d490a62867e4a065e0ed6f3e3878fd928fc2cc8193b5820",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\IR_mask_geometry_only_20261025_v1\\assemble_review.py": "319a3462a99b1c84657a448dcf28a289b2d9c2773937978113ca2a74db5482d3",
+    "D:\\SideProject\\AI Cup\\PVDefectVLM\\runs\\IR_mask_geometry_only_20261025_v1\\formal_protocol.json": "22a24312e8cb96cfdcbee8d028f97c7735d17cc47fc612f5c48a8d74f6656277"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "all_passed": true,
+  "official_source_and_weight_members_unchanged": 123,
+  "isolated_dataset_files_unchanged": 5576,
+  "archives_unchanged": 2,
+  "independently_verified_strict_scalar_type_and_order_equality": true,
+  "all_official_pinned_requirements_match": {
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "numpy": "2.2.6",
+    "opencv-python": "5.0.0.93",
+    "matplotlib": "3.11.2",
+    "PyYAML": "6.0.3",
+    "scipy": "1.18.1",
+    "tqdm": "4.70.1",
+    "pandas": "3.0.6",
+    "seaborn": "0.13.2",
+    "Pillow": "12.3.0",
+    "requests": "2.34.2",
+    "tensorboard": "2.21.0",
+    "einops": "0.8.2",
+    "transformers": "4.57.6",
+    "tokenizers": "0.22.2",
+    "safetensors": "0.8.0",
+    "huggingface_hub": "0.36.2",
+    "accelerate": "1.15.0",
+    "peft": "0.21.2"
+  },
+  "candidate_sha256": "7abd049ad0d9a0295e025138e2c71a25431ebd889987f2b41fc80c92b4b8099a",
+  "published_sha256_matches": false,
+  "class_counts": {
+    "solar_panel": 64523,
+    "crack": 52,
+    "hotspot": 611
+  },
+  "official_pipeline_seconds": 344.0940000000119,
+  "no_training_outputs": true,
+  "no_upload": true
+}

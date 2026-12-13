@@ -1,0 +1,5330 @@
+[
+  {
+    "key": "test/IR/image/test_011.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 1,
+    "association_iou": 0.9992610837438424,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_011.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 82,
+    "association_iou": 0.9192899408284023,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_013.jpg",
+    "pred_index": 11,
+    "auxiliary_index": 92,
+    "association_iou": 0.9851351351351352,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_013.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 58,
+    "association_iou": 0.9541375872382851,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_013.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 101,
+    "association_iou": 0.9520624303232998,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_013.jpg",
+    "pred_index": 10,
+    "auxiliary_index": 59,
+    "association_iou": 0.9451591062965471,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_013.jpg",
+    "pred_index": 5,
+    "auxiliary_index": 68,
+    "association_iou": 0.9392432432432433,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_013.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 99,
+    "association_iou": 0.9380710659898477,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_013.jpg",
+    "pred_index": 7,
+    "auxiliary_index": 107,
+    "association_iou": 0.9349593495934959,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_013.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 47,
+    "association_iou": 0.9196732471068755,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_013.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 79,
+    "association_iou": 0.8639772957632272,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_017.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 5,
+    "association_iou": 0.924979980612804,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_020.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 108,
+    "association_iou": 0.9827586206896551,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_020.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 74,
+    "association_iou": 0.9696969696969697,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_030.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 53,
+    "association_iou": 0.998936735778841,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_030.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 59,
+    "association_iou": 0.9838187702265372,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_030.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 39,
+    "association_iou": 0.9835548546970039,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_030.jpg",
+    "pred_index": 5,
+    "auxiliary_index": 64,
+    "association_iou": 0.9581757040773434,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_030.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 69,
+    "association_iou": 0.956271864067966,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_030.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 0,
+    "association_iou": 0.9428571428571428,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_030.jpg",
+    "pred_index": 6,
+    "auxiliary_index": 60,
+    "association_iou": 0.8796073717948718,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_031.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 26,
+    "association_iou": 0.8909389842893679,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_032.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 26,
+    "association_iou": 0.8885119047619048,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_034.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 9,
+    "association_iou": 0.8872894221799491,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_044.jpg",
+    "pred_index": 5,
+    "auxiliary_index": 102,
+    "association_iou": 0.9559573481687529,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_044.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 69,
+    "association_iou": 0.9412032816773017,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_044.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 82,
+    "association_iou": 0.9388850011663168,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_044.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 54,
+    "association_iou": 0.9276094276094277,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_044.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 70,
+    "association_iou": 0.9108958837772397,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_046.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 88,
+    "association_iou": 0.9361984935755427,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_047.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 10,
+    "association_iou": 0.9009636570004228,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_053.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 80,
+    "association_iou": 1.0,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_053.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 88,
+    "association_iou": 0.9645833333333333,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_053.jpg",
+    "pred_index": 8,
+    "auxiliary_index": 96,
+    "association_iou": 0.963677130044843,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_053.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 13,
+    "association_iou": 0.9566828816307621,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_053.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 97,
+    "association_iou": 0.9414893617021277,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_053.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 93,
+    "association_iou": 0.9352716468590832,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_060.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 1,
+    "association_iou": 0.9290886421943558,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_061.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 1,
+    "association_iou": 0.9143966319204255,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_063.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 0,
+    "association_iou": 0.9280397022332506,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_064.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 3,
+    "association_iou": 0.9544867870203366,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_065.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 81,
+    "association_iou": 0.9459459459459459,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_065.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 83,
+    "association_iou": 0.9223080417991822,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_065.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 89,
+    "association_iou": 0.8246659815005138,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_068.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 89,
+    "association_iou": 0.93971884679533,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_068.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 18,
+    "association_iou": 0.9006211180124224,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_069.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 103,
+    "association_iou": 0.9833333333333333,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_069.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 92,
+    "association_iou": 0.9820823244552058,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_069.jpg",
+    "pred_index": 5,
+    "auxiliary_index": 87,
+    "association_iou": 0.9514806378132118,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_069.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 102,
+    "association_iou": 0.9016949152542373,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_069.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 96,
+    "association_iou": 0.8813056379821959,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_074.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 97,
+    "association_iou": 0.9726651480637813,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_074.jpg",
+    "pred_index": 7,
+    "auxiliary_index": 95,
+    "association_iou": 0.9570619006102877,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_074.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 92,
+    "association_iou": 0.9391203703703703,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_074.jpg",
+    "pred_index": 12,
+    "auxiliary_index": 7,
+    "association_iou": 0.9286328460877042,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_074.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 93,
+    "association_iou": 0.9197761194029851,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_074.jpg",
+    "pred_index": 9,
+    "auxiliary_index": 78,
+    "association_iou": 0.911416847694907,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_074.jpg",
+    "pred_index": 5,
+    "auxiliary_index": 96,
+    "association_iou": 0.908883826879271,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_074.jpg",
+    "pred_index": 6,
+    "auxiliary_index": 79,
+    "association_iou": 0.882548937942524,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_074.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 5,
+    "association_iou": 0.8765487722460014,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_078.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 2,
+    "association_iou": 0.9446322365324548,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_082.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 76,
+    "association_iou": 0.9820448877805487,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_082.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 86,
+    "association_iou": 0.9546252193532213,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_082.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 51,
+    "association_iou": 0.9432759719566602,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_083.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 90,
+    "association_iou": 0.9502262443438914,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_088.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 90,
+    "association_iou": 0.9838709677419355,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_088.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 7,
+    "association_iou": 0.9720961887477314,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_088.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 49,
+    "association_iou": 0.9519163763066202,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_090.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 1,
+    "association_iou": 0.9724156891495601,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_092.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 13,
+    "association_iou": 0.9980392156862745,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_092.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 111,
+    "association_iou": 0.9421888790820829,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_092.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 85,
+    "association_iou": 0.9230769230769231,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_092.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 86,
+    "association_iou": 0.9149313247673904,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_092.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 44,
+    "association_iou": 0.8831168831168831,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_093.jpg",
+    "pred_index": 5,
+    "auxiliary_index": 94,
+    "association_iou": 0.9566446748350612,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_093.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 57,
+    "association_iou": 0.9507400555041629,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_093.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 50,
+    "association_iou": 0.9219768664563617,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_093.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 87,
+    "association_iou": 0.9162303664921466,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_093.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 81,
+    "association_iou": 0.9124943617501128,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_093.jpg",
+    "pred_index": 9,
+    "auxiliary_index": 111,
+    "association_iou": 0.9041723979825768,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_096.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 47,
+    "association_iou": 0.9992937853107344,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_096.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 44,
+    "association_iou": 0.9830508474576272,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_096.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 33,
+    "association_iou": 0.9567792891619131,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_096.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 27,
+    "association_iou": 0.9313767803193785,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_098.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 59,
+    "association_iou": 0.9705882352941176,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_105.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 89,
+    "association_iou": 0.9305149539015066,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_105.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 94,
+    "association_iou": 0.9282479141835518,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_109.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 23,
+    "association_iou": 0.9781862745098039,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_116.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 24,
+    "association_iou": 0.8882338491771063,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_119.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 83,
+    "association_iou": 0.9695238095238096,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_119.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 76,
+    "association_iou": 0.9692572552877521,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_119.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 10,
+    "association_iou": 0.9682539682539683,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_119.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 80,
+    "association_iou": 0.9172593646277857,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_120.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 54,
+    "association_iou": 0.9274952919020716,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_121.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 19,
+    "association_iou": 0.9614226703073584,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_126.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 77,
+    "association_iou": 0.9742706179646221,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_126.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 60,
+    "association_iou": 0.9538883349950149,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_126.jpg",
+    "pred_index": 6,
+    "auxiliary_index": 43,
+    "association_iou": 0.95,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_126.jpg",
+    "pred_index": 9,
+    "auxiliary_index": 95,
+    "association_iou": 0.95,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_126.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 61,
+    "association_iou": 0.9381546134663342,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_126.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 39,
+    "association_iou": 0.928246013667426,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_126.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 52,
+    "association_iou": 0.9276567063581218,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_128.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 15,
+    "association_iou": 0.9410722197607444,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_128.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 35,
+    "association_iou": 0.9271428571428572,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_131.jpg",
+    "pred_index": 6,
+    "auxiliary_index": 57,
+    "association_iou": 1.0,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_131.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 3,
+    "association_iou": 0.9830508474576272,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_131.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 30,
+    "association_iou": 0.9071274298056156,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_133.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 21,
+    "association_iou": 0.8745498199279712,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_138.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 8,
+    "association_iou": 0.918918918918919,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_138.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 20,
+    "association_iou": 0.9174664107485605,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_140.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 86,
+    "association_iou": 0.9435859700760363,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_140.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 48,
+    "association_iou": 0.9292114695340502,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_142.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 3,
+    "association_iou": 0.9262365743357829,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_145.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 2,
+    "association_iou": 0.9522607641598725,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_146.jpg",
+    "pred_index": 6,
+    "auxiliary_index": 35,
+    "association_iou": 0.972972972972973,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_146.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 32,
+    "association_iou": 0.9566911090742438,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_146.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 52,
+    "association_iou": 0.9564613246873552,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_146.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 61,
+    "association_iou": 0.9554263565891473,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_146.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 72,
+    "association_iou": 0.9523809523809523,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_147.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 6,
+    "association_iou": 0.939548366601366,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_147.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 7,
+    "association_iou": 0.9389724310776942,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_149.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 52,
+    "association_iou": 0.9399428026692088,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_150.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 43,
+    "association_iou": 0.9503239740820735,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_151.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 93,
+    "association_iou": 0.9722222222222222,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_151.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 65,
+    "association_iou": 0.9444444444444444,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_151.jpg",
+    "pred_index": 5,
+    "auxiliary_index": 89,
+    "association_iou": 0.9144144144144144,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_154.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 55,
+    "association_iou": 0.9569722910565442,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_156.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 5,
+    "association_iou": 0.9685004436557232,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_156.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 92,
+    "association_iou": 0.915238954012624,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_159.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 3,
+    "association_iou": 0.945761316872428,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_160.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 87,
+    "association_iou": 0.9813725490196078,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_160.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 95,
+    "association_iou": 0.8963494132985659,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_161.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 79,
+    "association_iou": 0.992824074074074,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_161.jpg",
+    "pred_index": 6,
+    "auxiliary_index": 64,
+    "association_iou": 0.9836065573770492,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_161.jpg",
+    "pred_index": 5,
+    "auxiliary_index": 88,
+    "association_iou": 0.9618117229129662,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_161.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 86,
+    "association_iou": 0.9612049292560475,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_161.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 98,
+    "association_iou": 0.938006676204101,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_161.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 90,
+    "association_iou": 0.9296370518815409,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_161.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 99,
+    "association_iou": 0.9000456412596988,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_161.jpg",
+    "pred_index": 8,
+    "auxiliary_index": 57,
+    "association_iou": 0.8699254349627175,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_162.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 19,
+    "association_iou": 0.9875541125541125,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_163.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 26,
+    "association_iou": 0.8845238095238095,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_165.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 24,
+    "association_iou": 0.956056466302368,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_165.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 96,
+    "association_iou": 0.938622754491018,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_166.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 75,
+    "association_iou": 0.9721583064887253,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_166.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 56,
+    "association_iou": 0.9283276450511946,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_168.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 79,
+    "association_iou": 0.9823030907278165,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_168.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 103,
+    "association_iou": 0.972286911970191,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_168.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 69,
+    "association_iou": 0.9442090395480226,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_170.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 42,
+    "association_iou": 0.9492552385761172,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_170.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 5,
+    "association_iou": 0.9363784665579119,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_172.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 5,
+    "association_iou": 0.586945554736311,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_175.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 76,
+    "association_iou": 0.9992937853107344,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_175.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 17,
+    "association_iou": 0.9473684210526315,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_175.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 41,
+    "association_iou": 0.9183845183003786,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_183.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 44,
+    "association_iou": 0.927326914259514,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_188.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 50,
+    "association_iou": 0.9464912280701754,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_188.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 52,
+    "association_iou": 0.7907324364723468,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_192.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 19,
+    "association_iou": 0.8570096140048787,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_195.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 8,
+    "association_iou": 0.9127675318761385,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_197.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 46,
+    "association_iou": 0.9109915131442765,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_197.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 64,
+    "association_iou": 0.9089989888776542,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_199.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 4,
+    "association_iou": 0.9508196721311475,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_199.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 3,
+    "association_iou": 0.8919156414762741,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_201.jpg",
+    "pred_index": 8,
+    "auxiliary_index": 80,
+    "association_iou": 0.9836337760910816,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_201.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 110,
+    "association_iou": 0.9828154425612052,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_201.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 97,
+    "association_iou": 0.9825080068982508,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_201.jpg",
+    "pred_index": 7,
+    "auxiliary_index": 19,
+    "association_iou": 0.9824074074074074,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_201.jpg",
+    "pred_index": 5,
+    "auxiliary_index": 43,
+    "association_iou": 0.9666666666666667,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_201.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 106,
+    "association_iou": 0.9159322033898305,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_201.jpg",
+    "pred_index": 9,
+    "auxiliary_index": 107,
+    "association_iou": 0.8856825749167592,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_201.jpg",
+    "pred_index": 11,
+    "auxiliary_index": 113,
+    "association_iou": 0.819047619047619,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_205.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 7,
+    "association_iou": 0.9477794554068829,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_205.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 6,
+    "association_iou": 0.9426185778282115,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_207.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 1,
+    "association_iou": 0.9618793079195386,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_211.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 75,
+    "association_iou": 1.0,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_211.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 81,
+    "association_iou": 0.9469460543914401,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_211.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 65,
+    "association_iou": 0.9320695102685624,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_211.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 94,
+    "association_iou": 0.9213216068457333,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_211.jpg",
+    "pred_index": 5,
+    "auxiliary_index": 92,
+    "association_iou": 0.8869236883942766,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_216.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 82,
+    "association_iou": 0.9819004524886877,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_216.jpg",
+    "pred_index": 5,
+    "auxiliary_index": 103,
+    "association_iou": 0.9716638411237588,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_216.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 88,
+    "association_iou": 0.9503511746185517,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_216.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 95,
+    "association_iou": 0.9391810031499879,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_216.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 98,
+    "association_iou": 0.9265938531877064,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_218.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 54,
+    "association_iou": 0.9206275957544993,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_219.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 12,
+    "association_iou": 0.9716609167077378,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_219.jpg",
+    "pred_index": 5,
+    "auxiliary_index": 77,
+    "association_iou": 0.9710526315789474,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_219.jpg",
+    "pred_index": 9,
+    "auxiliary_index": 88,
+    "association_iou": 0.9446560609455523,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_219.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 79,
+    "association_iou": 0.9424620874219447,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_219.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 84,
+    "association_iou": 0.941340134477162,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_219.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 4,
+    "association_iou": 0.9358108108108109,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_219.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 65,
+    "association_iou": 0.9123699933613632,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_219.jpg",
+    "pred_index": 6,
+    "auxiliary_index": 60,
+    "association_iou": 0.9092307692307692,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_222.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 56,
+    "association_iou": 0.954679802955665,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_222.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 92,
+    "association_iou": 0.9415630133771415,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_223.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 101,
+    "association_iou": 0.9703282828282829,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_224.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 86,
+    "association_iou": 0.9997507477567298,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_224.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 62,
+    "association_iou": 0.9145239749826268,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_225.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 4,
+    "association_iou": 0.9645324735145094,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_225.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 6,
+    "association_iou": 0.9527573994434607,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_225.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 5,
+    "association_iou": 0.8965209847260803,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_227.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 51,
+    "association_iou": 0.9666666666666667,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_227.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 85,
+    "association_iou": 0.9537765070288301,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_228.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 76,
+    "association_iou": 0.9676418439716312,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_228.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 31,
+    "association_iou": 0.9449919779967912,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_229.jpg",
+    "pred_index": 12,
+    "auxiliary_index": 56,
+    "association_iou": 0.8445820433436533,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_230.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 72,
+    "association_iou": 0.9722848129788193,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_230.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 70,
+    "association_iou": 0.954337899543379,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_230.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 23,
+    "association_iou": 0.9365079365079365,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_230.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 7,
+    "association_iou": 0.9287037037037037,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_230.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 81,
+    "association_iou": 0.9286380597014925,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_233.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 66,
+    "association_iou": 0.9459335624284078,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_235.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 1,
+    "association_iou": 0.8515764491909816,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_241.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 83,
+    "association_iou": 0.9889080601429627,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_241.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 85,
+    "association_iou": 0.9508087746510082,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_241.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 87,
+    "association_iou": 0.9394949976179133,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_241.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 89,
+    "association_iou": 0.9353838817358131,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_241.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 52,
+    "association_iou": 0.9130128956623681,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_246.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 83,
+    "association_iou": 0.9622040072859745,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_247.jpg",
+    "pred_index": 6,
+    "auxiliary_index": 3,
+    "association_iou": 0.9705882352941176,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_247.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 5,
+    "association_iou": 0.9556826304503216,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_247.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 43,
+    "association_iou": 0.9412280701754386,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_247.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 44,
+    "association_iou": 0.9406362007168458,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_247.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 9,
+    "association_iou": 0.9154837300720682,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_257.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 37,
+    "association_iou": 0.9719907407407408,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_257.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 45,
+    "association_iou": 0.9414893617021277,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_258.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 15,
+    "association_iou": 0.9252963542831582,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_258.jpg",
+    "pred_index": 5,
+    "auxiliary_index": 48,
+    "association_iou": 0.8917609046849758,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_259.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 50,
+    "association_iou": 0.9835744054915421,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_259.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 61,
+    "association_iou": 0.9722222222222222,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_259.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 62,
+    "association_iou": 0.9400364797081623,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_270.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 4,
+    "association_iou": 0.9333333333333333,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_270.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 6,
+    "association_iou": 0.9180238797049675,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_270.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 5,
+    "association_iou": 0.9128138075313807,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_275.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 58,
+    "association_iou": 0.9668844334309529,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_275.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 35,
+    "association_iou": 0.928439092172302,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_275.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 56,
+    "association_iou": 0.916607100309745,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_278.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 10,
+    "association_iou": 0.9419927342028468,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_278.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 11,
+    "association_iou": 0.8962954868320402,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_280.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 100,
+    "association_iou": 0.9098039215686274,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_284.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 63,
+    "association_iou": 0.9287037037037037,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_284.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 48,
+    "association_iou": 0.8908967698215495,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_287.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 78,
+    "association_iou": 0.9827586206896551,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_287.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 90,
+    "association_iou": 0.9711904761904762,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_287.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 92,
+    "association_iou": 0.952896589063346,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_287.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 44,
+    "association_iou": 0.9343648614923883,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_290.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 50,
+    "association_iou": 1.0,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_290.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 54,
+    "association_iou": 0.9426108374384237,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_290.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 28,
+    "association_iou": 0.9402501157943493,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_294.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 22,
+    "association_iou": 0.9698198198198198,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_294.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 95,
+    "association_iou": 0.8959424083769634,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_295.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 22,
+    "association_iou": 0.9157185976317622,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_297.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 26,
+    "association_iou": 0.9310344827586207,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_298.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 100,
+    "association_iou": 0.9997549019607843,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_298.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 79,
+    "association_iou": 0.9765807962529274,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_298.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 97,
+    "association_iou": 0.9343358395989975,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_299.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 25,
+    "association_iou": 0.9836065573770492,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_299.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 34,
+    "association_iou": 0.9824324324324324,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_301.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 112,
+    "association_iou": 0.9411764705882353,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_301.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 113,
+    "association_iou": 0.9375,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_301.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 104,
+    "association_iou": 0.9333333333333333,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_301.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 119,
+    "association_iou": 0.7673267326732673,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_302.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 0,
+    "association_iou": 0.9294612691197248,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_309.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 75,
+    "association_iou": 0.9714285714285714,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_309.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 52,
+    "association_iou": 0.9288281811646297,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_310.jpg",
+    "pred_index": 5,
+    "auxiliary_index": 81,
+    "association_iou": 1.0,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_310.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 95,
+    "association_iou": 0.9722222222222222,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_310.jpg",
+    "pred_index": 7,
+    "auxiliary_index": 61,
+    "association_iou": 0.9650480882007976,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_310.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 69,
+    "association_iou": 0.9401366957341504,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_310.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 17,
+    "association_iou": 0.9399768250289687,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_310.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 85,
+    "association_iou": 0.926153091265947,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_310.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 46,
+    "association_iou": 0.8603351955307262,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_315.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 23,
+    "association_iou": 0.8910190427174473,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_317.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 64,
+    "association_iou": 0.953125,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_317.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 100,
+    "association_iou": 0.9330783938814532,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_318.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 94,
+    "association_iou": 0.9218315203642803,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_321.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 73,
+    "association_iou": 0.9567567567567568,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_321.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 62,
+    "association_iou": 0.9548798430603237,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_321.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 72,
+    "association_iou": 0.9544211485870556,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_321.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 61,
+    "association_iou": 0.9444444444444444,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_325.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 46,
+    "association_iou": 0.9685714285714285,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_327.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 48,
+    "association_iou": 0.9275123558484349,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_327.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 20,
+    "association_iou": 0.9030249110320284,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_328.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 18,
+    "association_iou": 0.998012916045703,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_328.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 89,
+    "association_iou": 0.9830078620339843,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_328.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 3,
+    "association_iou": 0.9722222222222222,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_328.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 100,
+    "association_iou": 0.9336722902703952,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_330.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 67,
+    "association_iou": 1.0,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_330.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 61,
+    "association_iou": 0.9265975820379966,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_330.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 38,
+    "association_iou": 0.9180327868852459,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_331.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 7,
+    "association_iou": 0.9359542053315878,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_331.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 6,
+    "association_iou": 0.9323941334435034,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_334.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 80,
+    "association_iou": 0.9928571428571429,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_334.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 97,
+    "association_iou": 0.9565850109143827,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_334.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 103,
+    "association_iou": 0.9559175850503114,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_335.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 76,
+    "association_iou": 0.976481881449484,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_335.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 107,
+    "association_iou": 0.9009456264775414,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_337.jpg",
+    "pred_index": 5,
+    "auxiliary_index": 99,
+    "association_iou": 0.9485042735042735,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_337.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 37,
+    "association_iou": 0.9292114695340502,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_337.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 65,
+    "association_iou": 0.9256179256179257,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_342.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 7,
+    "association_iou": 0.9601290820967119,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_343.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 33,
+    "association_iou": 0.9830952380952381,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_343.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 89,
+    "association_iou": 0.949698655540102,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_343.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 72,
+    "association_iou": 0.9396718146718147,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_346.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 26,
+    "association_iou": 0.8672619047619048,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_351.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 104,
+    "association_iou": 0.9988425925925926,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_351.jpg",
+    "pred_index": 8,
+    "auxiliary_index": 83,
+    "association_iou": 0.9722222222222222,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_351.jpg",
+    "pred_index": 5,
+    "auxiliary_index": 98,
+    "association_iou": 0.9668039738308699,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_351.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 76,
+    "association_iou": 0.9551656920077972,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_351.jpg",
+    "pred_index": 7,
+    "auxiliary_index": 65,
+    "association_iou": 0.9453703703703704,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_351.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 39,
+    "association_iou": 0.9324550898203593,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_351.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 92,
+    "association_iou": 0.9143117593436645,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_351.jpg",
+    "pred_index": 6,
+    "auxiliary_index": 109,
+    "association_iou": 0.8731031449307236,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_351.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 103,
+    "association_iou": 0.8658730158730159,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_354.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 29,
+    "association_iou": 0.8273726851851851,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_357.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 52,
+    "association_iou": 0.9669036528560921,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_357.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 22,
+    "association_iou": 0.9523341523341523,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_357.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 50,
+    "association_iou": 0.9396718146718147,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_357.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 3,
+    "association_iou": 0.8877551020408163,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_371.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 8,
+    "association_iou": 0.8666118823652831,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_371.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 9,
+    "association_iou": 0.8298011982094113,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_373.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 47,
+    "association_iou": 0.9168081494057725,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_377.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 2,
+    "association_iou": 0.9962962962962963,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_377.jpg",
+    "pred_index": 5,
+    "auxiliary_index": 64,
+    "association_iou": 0.9666666666666667,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_377.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 102,
+    "association_iou": 0.9655958077010709,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_377.jpg",
+    "pred_index": 7,
+    "auxiliary_index": 89,
+    "association_iou": 0.9655172413793104,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_377.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 96,
+    "association_iou": 0.954299175500589,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_377.jpg",
+    "pred_index": 6,
+    "auxiliary_index": 44,
+    "association_iou": 0.9424379232505643,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_377.jpg",
+    "pred_index": 9,
+    "auxiliary_index": 79,
+    "association_iou": 0.9420544337137841,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_377.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 80,
+    "association_iou": 0.9369606903163951,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_377.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 94,
+    "association_iou": 0.9301801801801802,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_380.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 3,
+    "association_iou": 0.5226853144756055,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_381.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 69,
+    "association_iou": 0.9799139167862266,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_381.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 92,
+    "association_iou": 0.9637023593466425,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_381.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 101,
+    "association_iou": 0.9416666666666667,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_381.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 76,
+    "association_iou": 0.9411898791885115,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_381.jpg",
+    "pred_index": 5,
+    "auxiliary_index": 40,
+    "association_iou": 0.9334493257938234,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_382.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 13,
+    "association_iou": 0.9348164176076814,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_383.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 30,
+    "association_iou": 0.9564411492122336,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_384.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 90,
+    "association_iou": 0.947945205479452,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_389.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 1,
+    "association_iou": 0.9359344894026975,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_391.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 3,
+    "association_iou": 0.9427587022742732,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_393.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 86,
+    "association_iou": 0.91825415963347,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_394.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 64,
+    "association_iou": 0.9750240153698367,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_394.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 27,
+    "association_iou": 0.9208296164139161,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_394.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 78,
+    "association_iou": 0.8944350042480883,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_396.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 89,
+    "association_iou": 0.9591059182118364,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_396.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 53,
+    "association_iou": 0.9534829359513791,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_401.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 33,
+    "association_iou": 0.9838709677419355,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_401.jpg",
+    "pred_index": 8,
+    "auxiliary_index": 59,
+    "association_iou": 0.9833333333333333,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_401.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 8,
+    "association_iou": 0.9709443099273608,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_401.jpg",
+    "pred_index": 7,
+    "auxiliary_index": 52,
+    "association_iou": 0.9707021791767555,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_401.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 58,
+    "association_iou": 0.9657621100684758,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_401.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 51,
+    "association_iou": 0.9567350579839429,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_401.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 48,
+    "association_iou": 0.9551140544518028,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_401.jpg",
+    "pred_index": 5,
+    "auxiliary_index": 55,
+    "association_iou": 0.9383886255924171,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_401.jpg",
+    "pred_index": 6,
+    "auxiliary_index": 42,
+    "association_iou": 0.8949152542372881,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_402.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 68,
+    "association_iou": 0.7710978942292236,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_403.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 24,
+    "association_iou": 0.9830952380952381,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_404.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 18,
+    "association_iou": 0.9670948839305837,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_404.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 100,
+    "association_iou": 0.958765315739868,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_404.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 101,
+    "association_iou": 0.9575262543757292,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_404.jpg",
+    "pred_index": 7,
+    "auxiliary_index": 22,
+    "association_iou": 0.941064235743057,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_404.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 48,
+    "association_iou": 0.9344581440622972,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_404.jpg",
+    "pred_index": 6,
+    "auxiliary_index": 94,
+    "association_iou": 0.9297798377752028,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_404.jpg",
+    "pred_index": 5,
+    "auxiliary_index": 82,
+    "association_iou": 0.9241912119748914,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_404.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 54,
+    "association_iou": 0.9185994647636039,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_407.jpg",
+    "pred_index": 7,
+    "auxiliary_index": 56,
+    "association_iou": 1.0,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_407.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 92,
+    "association_iou": 0.9444056757385438,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_407.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 41,
+    "association_iou": 0.9101796407185628,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_407.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 48,
+    "association_iou": 0.9001019367991845,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_413.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 0,
+    "association_iou": 0.9209593461465988,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_417.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 9,
+    "association_iou": 0.8760424512153372,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_419.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 22,
+    "association_iou": 0.9208937198067633,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_420.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 14,
+    "association_iou": 0.9105644546147978,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_424.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 28,
+    "association_iou": 0.99453125,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_436.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 71,
+    "association_iou": 0.9549636803874092,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_436.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 6,
+    "association_iou": 0.9414929388029589,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_436.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 24,
+    "association_iou": 0.9254840162089149,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_436.jpg",
+    "pred_index": 6,
+    "auxiliary_index": 65,
+    "association_iou": 0.9143117593436645,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_437.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 0,
+    "association_iou": 0.8996520190984867,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_438.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 24,
+    "association_iou": 0.9725671918443003,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_442.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 26,
+    "association_iou": 0.9167923579688285,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_448.jpg",
+    "pred_index": 7,
+    "auxiliary_index": 35,
+    "association_iou": 0.999537037037037,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_448.jpg",
+    "pred_index": 12,
+    "auxiliary_index": 74,
+    "association_iou": 0.9833333333333333,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_448.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 86,
+    "association_iou": 0.9828154425612052,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_448.jpg",
+    "pred_index": 6,
+    "auxiliary_index": 83,
+    "association_iou": 0.9719785575048733,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_448.jpg",
+    "pred_index": 10,
+    "auxiliary_index": 80,
+    "association_iou": 0.967741935483871,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_448.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 13,
+    "association_iou": 0.9571395828558331,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_448.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 59,
+    "association_iou": 0.9377192982456141,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_448.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 87,
+    "association_iou": 0.9094846253789519,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_457.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 15,
+    "association_iou": 0.9041368884002199,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_459.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 23,
+    "association_iou": 0.9285714285714286,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_459.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 117,
+    "association_iou": 0.8728448275862069,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_463.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 80,
+    "association_iou": 0.8406578592612564,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_465.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 5,
+    "association_iou": 0.9231024342788918,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_472.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 1,
+    "association_iou": 0.9121468509076578,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_476.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 36,
+    "association_iou": 0.7503649635036497,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_477.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 53,
+    "association_iou": 0.972972972972973,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_477.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 31,
+    "association_iou": 0.9410722197607444,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_477.jpg",
+    "pred_index": 5,
+    "auxiliary_index": 11,
+    "association_iou": 0.9168081494057725,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_483.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 68,
+    "association_iou": 0.9411764705882353,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_486.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 20,
+    "association_iou": 0.9398148148148148,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_486.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 59,
+    "association_iou": 0.9157427937915743,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_487.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 2,
+    "association_iou": 0.9149718260257087,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_489.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 86,
+    "association_iou": 0.9842944785276073,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_489.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 44,
+    "association_iou": 0.9518740297183411,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_489.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 47,
+    "association_iou": 0.9419068736141907,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_489.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 64,
+    "association_iou": 0.9411764705882353,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_490.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 69,
+    "association_iou": 0.9277750848279205,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_494.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 50,
+    "association_iou": 0.9473684210526315,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_494.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 46,
+    "association_iou": 0.9444444444444444,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_494.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 13,
+    "association_iou": 0.9024495058014611,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_496.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 72,
+    "association_iou": 1.0,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_496.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 51,
+    "association_iou": 0.9676346708046997,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_496.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 43,
+    "association_iou": 0.9672131147540983,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_496.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 103,
+    "association_iou": 0.9569279854147675,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_496.jpg",
+    "pred_index": 7,
+    "auxiliary_index": 22,
+    "association_iou": 0.9352730339447607,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_497.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 7,
+    "association_iou": 0.8751582501055001,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_500.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 66,
+    "association_iou": 0.946078431372549,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_501.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 51,
+    "association_iou": 0.9929742388758782,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_501.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 102,
+    "association_iou": 0.928436911487759,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_501.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 96,
+    "association_iou": 0.9191330692146353,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_501.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 74,
+    "association_iou": 0.9142019066242972,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_501.jpg",
+    "pred_index": 6,
+    "auxiliary_index": 105,
+    "association_iou": 0.887079022672243,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_501.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 92,
+    "association_iou": 0.8780914861019917,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_502.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 0,
+    "association_iou": 0.9238437303087587,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_503.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 2,
+    "association_iou": 0.9346456396552373,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_512.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 30,
+    "association_iou": 0.8741254372813593,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_514.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 31,
+    "association_iou": 0.9399293286219081,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_514.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 65,
+    "association_iou": 0.9158363366546534,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_515.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 72,
+    "association_iou": 0.8666666666666667,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_519.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 27,
+    "association_iou": 0.9475063938618926,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_521.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 99,
+    "association_iou": 0.95522030651341,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_521.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 73,
+    "association_iou": 0.9397247271001424,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_524.jpg",
+    "pred_index": 6,
+    "auxiliary_index": 93,
+    "association_iou": 0.972972972972973,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_524.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 85,
+    "association_iou": 0.9552380952380952,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_524.jpg",
+    "pred_index": 8,
+    "auxiliary_index": 102,
+    "association_iou": 0.9431205035971223,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_524.jpg",
+    "pred_index": 5,
+    "auxiliary_index": 60,
+    "association_iou": 0.9408444344095732,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_524.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 1,
+    "association_iou": 0.9155575952271684,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_524.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 5,
+    "association_iou": 0.9030431705590941,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_526.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 1,
+    "association_iou": 0.9226384172797585,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_528.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 1,
+    "association_iou": 0.9104698621273207,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_529.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 75,
+    "association_iou": 0.9641931684334512,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_531.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 55,
+    "association_iou": 0.9526127049180327,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_531.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 73,
+    "association_iou": 0.912,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_534.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 65,
+    "association_iou": 0.9569625957638576,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_534.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 71,
+    "association_iou": 0.9494252873563218,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_534.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 111,
+    "association_iou": 0.9406006674082313,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_534.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 108,
+    "association_iou": 0.8661912751677853,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_538.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 79,
+    "association_iou": 0.9750175110903573,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_538.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 65,
+    "association_iou": 0.9546834851670171,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_538.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 81,
+    "association_iou": 0.9521800281293952,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_542.jpg",
+    "pred_index": 10,
+    "auxiliary_index": 100,
+    "association_iou": 0.9833788706739527,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_542.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 98,
+    "association_iou": 0.9447852760736196,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_542.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 110,
+    "association_iou": 0.9331111111111111,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_542.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 109,
+    "association_iou": 0.9232218558643429,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_543.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 21,
+    "association_iou": 0.9433467741935484,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_543.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 53,
+    "association_iou": 0.9317683194383501,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_543.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 65,
+    "association_iou": 0.9314703925482368,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_546.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 20,
+    "association_iou": 0.9325438781983506,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_551.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 60,
+    "association_iou": 0.9261477045908184,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_556.jpg",
+    "pred_index": 6,
+    "auxiliary_index": 1,
+    "association_iou": 0.7747119078104994,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_557.jpg",
+    "pred_index": 14,
+    "auxiliary_index": 88,
+    "association_iou": 0.9840496233938857,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_557.jpg",
+    "pred_index": 5,
+    "auxiliary_index": 89,
+    "association_iou": 0.9799809342230696,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_557.jpg",
+    "pred_index": 9,
+    "auxiliary_index": 67,
+    "association_iou": 0.9571782736082939,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_557.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 94,
+    "association_iou": 0.954227733934611,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_557.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 40,
+    "association_iou": 0.938498789346247,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_557.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 100,
+    "association_iou": 0.9173553719008265,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_557.jpg",
+    "pred_index": 13,
+    "auxiliary_index": 97,
+    "association_iou": 0.9135446685878963,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_562.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 8,
+    "association_iou": 0.9830508474576272,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_562.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 75,
+    "association_iou": 0.8849315068493151,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_566.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 6,
+    "association_iou": 0.9680953780277906,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_566.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 1,
+    "association_iou": 0.9353761396323924,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_573.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 2,
+    "association_iou": 0.9650162771488265,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_574.jpg",
+    "pred_index": 8,
+    "auxiliary_index": 96,
+    "association_iou": 0.9838305625142336,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_574.jpg",
+    "pred_index": 9,
+    "auxiliary_index": 77,
+    "association_iou": 0.9656036446469248,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_574.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 3,
+    "association_iou": 0.9437260536398467,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_574.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 49,
+    "association_iou": 0.9411219286045434,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_574.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 97,
+    "association_iou": 0.9303908651734739,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_574.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 59,
+    "association_iou": 0.9295644114921223,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_574.jpg",
+    "pred_index": 7,
+    "auxiliary_index": 98,
+    "association_iou": 0.9029418080309212,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_574.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 4,
+    "association_iou": 0.8906695938529089,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_576.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 49,
+    "association_iou": 0.954337899543379,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_576.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 48,
+    "association_iou": 0.9325696995893668,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_576.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 38,
+    "association_iou": 0.928436911487759,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_577.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 7,
+    "association_iou": 0.9344364580213637,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_577.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 5,
+    "association_iou": 0.9302968409586057,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_579.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 1,
+    "association_iou": 0.9491860642020387,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_581.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 8,
+    "association_iou": 0.9190785204412719,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_585.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 62,
+    "association_iou": 0.9858796296296296,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_585.jpg",
+    "pred_index": 8,
+    "auxiliary_index": 100,
+    "association_iou": 0.972739981360671,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_585.jpg",
+    "pred_index": 11,
+    "auxiliary_index": 20,
+    "association_iou": 0.9245283018867925,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_585.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 75,
+    "association_iou": 0.8843011702362552,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_586.jpg",
+    "pred_index": 16,
+    "auxiliary_index": 69,
+    "association_iou": 1.0,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_586.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 97,
+    "association_iou": 0.9824074074074074,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_586.jpg",
+    "pred_index": 10,
+    "auxiliary_index": 50,
+    "association_iou": 0.9653791804050872,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_586.jpg",
+    "pred_index": 9,
+    "auxiliary_index": 73,
+    "association_iou": 0.9645238095238096,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_586.jpg",
+    "pred_index": 12,
+    "auxiliary_index": 65,
+    "association_iou": 0.9569699686239355,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_586.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 87,
+    "association_iou": 0.9566728452270621,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_586.jpg",
+    "pred_index": 13,
+    "auxiliary_index": 60,
+    "association_iou": 0.9350476612724451,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_586.jpg",
+    "pred_index": 11,
+    "auxiliary_index": 99,
+    "association_iou": 0.9310189359783588,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_586.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 36,
+    "association_iou": 0.9305993690851735,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_586.jpg",
+    "pred_index": 5,
+    "auxiliary_index": 58,
+    "association_iou": 0.9248291571753986,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_586.jpg",
+    "pred_index": 8,
+    "auxiliary_index": 77,
+    "association_iou": 0.9150614991877466,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_586.jpg",
+    "pred_index": 7,
+    "auxiliary_index": 41,
+    "association_iou": 0.9142988084326306,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_586.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 67,
+    "association_iou": 0.899930345948456,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_586.jpg",
+    "pred_index": 6,
+    "auxiliary_index": 13,
+    "association_iou": 0.8923248053392658,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_586.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 16,
+    "association_iou": 0.8827146435891596,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_589.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 87,
+    "association_iou": 0.9997578692493947,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_589.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 47,
+    "association_iou": 0.9552380952380952,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_589.jpg",
+    "pred_index": 5,
+    "auxiliary_index": 24,
+    "association_iou": 0.9078404401650619,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_590.jpg",
+    "pred_index": 12,
+    "auxiliary_index": 2,
+    "association_iou": 0.8009377664109122,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_592.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 2,
+    "association_iou": 0.9351742007992008,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_598.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 0,
+    "association_iou": 0.9722222222222222,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_598.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 27,
+    "association_iou": 0.9375589066918002,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_601.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 41,
+    "association_iou": 0.9997507477567298,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_601.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 61,
+    "association_iou": 0.9557169634489222,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_601.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 68,
+    "association_iou": 0.9256661991584852,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_603.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 69,
+    "association_iou": 0.9696969696969697,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_607.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 59,
+    "association_iou": 0.8974358974358975,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_607.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 16,
+    "association_iou": 0.8760529482551144,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_612.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 5,
+    "association_iou": 0.9653788258906172,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_612.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 4,
+    "association_iou": 0.9433968580778533,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_613.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 79,
+    "association_iou": 0.9644727852425415,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_616.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 39,
+    "association_iou": 0.9411764705882353,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_617.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 103,
+    "association_iou": 0.9430816861157418,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_617.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 75,
+    "association_iou": 0.9137891077636153,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_627.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 99,
+    "association_iou": 0.8996606883179835,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_630.jpg",
+    "pred_index": 9,
+    "auxiliary_index": 76,
+    "association_iou": 0.9926894107221976,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_630.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 43,
+    "association_iou": 0.9727477477477477,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_630.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 97,
+    "association_iou": 0.9470522803114572,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_630.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 88,
+    "association_iou": 0.9419742107603379,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_630.jpg",
+    "pred_index": 8,
+    "auxiliary_index": 8,
+    "association_iou": 0.9357159433743328,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_630.jpg",
+    "pred_index": 6,
+    "auxiliary_index": 39,
+    "association_iou": 0.9301801801801802,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_630.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 70,
+    "association_iou": 0.916352340803195,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_630.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 48,
+    "association_iou": 0.9037553406791096,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_630.jpg",
+    "pred_index": 12,
+    "auxiliary_index": 54,
+    "association_iou": 0.8908541846419327,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_630.jpg",
+    "pred_index": 7,
+    "auxiliary_index": 33,
+    "association_iou": 0.8680117696511139,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_635.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 26,
+    "association_iou": 0.9239577972207926,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_636.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 47,
+    "association_iou": 0.8918128654970761,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_637.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 20,
+    "association_iou": 0.9484469370146679,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_637.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 96,
+    "association_iou": 0.9469147005444646,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_637.jpg",
+    "pred_index": 5,
+    "auxiliary_index": 97,
+    "association_iou": 0.9403185999551268,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_637.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 85,
+    "association_iou": 0.9378473976755938,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_637.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 89,
+    "association_iou": 0.9335556084782091,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_637.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 26,
+    "association_iou": 0.9026425591098748,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_638.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 12,
+    "association_iou": 0.9411764705882353,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_640.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 5,
+    "association_iou": 0.9607193563653573,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_640.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 32,
+    "association_iou": 0.9551949624606442,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_640.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 60,
+    "association_iou": 0.9402501157943493,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_640.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 69,
+    "association_iou": 0.9050576752440106,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_644.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 77,
+    "association_iou": 0.9982552342971087,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_644.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 65,
+    "association_iou": 0.9541353383458646,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_644.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 75,
+    "association_iou": 0.9398148148148148,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_648.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 82,
+    "association_iou": 0.9421135292797846,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_648.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 65,
+    "association_iou": 0.8793724825100699,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_656.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 54,
+    "association_iou": 0.9562297359888837,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_656.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 61,
+    "association_iou": 0.9270576638738295,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_660.jpg",
+    "pred_index": 5,
+    "auxiliary_index": 91,
+    "association_iou": 0.9814030131826742,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_660.jpg",
+    "pred_index": 6,
+    "auxiliary_index": 84,
+    "association_iou": 0.97747963584092,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_660.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 60,
+    "association_iou": 0.976982680036463,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_660.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 49,
+    "association_iou": 0.9409888357256778,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_660.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 80,
+    "association_iou": 0.9397171342453049,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_660.jpg",
+    "pred_index": 7,
+    "auxiliary_index": 3,
+    "association_iou": 0.9395553496989347,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_660.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 79,
+    "association_iou": 0.9389075227599425,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_660.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 53,
+    "association_iou": 0.9047506499645473,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_661.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 9,
+    "association_iou": 0.8607615523795971,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_662.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 16,
+    "association_iou": 0.881478752149349,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_675.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 98,
+    "association_iou": 1.0,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_675.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 97,
+    "association_iou": 0.8582375478927203,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_676.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 77,
+    "association_iou": 0.9382839939789263,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_676.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 52,
+    "association_iou": 0.9313113291703836,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_683.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 7,
+    "association_iou": 0.952464062886513,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_683.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 6,
+    "association_iou": 0.938120953044822,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_688.jpg",
+    "pred_index": 7,
+    "auxiliary_index": 81,
+    "association_iou": 0.9658453281288119,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_688.jpg",
+    "pred_index": 4,
+    "auxiliary_index": 94,
+    "association_iou": 0.9502977553825012,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_688.jpg",
+    "pred_index": 5,
+    "auxiliary_index": 53,
+    "association_iou": 0.9413886384129847,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_688.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 0,
+    "association_iou": 0.9399853622834837,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_688.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 92,
+    "association_iou": 0.9279411764705883,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_688.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 5,
+    "association_iou": 0.9252873563218391,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_688.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 3,
+    "association_iou": 0.9087575496117343,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_688.jpg",
+    "pred_index": 6,
+    "auxiliary_index": 18,
+    "association_iou": 0.8865175456597578,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_689.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 51,
+    "association_iou": 0.9714285714285714,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_689.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 41,
+    "association_iou": 0.9562297359888837,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_689.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 54,
+    "association_iou": 0.9535353535353536,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_689.jpg",
+    "pred_index": 3,
+    "auxiliary_index": 63,
+    "association_iou": 0.9308091052512959,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_693.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 10,
+    "association_iou": 0.9612729883726316,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_693.jpg",
+    "pred_index": 2,
+    "auxiliary_index": 11,
+    "association_iou": 0.913164881442827,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_694.jpg",
+    "pred_index": 1,
+    "auxiliary_index": 65,
+    "association_iou": 0.9819444444444444,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  },
+  {
+    "key": "test/IR/image/test_694.jpg",
+    "pred_index": 0,
+    "auxiliary_index": 48,
+    "association_iou": 0.89927264712365,
+    "auxiliary_class_ignored": true,
+    "primary_geometry_changed": true,
+    "diagnostic_shape_changed": true
+  }
+]

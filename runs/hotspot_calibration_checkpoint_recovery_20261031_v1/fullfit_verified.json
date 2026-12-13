@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "retained_delta_sha256": "99efa19cbf35e306cc47e6fe802e335e60dfee37c9f0178bdb892caf77c3c0d6",
+  "context_mode": "actual",
+  "source_bindings_unchanged": true,
+  "checkpoint_validation_recovered": true,
+  "prediction_reload_parity": true,
+  "original_failure_preserved": true
+}

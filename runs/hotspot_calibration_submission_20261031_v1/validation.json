@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "official_checker_exit_code": 0,
+  "official_checker_sha256": "bc0aac69d017b2deedfd139257f63cef78c76336150b7b87c22063f4e5ea39ea",
+  "submission_sha256": "ac9072d73ca9c135d34009bc1fcbd59eb6c34c1d830ff62c7a098ae43ccc4a67",
+  "submission_bytes": 6160750,
+  "image_records": 1392,
+  "object_count": 65186,
+  "changed_IR_solar_to_hotspot": 438,
+  "all_other_objects_literal_equal": 64748,
+  "EO_and_old_hotspot_and_crack_literal_equal": true,
+  "instance_counts_and_order_unchanged": true,
+  "counts": {
+    "EO_crack": 52,
+    "EO_solar_panel": 37249,
+    "IR_hotspot": 1049,
+    "IR_solar_panel": 26836
+  },
+  "no_manual_test_labels_or_answers": true,
+  "exploratory": true,
+  "official_score_pending": true,
+  "format_check_not_proof_of_accuracy": true
+}

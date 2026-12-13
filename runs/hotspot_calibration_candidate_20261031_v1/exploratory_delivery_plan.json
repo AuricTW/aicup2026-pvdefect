@@ -1,0 +1,25 @@
+{
+  "registered_at": "2026-10-31T04:51:50.105187+08:00",
+  "purpose": "Official diagnostic test of a positive component-level all12 pooled result, not a declaration that low official hotspot F1 is solved",
+  "authorization": "User explicitly permits autonomous experiments and worthwhile uploadable tests after cross-capture improvement evidence",
+  "decision_origin": "Exploratory engineering judgment after observing actual-EO all12 F1 .90471253 versus .90016367 and six extra negative-capture false positives; not a preregistered confirmatory scientific claim",
+  "selection": "Wait for constant-context trial complete or preregistered pilot futility; among independently audited all12 trials satisfying all original gates except zero additional negative false positives, prefer any strict-passing model, then highest pooled Hot F1; tie prefer constant context",
+  "strict_study_acceptance_flags_and_failed_gates_remain_unchanged": true,
+  "zero_extra_negative_false_positive_gate_not_relabelled_passed": true,
+  "exploratory_submission_eligibility_distinct_from_strict_research_qualification": true,
+  "no_threshold_epoch_or_test_answer_selection": true,
+  "threshold": 0.95,
+  "fresh_all12_fit_from_original_source_initializer_required": true,
+  "final_checkpoint_requires_tensor_and_prediction_reload_parity": true,
+  "official_grader_check_SHA_and_fixed_field_comparison_required": true,
+  "limits": [
+    "All captures have research exposure.",
+    "Only new fitted classifier components exclude held-out captures; fixed proposal providers may have training exposure.",
+    "Metric is a local reconstruction, not the organizer hidden evaluator.",
+    "Extra false positives and unknown text scores can negate gains on the official test.",
+    "One sampler seed and four positive captures do not establish statistical or unseen-site robustness."
+  ],
+  "no_manual_test_labels_or_answers": true,
+  "no_paid_API": true,
+  "no_scheduler": true
+}

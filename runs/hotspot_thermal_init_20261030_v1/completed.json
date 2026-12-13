@@ -1,0 +1,311 @@
+{
+  "completed": true,
+  "arms": [
+    {
+      "fold": "G04",
+      "arm": "generic",
+      "epochs": 8,
+      "initial_state_sha256": "751e3f66c68647281d5da71bf5c898a7d51f8aa89e24452c483066f52d8059fb",
+      "outside_factor_prefix_sha256": "9b299a7607d96f55baa5d0d183831a9b151c7fedfd127d184d0bc76272e1ea83",
+      "outside_factor_final_unchanged": true,
+      "sequence_sha256": "38d6100722032b47d3315d553d42f9135f889398f4fd6988ae83c9faa8e7a2b0",
+      "inverted": 16283,
+      "fit_groups": [
+        "G01",
+        "G02",
+        "G03",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "evaluation_groups": [
+        "G04"
+      ],
+      "checkpoint_sha256": "31f00f06a5f76307e795e562d117aba133bad5d88ca3aeea4efdb9fee3886d41",
+      "oof_sha256": "38cde029c1c40398792a823814537c82a5d65cc79406e828bc41718bcac271eb",
+      "finite_weights": true,
+      "elapsed_seconds": 134.41672563552856
+    },
+    {
+      "fold": "G04",
+      "arm": "thermal",
+      "epochs": 8,
+      "initial_state_sha256": "b4956171c8cf2d5918f323c4d37474d737034ae348d7b7ef44d76a88a89683e6",
+      "outside_factor_prefix_sha256": "9b299a7607d96f55baa5d0d183831a9b151c7fedfd127d184d0bc76272e1ea83",
+      "outside_factor_final_unchanged": true,
+      "sequence_sha256": "38d6100722032b47d3315d553d42f9135f889398f4fd6988ae83c9faa8e7a2b0",
+      "inverted": 16283,
+      "fit_groups": [
+        "G01",
+        "G02",
+        "G03",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "evaluation_groups": [
+        "G04"
+      ],
+      "checkpoint_sha256": "4bb86307515244d4af6a1ba88db05e24ca4342f88e317b56ab112ac409971b65",
+      "oof_sha256": "c49ec5335e822beca1209e05f69a732dea8e0e73dddec651ca86c7b25768ce0d",
+      "finite_weights": true,
+      "elapsed_seconds": 133.4272997379303
+    },
+    {
+      "fold": "G02",
+      "arm": "generic",
+      "epochs": 8,
+      "initial_state_sha256": "751e3f66c68647281d5da71bf5c898a7d51f8aa89e24452c483066f52d8059fb",
+      "outside_factor_prefix_sha256": "9b299a7607d96f55baa5d0d183831a9b151c7fedfd127d184d0bc76272e1ea83",
+      "outside_factor_final_unchanged": true,
+      "sequence_sha256": "ef237e3f9029c4e565d4526d68611dbcdbb4c45ec87276e04fd9e92291d875da",
+      "inverted": 16283,
+      "fit_groups": [
+        "G01",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "evaluation_groups": [
+        "G02"
+      ],
+      "checkpoint_sha256": "4e281fa31d302beac1d8e3d26ba13c9054db64d9afc0559eb51f6154ec10dbb5",
+      "oof_sha256": "9a0c6d44086e03817a8713b4aa3544da4e2085c226d7552af650c732a9486a8a",
+      "finite_weights": true,
+      "elapsed_seconds": 169.24340057373047
+    },
+    {
+      "fold": "G02",
+      "arm": "thermal",
+      "epochs": 8,
+      "initial_state_sha256": "b4956171c8cf2d5918f323c4d37474d737034ae348d7b7ef44d76a88a89683e6",
+      "outside_factor_prefix_sha256": "9b299a7607d96f55baa5d0d183831a9b151c7fedfd127d184d0bc76272e1ea83",
+      "outside_factor_final_unchanged": true,
+      "sequence_sha256": "ef237e3f9029c4e565d4526d68611dbcdbb4c45ec87276e04fd9e92291d875da",
+      "inverted": 16283,
+      "fit_groups": [
+        "G01",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "evaluation_groups": [
+        "G02"
+      ],
+      "checkpoint_sha256": "ef11ad5c0c4f00af30bfe6121c08dae11f82fef30baff7ee21816994208e5f8d",
+      "oof_sha256": "b9f5e1a8ca148172a73c5581b29b066ba4d2971a9b8714b5b01c05b9d6057e0e",
+      "finite_weights": true,
+      "elapsed_seconds": 167.85019731521606
+    },
+    {
+      "fold": "G03",
+      "arm": "generic",
+      "epochs": 8,
+      "initial_state_sha256": "751e3f66c68647281d5da71bf5c898a7d51f8aa89e24452c483066f52d8059fb",
+      "outside_factor_prefix_sha256": "9b299a7607d96f55baa5d0d183831a9b151c7fedfd127d184d0bc76272e1ea83",
+      "outside_factor_final_unchanged": true,
+      "sequence_sha256": "a3f7ec3dd1e218cf84d802a70d41f130104c74fc4c3aff451f17fd3496cb5523",
+      "inverted": 16283,
+      "fit_groups": [
+        "G01",
+        "G02",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "evaluation_groups": [
+        "G03"
+      ],
+      "checkpoint_sha256": "0a28416dbbfcf42d19e9f9bf5c944cffcb9543b204d5fb9cf1f9f490cf612ca3",
+      "oof_sha256": "d2dba4637eceed2f5a2554e8d40875f9401e73e32ca8a9b3fe569d9d78d5b4db",
+      "finite_weights": true,
+      "elapsed_seconds": 127.92715835571289
+    },
+    {
+      "fold": "G03",
+      "arm": "thermal",
+      "epochs": 8,
+      "initial_state_sha256": "b4956171c8cf2d5918f323c4d37474d737034ae348d7b7ef44d76a88a89683e6",
+      "outside_factor_prefix_sha256": "9b299a7607d96f55baa5d0d183831a9b151c7fedfd127d184d0bc76272e1ea83",
+      "outside_factor_final_unchanged": true,
+      "sequence_sha256": "a3f7ec3dd1e218cf84d802a70d41f130104c74fc4c3aff451f17fd3496cb5523",
+      "inverted": 16283,
+      "fit_groups": [
+        "G01",
+        "G02",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "evaluation_groups": [
+        "G03"
+      ],
+      "checkpoint_sha256": "7e08d63afb28663530c866c91f605a35a358442cf31790407e2f50069bef1319",
+      "oof_sha256": "db61b13ff1821dd04cd3c6c9eda3f82ac3bb7616b51003485a76ea7274f0f0c7",
+      "finite_weights": true,
+      "elapsed_seconds": 127.02315616607666
+    },
+    {
+      "fold": "G01",
+      "arm": "generic",
+      "epochs": 8,
+      "initial_state_sha256": "751e3f66c68647281d5da71bf5c898a7d51f8aa89e24452c483066f52d8059fb",
+      "outside_factor_prefix_sha256": "9b299a7607d96f55baa5d0d183831a9b151c7fedfd127d184d0bc76272e1ea83",
+      "outside_factor_final_unchanged": true,
+      "sequence_sha256": "2152ec2c34d2d77f0ea28d816f7484d9daa14b848b7808a5eb7d9f0b80f2a004",
+      "inverted": 16283,
+      "fit_groups": [
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "evaluation_groups": [
+        "G01"
+      ],
+      "checkpoint_sha256": "14e6bb5bd9cb2afdf920a9f8fb285717761b52a7785f860c2c90ae07f93b060d",
+      "oof_sha256": "b67f7f59c200a63d83da9e5f8163ef1666cbe98454a6ef01141e8731749a6b7b",
+      "finite_weights": true,
+      "elapsed_seconds": 131.5246410369873
+    },
+    {
+      "fold": "G01",
+      "arm": "thermal",
+      "epochs": 8,
+      "initial_state_sha256": "b4956171c8cf2d5918f323c4d37474d737034ae348d7b7ef44d76a88a89683e6",
+      "outside_factor_prefix_sha256": "9b299a7607d96f55baa5d0d183831a9b151c7fedfd127d184d0bc76272e1ea83",
+      "outside_factor_final_unchanged": true,
+      "sequence_sha256": "2152ec2c34d2d77f0ea28d816f7484d9daa14b848b7808a5eb7d9f0b80f2a004",
+      "inverted": 16283,
+      "fit_groups": [
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "evaluation_groups": [
+        "G01"
+      ],
+      "checkpoint_sha256": "d616f9bae58aa1ac2229cb644946c2c41f359ceea6a997c497d65a4452ef4747",
+      "oof_sha256": "0ee9e1ec0d5ac6ae87ffed05df1cf18ae28ecea1039e1d58429f6c6950b93c86",
+      "finite_weights": true,
+      "elapsed_seconds": 131.06617641448975
+    },
+    {
+      "fold": "GNEG",
+      "arm": "generic",
+      "epochs": 8,
+      "initial_state_sha256": "751e3f66c68647281d5da71bf5c898a7d51f8aa89e24452c483066f52d8059fb",
+      "outside_factor_prefix_sha256": "9b299a7607d96f55baa5d0d183831a9b151c7fedfd127d184d0bc76272e1ea83",
+      "outside_factor_final_unchanged": true,
+      "sequence_sha256": "93c40bb28e99cfceddc0652f7796853feb4841ce38a75e7a7181fe3f0a9aae6d",
+      "inverted": 16283,
+      "fit_groups": [
+        "G01",
+        "G02",
+        "G03",
+        "G04"
+      ],
+      "evaluation_groups": [
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "checkpoint_sha256": "cc17311af2e852dd0e173bb99949c9728ae2ef2a348b235c6635a204a2ea4d4f",
+      "oof_sha256": "5d46cffb59985f3549a477e634296665f346520173f488f816711429cdebb3ee",
+      "finite_weights": true,
+      "elapsed_seconds": 141.86246800422668
+    },
+    {
+      "fold": "GNEG",
+      "arm": "thermal",
+      "epochs": 8,
+      "initial_state_sha256": "b4956171c8cf2d5918f323c4d37474d737034ae348d7b7ef44d76a88a89683e6",
+      "outside_factor_prefix_sha256": "9b299a7607d96f55baa5d0d183831a9b151c7fedfd127d184d0bc76272e1ea83",
+      "outside_factor_final_unchanged": true,
+      "sequence_sha256": "93c40bb28e99cfceddc0652f7796853feb4841ce38a75e7a7181fe3f0a9aae6d",
+      "inverted": 16283,
+      "fit_groups": [
+        "G01",
+        "G02",
+        "G03",
+        "G04"
+      ],
+      "evaluation_groups": [
+        "G05",
+        "G06",
+        "G07",
+        "G08",
+        "G09",
+        "G10",
+        "G11",
+        "G12"
+      ],
+      "checkpoint_sha256": "ae7c9b4376272c885eb827f9c3fb6f73467f520560ef7245f11180d9d572ba4e",
+      "oof_sha256": "8cecb9508cf1442896e51c200e8137a092b8348d88781ccddcd21fdb855f4261",
+      "finite_weights": true,
+      "elapsed_seconds": 140.41999530792236
+    }
+  ],
+  "target_elapsed_seconds": 1408.1743083000183,
+  "total_elapsed_seconds": 1694.4694292545319,
+  "source_bindings_unchanged": true,
+  "no_test_inference": true,
+  "no_submission_generated": true,
+  "protocol_sha256": "c210c996e4f7b4eeccd9d9b11f29d7f012c744e3ce2cd9c9ea16030ce96bf76c"
+}

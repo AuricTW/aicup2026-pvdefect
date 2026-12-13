@@ -1,0 +1,44 @@
+{
+  "complete": true,
+  "frames": 2500,
+  "frames_per_arm": 1250,
+  "original_source_checks": 3750,
+  "all_native_decode_slice_matches": true,
+  "all_polygon_roundtrip_passed": true,
+  "GT_used_to_choose_crop": false,
+  "native_pixels_added": false,
+  "class_counts": {
+    "control:IR:class0": 16703,
+    "roi:IR:class0": 16703,
+    "control:IR:class1": 268,
+    "roi:IR:class1": 268,
+    "control:EO:class0": 19174,
+    "roi:EO:class0": 19174,
+    "control:EO:class1": 233,
+    "roi:EO:class1": 233
+  },
+  "crop_applied": {
+    "IR": 115,
+    "EO": 247
+  },
+  "seconds": 1503.092895142001,
+  "CPU_seconds": 300.619579024,
+  "cv2": "5.0.0",
+  "numpy": "2.2.6",
+  "builder_source_SHA": "bd7e027102d0d2933bd2be9ce9bdd0368a819099d97a9fcaaa220cf338076954",
+  "policy_source_SHA": "fa0228efbcd6df1d38782432a73006b3061755e9476497fd39220b5da684d52f",
+  "base_protocol_SHA": "15411319a596b379cb4fa636a50dec4c21afac0da3e30e9e528da0961cacf1d1",
+  "crop_policy": {
+    "version": "native_uniform_background_context_v2",
+    "background_color_tolerance": 8,
+    "border_band_pixels": 4,
+    "border_black_fraction_min": 0.98,
+    "minimum_content_extent": 16,
+    "context_fraction": 0.1,
+    "minimum_context_pixels": 16,
+    "maximum_crop_area_fraction": 0.8
+  },
+  "new_model_epochs": 0,
+  "known_memory_faults_resolved": false,
+  "memory_health_clearance": false
+}

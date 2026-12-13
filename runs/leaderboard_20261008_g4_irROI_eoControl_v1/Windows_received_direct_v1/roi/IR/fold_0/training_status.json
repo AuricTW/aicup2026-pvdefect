@@ -1,0 +1,13 @@
+{
+  "state": "complete",
+  "epochs": 120,
+  "seconds": 2501.6345865380063,
+  "selected_checkpoint": "last.pt",
+  "checkpoint_sha256": "f3699002efdf9f5a0d5a03104d8c8fbe83d15b9e1be34944d9f085fbcf61735f",
+  "checkpoint_CRC_all_members_passed": true,
+  "outer_or_dev_not_used_for_selection": true,
+  "supervision_classes": 2,
+  "known_memory_faults_resolved": false,
+  "memory_health_clearance": false,
+  "human_authorized_training": true
+}

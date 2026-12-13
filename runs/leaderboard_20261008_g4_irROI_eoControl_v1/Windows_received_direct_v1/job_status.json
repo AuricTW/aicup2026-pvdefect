@@ -1,0 +1,547 @@
+{
+  "state": "complete_pending_independent_verification",
+  "pid": 19188,
+  "started_UTC": "2026-10-08T01:08:35.107439+00:00",
+  "stages": [
+    {
+      "name": "IR_roi_fold0_train",
+      "argv": [
+        ".venv-round7/bin/python",
+        "-B",
+        "-X",
+        "pycache_prefix=/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/runtime_bytecode/IR",
+        "-u",
+        "-m",
+        "scripts.train_g4_final_candidate_v1",
+        "train",
+        "--modality",
+        "IR"
+      ],
+      "actual_exit": 0,
+      "seconds": 2520.5175718579994,
+      "log": "logs/IR_roi_fold0_train.log",
+      "owned_loader_cleanup": [
+        {
+          "role": "train_loader",
+          "pid": 19253,
+          "owner_pid": 19190,
+          "start_ticks": "6077920",
+          "uid": "1000",
+          "argv": [
+            ".venv-round7/bin/python",
+            "-B",
+            "-X",
+            "pycache_prefix=/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/runtime_bytecode/IR",
+            "-u",
+            "-m",
+            "scripts.train_g4_final_candidate_v1",
+            "train",
+            "--modality",
+            "IR"
+          ],
+          "already_exited": true
+        },
+        {
+          "role": "train_loader",
+          "pid": 19261,
+          "owner_pid": 19190,
+          "start_ticks": "6077923",
+          "uid": "1000",
+          "argv": [
+            ".venv-round7/bin/python",
+            "-B",
+            "-X",
+            "pycache_prefix=/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/runtime_bytecode/IR",
+            "-u",
+            "-m",
+            "scripts.train_g4_final_candidate_v1",
+            "train",
+            "--modality",
+            "IR"
+          ],
+          "already_exited": true
+        },
+        {
+          "role": "train_loader",
+          "pid": 19269,
+          "owner_pid": 19190,
+          "start_ticks": "6077926",
+          "uid": "1000",
+          "argv": [
+            ".venv-round7/bin/python",
+            "-B",
+            "-X",
+            "pycache_prefix=/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/runtime_bytecode/IR",
+            "-u",
+            "-m",
+            "scripts.train_g4_final_candidate_v1",
+            "train",
+            "--modality",
+            "IR"
+          ],
+          "already_exited": true
+        },
+        {
+          "role": "train_loader",
+          "pid": 19277,
+          "owner_pid": 19190,
+          "start_ticks": "6077929",
+          "uid": "1000",
+          "argv": [
+            ".venv-round7/bin/python",
+            "-B",
+            "-X",
+            "pycache_prefix=/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/runtime_bytecode/IR",
+            "-u",
+            "-m",
+            "scripts.train_g4_final_candidate_v1",
+            "train",
+            "--modality",
+            "IR"
+          ],
+          "already_exited": true
+        },
+        {
+          "role": "test_loader",
+          "pid": 19320,
+          "owner_pid": 19190,
+          "start_ticks": "6077940",
+          "uid": "1000",
+          "argv": [
+            ".venv-round7/bin/python",
+            "-B",
+            "-X",
+            "pycache_prefix=/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/runtime_bytecode/IR",
+            "-u",
+            "-m",
+            "scripts.train_g4_final_candidate_v1",
+            "train",
+            "--modality",
+            "IR"
+          ],
+          "already_exited": true
+        },
+        {
+          "role": "test_loader",
+          "pid": 19328,
+          "owner_pid": 19190,
+          "start_ticks": "6077946",
+          "uid": "1000",
+          "argv": [
+            ".venv-round7/bin/python",
+            "-B",
+            "-X",
+            "pycache_prefix=/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/runtime_bytecode/IR",
+            "-u",
+            "-m",
+            "scripts.train_g4_final_candidate_v1",
+            "train",
+            "--modality",
+            "IR"
+          ],
+          "already_exited": true
+        },
+        {
+          "role": "test_loader",
+          "pid": 19336,
+          "owner_pid": 19190,
+          "start_ticks": "6077950",
+          "uid": "1000",
+          "argv": [
+            ".venv-round7/bin/python",
+            "-B",
+            "-X",
+            "pycache_prefix=/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/runtime_bytecode/IR",
+            "-u",
+            "-m",
+            "scripts.train_g4_final_candidate_v1",
+            "train",
+            "--modality",
+            "IR"
+          ],
+          "already_exited": true
+        },
+        {
+          "role": "test_loader",
+          "pid": 19361,
+          "owner_pid": 19190,
+          "start_ticks": "6077953",
+          "uid": "1000",
+          "argv": [
+            ".venv-round7/bin/python",
+            "-B",
+            "-X",
+            "pycache_prefix=/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/runtime_bytecode/IR",
+            "-u",
+            "-m",
+            "scripts.train_g4_final_candidate_v1",
+            "train",
+            "--modality",
+            "IR"
+          ],
+          "already_exited": true
+        },
+        {
+          "role": "test_loader",
+          "pid": 19369,
+          "owner_pid": 19190,
+          "start_ticks": "6077956",
+          "uid": "1000",
+          "argv": [
+            ".venv-round7/bin/python",
+            "-B",
+            "-X",
+            "pycache_prefix=/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/runtime_bytecode/IR",
+            "-u",
+            "-m",
+            "scripts.train_g4_final_candidate_v1",
+            "train",
+            "--modality",
+            "IR"
+          ],
+          "already_exited": true
+        },
+        {
+          "role": "test_loader",
+          "pid": 19378,
+          "owner_pid": 19190,
+          "start_ticks": "6077961",
+          "uid": "1000",
+          "argv": [
+            ".venv-round7/bin/python",
+            "-B",
+            "-X",
+            "pycache_prefix=/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/runtime_bytecode/IR",
+            "-u",
+            "-m",
+            "scripts.train_g4_final_candidate_v1",
+            "train",
+            "--modality",
+            "IR"
+          ],
+          "already_exited": true
+        },
+        {
+          "role": "test_loader",
+          "pid": 19403,
+          "owner_pid": 19190,
+          "start_ticks": "6077965",
+          "uid": "1000",
+          "argv": [
+            ".venv-round7/bin/python",
+            "-B",
+            "-X",
+            "pycache_prefix=/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/runtime_bytecode/IR",
+            "-u",
+            "-m",
+            "scripts.train_g4_final_candidate_v1",
+            "train",
+            "--modality",
+            "IR"
+          ],
+          "already_exited": true
+        },
+        {
+          "role": "test_loader",
+          "pid": 19414,
+          "owner_pid": 19190,
+          "start_ticks": "6077969",
+          "uid": "1000",
+          "argv": [
+            ".venv-round7/bin/python",
+            "-B",
+            "-X",
+            "pycache_prefix=/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/runtime_bytecode/IR",
+            "-u",
+            "-m",
+            "scripts.train_g4_final_candidate_v1",
+            "train",
+            "--modality",
+            "IR"
+          ],
+          "already_exited": true
+        }
+      ]
+    },
+    {
+      "name": "EO_control_fold0_train",
+      "argv": [
+        ".venv-round7/bin/python",
+        "-B",
+        "-X",
+        "pycache_prefix=/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/runtime_bytecode/EO",
+        "-u",
+        "-m",
+        "scripts.train_g4_final_candidate_v1",
+        "train",
+        "--modality",
+        "EO"
+      ],
+      "actual_exit": 0,
+      "seconds": 3699.452286407992,
+      "log": "logs/EO_control_fold0_train.log",
+      "owned_loader_cleanup": [
+        {
+          "role": "train_loader",
+          "pid": 19928,
+          "owner_pid": 19871,
+          "start_ticks": "6330327",
+          "uid": "1000",
+          "argv": [
+            ".venv-round7/bin/python",
+            "-B",
+            "-X",
+            "pycache_prefix=/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/runtime_bytecode/EO",
+            "-u",
+            "-m",
+            "scripts.train_g4_final_candidate_v1",
+            "train",
+            "--modality",
+            "EO"
+          ],
+          "already_exited": true
+        },
+        {
+          "role": "train_loader",
+          "pid": 19936,
+          "owner_pid": 19871,
+          "start_ticks": "6330330",
+          "uid": "1000",
+          "argv": [
+            ".venv-round7/bin/python",
+            "-B",
+            "-X",
+            "pycache_prefix=/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/runtime_bytecode/EO",
+            "-u",
+            "-m",
+            "scripts.train_g4_final_candidate_v1",
+            "train",
+            "--modality",
+            "EO"
+          ],
+          "already_exited": true
+        },
+        {
+          "role": "train_loader",
+          "pid": 19944,
+          "owner_pid": 19871,
+          "start_ticks": "6330333",
+          "uid": "1000",
+          "argv": [
+            ".venv-round7/bin/python",
+            "-B",
+            "-X",
+            "pycache_prefix=/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/runtime_bytecode/EO",
+            "-u",
+            "-m",
+            "scripts.train_g4_final_candidate_v1",
+            "train",
+            "--modality",
+            "EO"
+          ],
+          "already_exited": true
+        },
+        {
+          "role": "train_loader",
+          "pid": 19952,
+          "owner_pid": 19871,
+          "start_ticks": "6330336",
+          "uid": "1000",
+          "argv": [
+            ".venv-round7/bin/python",
+            "-B",
+            "-X",
+            "pycache_prefix=/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/runtime_bytecode/EO",
+            "-u",
+            "-m",
+            "scripts.train_g4_final_candidate_v1",
+            "train",
+            "--modality",
+            "EO"
+          ],
+          "already_exited": true
+        },
+        {
+          "role": "test_loader",
+          "pid": 19980,
+          "owner_pid": 19871,
+          "start_ticks": "6330347",
+          "uid": "1000",
+          "argv": [
+            ".venv-round7/bin/python",
+            "-B",
+            "-X",
+            "pycache_prefix=/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/runtime_bytecode/EO",
+            "-u",
+            "-m",
+            "scripts.train_g4_final_candidate_v1",
+            "train",
+            "--modality",
+            "EO"
+          ],
+          "already_exited": true
+        },
+        {
+          "role": "test_loader",
+          "pid": 19988,
+          "owner_pid": 19871,
+          "start_ticks": "6330351",
+          "uid": "1000",
+          "argv": [
+            ".venv-round7/bin/python",
+            "-B",
+            "-X",
+            "pycache_prefix=/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/runtime_bytecode/EO",
+            "-u",
+            "-m",
+            "scripts.train_g4_final_candidate_v1",
+            "train",
+            "--modality",
+            "EO"
+          ],
+          "already_exited": true
+        },
+        {
+          "role": "test_loader",
+          "pid": 19999,
+          "owner_pid": 19871,
+          "start_ticks": "6330354",
+          "uid": "1000",
+          "argv": [
+            ".venv-round7/bin/python",
+            "-B",
+            "-X",
+            "pycache_prefix=/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/runtime_bytecode/EO",
+            "-u",
+            "-m",
+            "scripts.train_g4_final_candidate_v1",
+            "train",
+            "--modality",
+            "EO"
+          ],
+          "already_exited": true
+        },
+        {
+          "role": "test_loader",
+          "pid": 20019,
+          "owner_pid": 19871,
+          "start_ticks": "6330359",
+          "uid": "1000",
+          "argv": [
+            ".venv-round7/bin/python",
+            "-B",
+            "-X",
+            "pycache_prefix=/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/runtime_bytecode/EO",
+            "-u",
+            "-m",
+            "scripts.train_g4_final_candidate_v1",
+            "train",
+            "--modality",
+            "EO"
+          ],
+          "already_exited": true
+        },
+        {
+          "role": "test_loader",
+          "pid": 20027,
+          "owner_pid": 19871,
+          "start_ticks": "6330364",
+          "uid": "1000",
+          "argv": [
+            ".venv-round7/bin/python",
+            "-B",
+            "-X",
+            "pycache_prefix=/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/runtime_bytecode/EO",
+            "-u",
+            "-m",
+            "scripts.train_g4_final_candidate_v1",
+            "train",
+            "--modality",
+            "EO"
+          ],
+          "already_exited": true
+        },
+        {
+          "role": "test_loader",
+          "pid": 20035,
+          "owner_pid": 19871,
+          "start_ticks": "6330368",
+          "uid": "1000",
+          "argv": [
+            ".venv-round7/bin/python",
+            "-B",
+            "-X",
+            "pycache_prefix=/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/runtime_bytecode/EO",
+            "-u",
+            "-m",
+            "scripts.train_g4_final_candidate_v1",
+            "train",
+            "--modality",
+            "EO"
+          ],
+          "already_exited": true
+        },
+        {
+          "role": "test_loader",
+          "pid": 20043,
+          "owner_pid": 19871,
+          "start_ticks": "6330371",
+          "uid": "1000",
+          "argv": [
+            ".venv-round7/bin/python",
+            "-B",
+            "-X",
+            "pycache_prefix=/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/runtime_bytecode/EO",
+            "-u",
+            "-m",
+            "scripts.train_g4_final_candidate_v1",
+            "train",
+            "--modality",
+            "EO"
+          ],
+          "already_exited": true
+        },
+        {
+          "role": "test_loader",
+          "pid": 20068,
+          "owner_pid": 19871,
+          "start_ticks": "6330375",
+          "uid": "1000",
+          "argv": [
+            ".venv-round7/bin/python",
+            "-B",
+            "-X",
+            "pycache_prefix=/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/runtime_bytecode/EO",
+            "-u",
+            "-m",
+            "scripts.train_g4_final_candidate_v1",
+            "train",
+            "--modality",
+            "EO"
+          ],
+          "already_exited": true
+        }
+      ]
+    }
+  ],
+  "known_memory_faults_resolved": false,
+  "memory_health_clearance": false,
+  "human_authorized_training": true,
+  "driver_OS_exit_independently_captured": null,
+  "current_stage": null,
+  "current_worker_PID": 19871,
+  "current_worker_argv": [
+    ".venv-round7/bin/python",
+    "-B",
+    "-X",
+    "pycache_prefix=/home/auric/projects/PVDefectVLM/runs/leaderboard_20261008_g4_irROI_eoControl_v1/runtime_bytecode/EO",
+    "-u",
+    "-m",
+    "scripts.train_g4_final_candidate_v1",
+    "train",
+    "--modality",
+    "EO"
+  ],
+  "elapsed_seconds": 6219.973404363998,
+  "completed_UTC": "2026-10-08T02:52:15.080873+00:00"
+}

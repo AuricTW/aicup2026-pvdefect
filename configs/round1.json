@@ -1,0 +1,37 @@
+{
+  "model": "yolo11m-seg.pt",
+  "seed": 20260929,
+  "epochs": 120,
+  "patience": 30,
+  "common": {
+    "batch": 4,
+    "workers": 4,
+    "optimizer": "AdamW",
+    "lr0": 0.001,
+    "lrf": 0.01,
+    "weight_decay": 0.0005,
+    "warmup_epochs": 3.0,
+    "cos_lr": true,
+    "amp": true,
+    "deterministic": true,
+    "cache": false,
+    "max_det": 300,
+    "mask_ratio": 2,
+    "overlap_mask": true,
+    "close_mosaic": 20,
+    "translate": 0.05,
+    "scale": 0.25,
+    "shear": 0.0,
+    "perspective": 0.0,
+    "fliplr": 0.5,
+    "flipud": 0.0,
+    "mixup": 0.0,
+    "copy_paste": 0.0,
+    "save_period": 10,
+    "plots": true
+  },
+  "modalities": {
+    "IR": {"imgsz": 960, "degrees": 7.0, "mosaic": 0.2, "hsv_h": 0.0, "hsv_s": 0.0, "hsv_v": 0.05},
+    "EO": {"imgsz": 1280, "degrees": 10.0, "mosaic": 0.3, "hsv_h": 0.01, "hsv_s": 0.25, "hsv_v": 0.2}
+  }
+}
