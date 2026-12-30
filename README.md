@@ -17,6 +17,7 @@
 |---|---|
 | 競賽 | 結合少樣本學習、資料生成與多模態視覺語言模型（VLM）之太陽能板瑕疵檢測與根因分析比賽 |
 | 隊伍 | TEAM_11305 |
+| 報名人數／組數 | 790 人／514 組 |
 | 最終提交檔 | `runs/claude_breakthrough_analysis_20261117_v1/g_review_1201/DRAFT_FINAL_v1_submission.json` |
 | SHA-256 | `35cbfbc0d23102529e7e560ca0952bd2994a1e8618ce74d5b4a31a7c2a67d411` |
 
