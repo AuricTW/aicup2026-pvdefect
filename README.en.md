@@ -16,8 +16,8 @@
 | Item | Value |
 |---|---|
 | Competition | Solar panel defect detection and root-cause analysis with few-shot learning, data generation and multimodal vision-language models (VLM) |
-| Team | TEAM_11305 |
 | Participants / teams registered | 790 / 514 |
+| Team | TEAM_11305 |
 | Final submission | `runs/claude_breakthrough_analysis_20261117_v1/g_review_1201/DRAFT_FINAL_v1_submission.json` |
 | SHA-256 | `35cbfbc0d23102529e7e560ca0952bd2994a1e8618ce74d5b4a31a7c2a67d411` |
 
